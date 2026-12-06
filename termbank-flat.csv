@@ -22987,7 +22987,7 @@ About Ferries,Om färjor,1.0
 About Fields,Om fält,1.0
 About Fish,Om fisk,1.0
 About FocusWriter,Om FocusWriter,1.0
-About Font Preview,Om Förhandsvisa typsnitt,1.0
+About Font Preview,Om Font Preview,1.0
 About Fonts,Om Typsnitt,1.0
 About FreeIPA Manager,Om FreeIPA-hanterare,1.0
 About GCompris,Om GCompris,1.0
@@ -23019,7 +23019,7 @@ About Kajongg,Om Kajongg,1.0
 About Kasts,Om Kasts,1.0
 About Kodi,Om Kodi,1.0
 About KomoDo,Om Komodo,1.0
-About L10n Preview,Om Förhandsvisa L10n,1.0
+About L10n Preview,Om L10n Preview,1.0
 About LMMS,Om LMMS,1.0
 About LP Bug Triager,Om LP Bug Triager,1.0
 About LinguaEdit,Om LinguaEdit,1.0
@@ -30147,7 +30147,7 @@ All sheets,Alla blad,1.0
 All skin vertices,Alla hudvinklar,1.0
 All slides,Alla diabilder,1.0
 All small,Alla gemener,1.0
-All snaps,Alla snappar,1.0
+All snaps,Alla snap-paket,1.0
 All songs of,Alla låtar av,1.0
 All spell check languages,Alla språk för stavningskontroll,1.0
 All status variables,Alla statusvariabler,1.0
@@ -57321,7 +57321,7 @@ Clear card filters,Rensa kortfilter,1.0
 Clear clipboard,Rensa urklipp,0.5
 Clear collections' previews,Rensa samlingarnas förhandsvisningar,1.0
 Clear colour,Klar färg,1.0
-Clear comparison,Töm jämförelse,1.0
+Clear comparison,Rensa jämförelsen,1.0
 Clear conditional formatting,Töm villkorlig formatering,1.0
 Clear configuration,Rensa konfigurationen,1.0
 Clear cookie exception for %S,Rensa kakundantag för %S,1.0
@@ -109558,7 +109558,7 @@ Font Name,Typsnittsnamn,0.643
 Font Name:,Typsnittsnamn:,1.0
 Font Options,Teckensnittsalternativ,1.0
 Font Preferences,Typsnittsinställningar,1.0
-Font Preview,Typsnittsförhandsgranskning,0.6
+Font Preview,Font Preview,0.6
 Font Preview Text,Förhandsvisning av teckensnitt,1.0
 Font Preview dialog,Förhandsvisning av teckensnitt,1.0
 Font Properties,Typsnittsegenskaper,1.0
@@ -112670,7 +112670,7 @@ Fuzzify raster (linear membership),Sudda raster (linjärt medlemskap),1.0
 Fuzzify raster (near membership),Sudda raster (nära medlemskap),1.0
 Fuzzify raster (power membership),Sudda raster (exponentiellt medlemskap),1.0
 Fuzzify raster (small membership),Sudda raster (litet medlemskap),1.0
-Fuzzy,Luddiga,0.6
+Fuzzy,Luddig,0.6
 Fuzzy (most first),Luddiga (mest först),1.0
 Fuzzy / Needs work,Luddiga / Behöver bearbetas,1.0
 Fuzzy Butterfly Cluster,Suddiga fjärilshopen,1.0
@@ -139954,7 +139954,7 @@ L1 Instruction cache size,L1 Instruktionscache-storlek,1.0
 L1 dcache size,L1 dcache-storlek,1.0
 L1 icache size,L1 icache-storlek,1.0
 L10n Path:,Sökväg för L10n:,1.0
-L10n Preview,Förhandsvisa L10n,1.0
+L10n Preview,L10n Preview,1.0
 L2 cache geometry,Geometri för L2-cache,1.0
 L2 cache information,Information om L2-cache,1.0
 L2 cache size,Storlek på L2-cache,1.0
@@ -140955,7 +140955,7 @@ Language Of,Språk för,1.0
 Language Options,Språkalternativ,1.0
 Language Overview,Språköversikt,1.0
 Language Pack,Språkpaket,1.0
-Language Pack Inspector,Inspektera språkpaket,1.0
+Language Pack Inspector,Language Pack Inspector,1.0
 Language Packs,Språkpaket,1.0
 Language Processor Name,Språkbehandlarens namn,1.0
 Language Rankings,Språklig rangordning,1.0
@@ -169372,7 +169372,7 @@ No slots available,Inga tider tillgängliga,1.0
 No slots.,Inga luckor.,1.0
 No snapping,Ingen snappning,1.0
 No snapping.,Inget knäppande.,1.0
-No snaps found,Inga snappar hittades,1.0
+No snaps found,Inga snap-paket hittades,1.0
 No snapshots found,Inga ögonblicksbilder hittades,1.0
 No socket address provided,Inget uttagsadress gavs,1.0
 No sockets opened,Inga uttag öppnades,1.0
@@ -216713,7 +216713,7 @@ Select 1.75 pies.,"Välj 1,75 pajer.",1.0
 Select 1.75 squares.,"Välj 1,75 kvadrater.",1.0
 Select 2 sound strips,Välj 2 ljudremsor,1.0
 Select 2D or 3D view,Välj 2D- eller 3D-vy,1.0
-Select 2–4 fonts to compare,Välj 2-4 typsnitt att jämföra,1.0
+Select 2–4 fonts to compare,Välj 2–4 typsnitt att jämföra,1.0
 Select 3D Model File,Välja 3D-modellfil,1.0
 Select :guilabel:`Install RELEASE`,Välj :guilabel:`Install RELEASE`,1.0
 Select :guilabel:`Install`,Välj :guilabel:`Install`,1.0
@@ -231318,7 +231318,7 @@ Snap Invert (Off),Snap Invert (Av),1.0
 Snap Islands,Snapöarna,1.0
 Snap Items,Fäst element,1.0
 Snap Keys,Fästnycklar,1.0
-Snap L10n: Untranslated snaps,Snap L10n: Icke-översatta snappar,1.0
+Snap L10n: Untranslated snaps,Snap L10n: Icke-översatta snap-paket,1.0
 Snap Line Midpoints,Fäst linjemittpunkter,1.0
 Snap Mask Paths,Fäst maskslingor,1.0
 Snap Mode,Snap-läge,1.0
@@ -231349,7 +231349,7 @@ Snap Support,Snap-stöd,1.0
 Snap Tangential Lines,Fäst tangentiella linjer,1.0
 Snap Target for Individual Elements,Snap Target för enskilda element,1.0
 Snap Text Baselines,Fäst textbaslinje,1.0
-Snap Translation Status,Översättningsstatus för snap,1.0
+Snap Translation Status,Översättningsstatus för snap-paket,1.0
 Snap UV Element,Snap UV-element,1.0
 Snap UV during transform,Snap UV under omvandling,1.0
 Snap Vertices,Fäst upp vertikaler,1.0
@@ -242347,7 +242347,7 @@ TRUE(),SANT(),1.0
 TRUE/FALSE,SANT/FALSKT,1.0
 TRUNC,AVKORTA,1.0
 TRUNC function is not implemented,TRUNC-funktionen är inte implementerad,1.0
-TRUNCATED,KAPAT,0.8
+TRUNCATED,AVKORTAD,0.8
 TRUTH REVEALED,SANNINGEN AVSLÖJAD,1.0
 TRY ANOTHER NAME,VÄLJ ETT ANNAT NAMN,1.0
 TS Attributes,TS-attribut,1.0
@@ -252406,7 +252406,7 @@ Toggle enum,Växla enum,1.0
 Toggle fast mode,Växla snabbläge,1.0
 Toggle fast mode on/off,Växla snabbläge på/av,1.0
 Toggle fast walk,Växla snabb gång,1.0
-Toggle favorite,Växla favorit,1.0
+Toggle favorite,Lägg till eller ta bort som favorit,1.0
 Toggle favorites,Växla favoriter,1.0
 Toggle filter,Koppla om filter,1.0
 Toggle filter bar,Växla filterfältet,1.0
@@ -252437,7 +252437,7 @@ Toggle guarded highlight,Växla bevakad markering,1.0
 Toggle guarding highlight,Växla bevakningsmarkering,1.0
 Toggle harden normals flag,Flagga för härdning av normaler,1.0
 Toggle heal ranges,Växla läkningsräckvidd,1.0
-Toggle heatmap view,Växla värmekarta,0.692
+Toggle heatmap view,Visa eller dölj värmekartan,0.692
 Toggle hide hidden dot files,Visa/göm osynliga .-filer,1.0
 Toggle hiding of selected nodes,Visa/göm markerade noder,1.0
 Toggle highlight,Växla färgmarkering,1.0
@@ -252504,7 +252504,7 @@ Toggle mute,Ändra tyst,0.6
 Toggle muting of selected nodes,Visa/göm markerade noder,1.0
 Toggle navigation,Toggla navigering,0.5
 Toggle night mode,Växla nattläge,1.0
-Toggle notifications,Växla aviseringar,1.0
+Toggle notifications,Visa eller dölj aviseringar,1.0
 Toggle object's edit mode,Växla objektets redigeringsläge,1.0
 Toggle object's force field,Växla objektets kraftfält,1.0
 Toggle odd pages left,Växla udda sidnummer till vänster,1.0
@@ -255993,7 +255993,7 @@ Truncate floating point data,Trunkera data med flyttal,1.0
 Truncate not supported on stream,Kapning stöds inte på strömmen,0.5
 Truncate table,Trunkera tabell,1.0
 Truncate text,Trunkera text,1.0
-Truncated,Avkortade,1.0
+Truncated,Avkortad,1.0
 Truncated .text section,Avhuggen .text-sektion,1.0
 Truncated Cube,Stympad kub,1.0
 Truncated Dodecahedron,Stympad dodekaeder,1.0
@@ -272935,7 +272935,7 @@ Welcome to Kodi!,Välkommen till Kodi!,1.0
 Welcome to KomoDo!,Välkommen till Komodo.,1.0
 Welcome to L10n Glossary,Välkommen till L10n Glossary,1.0
 Welcome to LP Bug Triager,Välkommen till LP Bug Triager,1.0
-Welcome to Language Pack Inspector,Välkommen till Språkpaketsinspekteraren,1.0
+Welcome to Language Pack Inspector,Välkommen till Language Pack Inspector,1.0
 Welcome to LinguaEdit,Välkommen till LinguaEdit,1.0
 Welcome to Log Viewer,Välkommen till Loggvisare,1.0
 Welcome to MQTT Dashboard,Välkommen till MQTT-kontrollpanel,1.0
@@ -308656,7 +308656,7 @@ ogre,troll,1.0
 ok buffer size,ok buffertstorlek,1.0
 ok.. connected,ok… ansluten,1.0
 okay|okay,okay|okej|ok,1.0
-old,länge,0.5
+old,föråldrad,0.5
 old V7 tar format,gammalt V7 format,1.0
 old cramfs format,gammalt cramfs-format,1.0
 old declaration %q#D,gammal deklaration av %q#D,1.0
@@ -322217,7 +322217,7 @@ zzero-length,znollängds,1.0
 {count} recipes,{count} recept,1.0
 {count} results,{count} resultat,1.0
 {count} results for '{query}',{count} resultat för '{query}',1.0
-{count} snaps have no translations,{count} snappar har inga översättningar,1.0
+{count} snaps have no translations,{count} snap-paket saknar översättningar,1.0
 {count} unread comments,{count} olästa kommentarer,1.0
 {count} words,{count} ord,1.0
 {count} words in dictionary,{count} ord i ordboken,1.0

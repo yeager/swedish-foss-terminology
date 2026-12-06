@@ -1,5 +1,5 @@
 {
-  "terms": 105908,
+  "terms": 105932,
   "glossaries": {
     "3d-slicer": 4953,
     "accrescent": 20,
@@ -50,6 +50,10 @@
     "codeberg-weblate": 5266,
     "copyq": 465,
     "cyberduck": 26,
+    "danielnylander-font-preview": 6,
+    "danielnylander-l10n-preview": 5,
+    "danielnylander-langpack-inspector": 4,
+    "danielnylander-snap-l10n": 9,
     "denemo": 3411,
     "ente-mobile": 32,
     "fedora-anaconda": 1,
