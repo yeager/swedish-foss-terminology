@@ -23023,7 +23023,7 @@ About L10n Preview,Om L10n Preview,1.0
 About LMMS,Om LMMS,1.0
 About LP Bug Triager,Om LP Bug Triager,1.0
 About LinguaEdit,Om LinguaEdit,1.0
-About Locale Tester,Om Locale-testare,1.0
+About Locale Tester,Om Locale Tester,1.0
 About Logging,Om loggning,1.0
 About MATE,Om MATE,1.0
 About MATE Calculator,Om MATE-kalkylator,1.0
@@ -74823,8 +74823,8 @@ Date (MDY),Datum (MDÅ),1.0
 Date (YMD),Datum (ÅMD),1.0
 Date (YYYY-MM-DD),Datum (ÅÅÅÅ-MM-DD),1.0
 Date (fixed),Datum (fast),1.0
-Date (long),Datum (långt),1.0
-Date (short),Datum (kort),1.0
+Date (long),Datum (långt format),1.0
+Date (short),Datum (kort format),1.0
 Date (variable),Datum (variabla),1.0
 Date (with time),Datum (med tid),1.0
 Date (without time),Datum (utan tid),1.0
@@ -75616,7 +75616,7 @@ Decimal numbers with a pie.,Decimaltal med en paj.,1.0
 Decimal numbers with a square.,Decimaltal med en kvadrat.,1.0
 Decimal places,Antal decimaler,1.0
 Decimal places:,Antal decimaler:,1.0
-Decimal point,Decimalpunkt,1.0
+Decimal point,Decimaltecken,1.0
 Decimal point (.),Decimalpunkt (.),1.0
 Decimal precision of measure,Decimal precision i måttet,1.0
 Decimal separator,Decimalavskiljare,0.5
@@ -147238,7 +147238,7 @@ Locale Files,Locale-filer,1.0
 Locale Provider,Lokal leverantör,1.0
 Locale Selection Settings,Inställningar för val av språkdräkt,1.0
 Locale System Default,Systemets standardspråk,1.0
-Locale Tester,Locale-testare,1.0
+Locale Tester,Locale Tester,1.0
 Locale already selected.,Landet är redan valt.,1.0
 Locale aware input in forms,Lokalanpassad inmatning i formulär,1.0
 Locale charsets via GNU libiconv,Lokalt teckensnitt via GNU libiconv,1.0
@@ -147250,7 +147250,7 @@ Locale setting:,Regionala inställningar:,1.0
 Locale settings,Språkvarianter,1.0
 Locale/Language Selection,Val av lokalt språk/språk,1.0
 Locale/Language Selection Actions,Val av lokalt språk/språk Åtgärder,1.0
-Locale:,Lokal:,0.643
+Locale:,Språkvariant:,0.643
 Locale: not found (using English),Locale: hittades inte (använder engelska),1.0
 Locales target language ID.,Locales målspråks-ID.,1.0
 Locales to be displayed,Lokaler som ska visas,1.0
@@ -272674,7 +272674,7 @@ Week(s) of Month,Vecka(n) i månaden,0.667
 Weekday,Veckodag,1.0
 Weekday name color:,Namnfärg för veckodag:,1.0
 Weekday name font:,Typsnitt för veckodagsnamn:,1.0
-Weekday names,Veckodagar,1.0
+Weekday names,Veckodagsnamn,1.0
 Weekdays,Veckodagar,0.667
 Weekdays (From - To),Vardagar (Från - Till),1.0
 Weekdays:,Veckodagar:,1.0
