@@ -1,0 +1,12 @@
+[
+  {
+    "source": "Deepin Desktop Environment",
+    "previous": "Deepin Operativsystem",
+    "canonical": "Deepin-skrivbordsmiljö",
+    "historical_confidence": "1.0",
+    "reason": "Deepin Desktop Environment är en skrivbordsmiljö, inte ett operativsystem. Den tidigare kanoniska termen ändrade produktkategorin och var fel.",
+    "context": "Deepin Feedback – lista över Deepin-komponenter",
+    "review_source": "Manuell granskning av Deepin Feedback; verifierad mot svensk Fedora-översättning i tools/swedish-tm/sv-fedora.po.",
+    "terminology_reference": "Internal reviewed Swedish Fedora TM; exact source Deepin Desktop Environment → Deepin-skrivbordsmiljö."
+  }
+]
