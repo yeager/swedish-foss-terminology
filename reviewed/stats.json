@@ -1,5 +1,5 @@
 {
-  "terms": 105943,
+  "terms": 105949,
   "glossaries": {
     "3d-slicer": 4953,
     "accrescent": 20,
@@ -141,6 +141,7 @@
     "xreader": 253,
     "xviewer": 220,
     "zrythm": 1391,
-    "danielnylander-locale-tester": 11
+    "danielnylander-locale-tester": 11,
+    "danielnylander-tm-manager": 6
   }
 }

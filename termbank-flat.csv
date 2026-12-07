@@ -112683,7 +112683,7 @@ Fuzzy Search,Inexakt sökning,0.6
 Fuzzy Select,Luddig markering,1.0
 Fuzzy diff (previous → current),Luddig diff (tidigare → nuvarande),1.0
 Fuzzy entries,Luddiga poster,0.667
-Fuzzy match threshold,Tröskelvärde för luddig matchning,1.0
+Fuzzy match threshold,Tröskelvärde för ungefärlig matchning,1.0
 Fuzzy resolved,Luddig löst,1.0
 Fuzzy translation needs review,Luddig översättning behöver granskas,1.0
 Fuzzy/Needs work:,Luddig/Behöver bearbetas:,1.0
@@ -155343,7 +155343,7 @@ Merge data,Sammanfoga data,1.0
 Merge delimiters,Sammanfatta fältavgränsare,1.0
 Merge duplicates,Sammanfoga dubbletter,1.0
 Merge faces,Slå ihop ytor,1.0
-Merge failed,Ihopslagning misslyckades,0.5
+Merge failed,Sammanslagningen misslyckades,0.5
 Merge failed with conflicts,Sammanslagning misslyckades med konflikter,1.0
 Merge filter,Sammanfoga filter,1.0
 "Merge folder ""%s""?","Slå samman mappen ""%s""?",1.0
@@ -212593,7 +212593,7 @@ Save every (in hours),Spara varje (i timmar),1.0
 Save expression to file,Spara uttryck till fil,1.0
 Save expression under defined name,Spara uttryck med definierat namn,1.0
 Save extracted files _only,Spara endast e_xtraherade filer,1.0
-Save failed,Misslyckades att spara,0.75
+Save failed,Det gick inte att spara,0.75
 Save failed!,Att spara misslyckades!,1.0
 Save failed. Aborting operation.,Kunde inte spara. Avbryter.,1.0
 Save failed: %s,Sparning misslyckades: %s,1.0
@@ -255132,7 +255132,7 @@ Translation Map…,Översättningskarta…,1.0
 Translation Master,Översättningsmästare,1.0
 Translation Matrix,Översättningsmatris,1.0
 Translation Memory,Översättningsminne,1.0
-Translation Memory Manager,Hantera översättningsminne,1.0
+Translation Memory Manager,TM-hanteraren,1.0
 Translation Progress,Översättningsförlopp,1.0
 Translation Progress by Region,Översättningsframsteg per region,1.0
 Translation Progress:,Översättningsförlopp:,1.0
