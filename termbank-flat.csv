@@ -34564,7 +34564,7 @@ Arithmetic NaN at %L,Aritmetisk NaN vid %L,1.0
 Arithmetic OK at %L,Aritmetik OK vid %L,1.0
 Arithmetic overflow at %L,Aritmetiskt spill vid %L,1.0
 Arithmetic questionnaire,Aritmetikfrågeformulär,1.0
-Arithmetic shift,Aritmetisk shift,1.0
+Arithmetic shift,Aritmetiskt skift,1.0
 Arithmetic underflow at %L,Aritmetiskt underspill vid %L,1.0
 Arithmetical Operators,Aritmetiska operatorer,1.0
 Arkanoid paddle,Arkanoid paddel,1.0
@@ -56404,7 +56404,7 @@ Circular reference in templates: %1$s.,Cirkulär referens i mallar: %1$s.,1.0
 Circular right,Cirkulär höger,1.0
 Circular rounded corners,Cirkulära rundade hörn,1.0
 Circular scrolling,Cirkulär rullning,1.0
-Circular shift,Cirkulär shift,1.0
+Circular shift,Cirkulärt skift,1.0
 Circular string by radius,Cirkelbåge med radie,0.5
 Circular wave front.,Cirkulär vågfront.,1.0
 Circular-Axis,Cirkulär axel,1.0
@@ -148104,7 +148104,7 @@ Logical operators,Logiska operatorer,1.0
 Logical operators.,Logiska operatorer,1.0
 Logical or,Logiskt eller,1.0
 Logical partition,Logisk partition,1.0
-Logical shift,Logisk shift,1.0
+Logical shift,Logiskt skift,1.0
 Logical size,Logisk storlek,1.0
 Logical stream %d ended,Logisk ström %d tog slut,1.0
 Logical tag,Logisk tagg,1.0
@@ -154897,7 +154897,7 @@ Memory Use,Minnesanvändning,1.0
 Memory Used,Använt minne,1.0
 Memory Used:,Använt minne:,1.0
 Memory Viewer,Minnesvisare,1.0
-Memory add,Subtrahera från minne,1.0
+Memory add,Lägg till i minnet,1.0
 Memory allocation error,Minnestilldelningsfel,0.5
 Memory allocation error in stats_init(),Minnestilldelningsfel i stats_init(),1.0
 Memory allocation error.,Minnesallokeringsfel.,1.0
@@ -154950,7 +154950,7 @@ Memory map:,Minneskarta:,1.0
 Memory needed:,Minne som behövs:,1.0
 Memory page has hardware error,Minnessida har hårdvarufel,1.0
 Memory processed:,Minnes bearbetat:,1.0
-Memory recall,Lägg till i minne,1.0
+Memory recall,Hämta från minnet,1.0
 Memory region attributes.,Attribut för minnesregion.,1.0
 Memory regions settings.,Inställningar för minnesregioner.,1.0
 Memory remaining:,Minne återstående:,1.0
@@ -208046,7 +208046,7 @@ Rotate the photos left,Rotera bilderna åt vänster,1.0
 Rotate the surface tangent,Rotera ytan tangent,1.0
 Rotate the view,Rotera vyn,1.0
 Rotate this object,Rotera det här objektet,1.0
-Rotate through carry circular shift,Rotera genom bärare cirkulär shift,1.0
+Rotate through carry circular shift,Cirkulärt skift med överföringsbit,1.0
 Rotate thumbnail by -90 degrees,Rotera miniatyrbild -90°,1.0
 Rotate thumbnail by 180 degrees,Rotera miniatyrbild 180°,1.0
 Rotate thumbnail by 90 degrees,Rotera miniatyrbild 90°,1.0

@@ -22303,7 +22303,7 @@
   },
   {
     "source": "old",
-    "target": "länge",
+    "target": "föråldrad",
     "flag": "terminology",
     "note": "Konfidensgrad: 50.0%, Domänvarianter: system"
   },
@@ -150745,7 +150745,7 @@
   },
   {
     "source": "About Font Preview",
-    "target": "Om Förhandsvisa typsnitt",
+    "target": "Om Font Preview",
     "flag": "terminology",
     "note": "Konfidensgrad: 100.0%"
   },
@@ -150937,7 +150937,7 @@
   },
   {
     "source": "About L10n Preview",
-    "target": "Om Förhandsvisa L10n",
+    "target": "Om L10n Preview",
     "flag": "terminology",
     "note": "Konfidensgrad: 100.0%"
   },
@@ -150961,7 +150961,7 @@
   },
   {
     "source": "About Locale Tester",
-    "target": "Om Locale-testare",
+    "target": "Om Locale Tester",
     "flag": "terminology",
     "note": "Konfidensgrad: 100.0%"
   },
@@ -193423,7 +193423,7 @@
   },
   {
     "source": "All snaps",
-    "target": "Alla snappar",
+    "target": "Alla snap-paket",
     "flag": "terminology",
     "note": "Konfidensgrad: 100.0%"
   },
@@ -219823,7 +219823,7 @@
   },
   {
     "source": "Arithmetic shift",
-    "target": "Aritmetisk shift",
+    "target": "Aritmetiskt skift",
     "flag": "terminology",
     "note": "Konfidensgrad: 100.0%"
   },
@@ -349647,7 +349647,7 @@
   },
   {
     "source": "Circular shift",
-    "target": "Cirkulär shift",
+    "target": "Cirkulärt skift",
     "flag": "terminology",
     "note": "Konfidensgrad: 100.0%"
   },
@@ -355143,7 +355143,7 @@
   },
   {
     "source": "Clear comparison",
-    "target": "Töm jämförelse",
+    "target": "Rensa jämförelsen",
     "flag": "terminology",
     "note": "Konfidensgrad: 100.0%"
   },
@@ -459297,13 +459297,13 @@
   },
   {
     "source": "Date (long)",
-    "target": "Datum (långt)",
+    "target": "Datum (långt format)",
     "flag": "terminology",
     "note": "Konfidensgrad: 100.0%"
   },
   {
     "source": "Date (short)",
-    "target": "Datum (kort)",
+    "target": "Datum (kort format)",
     "flag": "terminology",
     "note": "Konfidensgrad: 100.0%"
   },
@@ -464013,7 +464013,7 @@
   },
   {
     "source": "Decimal point",
-    "target": "Decimalpunkt",
+    "target": "Decimaltecken",
     "flag": "terminology",
     "note": "Konfidensgrad: 100.0%, Domänvarianter: desktop"
   },
@@ -665855,7 +665855,7 @@
   },
   {
     "source": "Font Preview",
-    "target": "Typsnittsförhandsgranskning",
+    "target": "Font Preview",
     "flag": "terminology",
     "note": "Konfidensgrad: 60.0%, Domänvarianter: desktop"
   },
@@ -684361,7 +684361,7 @@
   },
   {
     "source": "Fuzzy",
-    "target": "Luddiga",
+    "target": "Luddig",
     "flag": "terminology",
     "note": "Konfidensgrad: 60.0%, Domänvarianter: desktop, multimedia"
   },
@@ -684439,7 +684439,7 @@
   },
   {
     "source": "Fuzzy match threshold",
-    "target": "Tröskelvärde för luddig matchning",
+    "target": "Tröskelvärde för ungefärlig matchning",
     "flag": "terminology",
     "note": "Konfidensgrad: 100.0%"
   },
@@ -846835,7 +846835,7 @@
   },
   {
     "source": "L10n Preview",
-    "target": "Förhandsvisa L10n",
+    "target": "L10n Preview",
     "flag": "terminology",
     "note": "Konfidensgrad: 100.0%"
   },
@@ -852817,7 +852817,7 @@
   },
   {
     "source": "Language Pack Inspector",
-    "target": "Inspektera språkpaket",
+    "target": "Language Pack Inspector",
     "flag": "terminology",
     "note": "Konfidensgrad: 100.0%"
   },
@@ -890005,7 +890005,7 @@
   },
   {
     "source": "Locale Tester",
-    "target": "Locale-testare",
+    "target": "Locale Tester",
     "flag": "terminology",
     "note": "Konfidensgrad: 100.0%"
   },
@@ -890071,7 +890071,7 @@
   },
   {
     "source": "Locale:",
-    "target": "Lokal:",
+    "target": "Språkvariant:",
     "flag": "terminology",
     "note": "Konfidensgrad: 64.3%, Domänvarianter: desktop, network"
   },
@@ -895147,7 +895147,7 @@
   },
   {
     "source": "Logical shift",
-    "target": "Logisk shift",
+    "target": "Logiskt skift",
     "flag": "terminology",
     "note": "Konfidensgrad: 100.0%"
   },
@@ -935563,7 +935563,7 @@
   },
   {
     "source": "Memory add",
-    "target": "Subtrahera från minne",
+    "target": "Lägg till i minnet",
     "flag": "terminology",
     "note": "Konfidensgrad: 100.0%"
   },
@@ -935875,7 +935875,7 @@
   },
   {
     "source": "Memory recall",
-    "target": "Lägg till i minne",
+    "target": "Hämta från minnet",
     "flag": "terminology",
     "note": "Konfidensgrad: 100.0%"
   },
@@ -937981,7 +937981,7 @@
   },
   {
     "source": "Merge failed",
-    "target": "Ihopslagning misslyckades",
+    "target": "Sammanslagningen misslyckades",
     "flag": "terminology",
     "note": "Konfidensgrad: 50.0%"
   },
@@ -1021322,7 +1021322,7 @@
   },
   {
     "source": "No snaps found",
-    "target": "Inga snappar hittades",
+    "target": "Inga snap-paket hittades",
     "flag": "terminology",
     "note": "Konfidensgrad: 100.0%"
   },
@@ -1251032,7 +1251032,7 @@
   },
   {
     "source": "Rotate through carry circular shift",
-    "target": "Rotera genom bärare cirkulär shift",
+    "target": "Cirkulärt skift med överföringsbit",
     "flag": "terminology",
     "note": "Konfidensgrad: 100.0%"
   },
@@ -1278008,7 +1278008,7 @@
   },
   {
     "source": "Save failed",
-    "target": "Misslyckades att spara",
+    "target": "Det gick inte att spara",
     "flag": "terminology",
     "note": "Konfidensgrad: 75.0%"
   },
@@ -1302536,7 +1302536,7 @@
   },
   {
     "source": "Select 2–4 fonts to compare",
-    "target": "Välj 2-4 typsnitt att jämföra",
+    "target": "Välj 2–4 typsnitt att jämföra",
     "flag": "terminology",
     "note": "Konfidensgrad: 100.0%"
   },
@@ -1389716,7 +1389716,7 @@
   },
   {
     "source": "Snap L10n: Untranslated snaps",
-    "target": "Snap L10n: Icke-översatta snappar",
+    "target": "Snap L10n: Icke-översatta snap-paket",
     "flag": "terminology",
     "note": "Konfidensgrad: 100.0%"
   },
@@ -1389902,7 +1389902,7 @@
   },
   {
     "source": "Snap Translation Status",
-    "target": "Översättningsstatus för snap",
+    "target": "Översättningsstatus för snap-paket",
     "flag": "terminology",
     "note": "Konfidensgrad: 100.0%"
   },
@@ -1455356,7 +1455356,7 @@
   },
   {
     "source": "TRUNCATED",
-    "target": "KAPAT",
+    "target": "AVKORTAD",
     "flag": "terminology",
     "note": "Konfidensgrad: 80.0%"
   },
@@ -1515284,7 +1515284,7 @@
   },
   {
     "source": "Toggle favorite",
-    "target": "Växla favorit",
+    "target": "Lägg till eller ta bort som favorit",
     "flag": "terminology",
     "note": "Konfidensgrad: 100.0%"
   },
@@ -1515470,7 +1515470,7 @@
   },
   {
     "source": "Toggle heatmap view",
-    "target": "Växla värmekarta",
+    "target": "Visa eller dölj värmekartan",
     "flag": "terminology",
     "note": "Konfidensgrad: 69.2%, Domänvarianter: development"
   },
@@ -1515872,7 +1515872,7 @@
   },
   {
     "source": "Toggle notifications",
-    "target": "Växla aviseringar",
+    "target": "Visa eller dölj aviseringar",
     "flag": "terminology",
     "note": "Konfidensgrad: 100.0%"
   },
@@ -1531508,7 +1531508,7 @@
   },
   {
     "source": "Translation Memory Manager",
-    "target": "Hantera översättningsminne",
+    "target": "TM-hanteraren",
     "flag": "terminology",
     "note": "Konfidensgrad: 100.0%"
   },
@@ -1536590,7 +1536590,7 @@
   },
   {
     "source": "Truncated",
-    "target": "Avkortade",
+    "target": "Avkortad",
     "flag": "terminology",
     "note": "Konfidensgrad: 100.0%"
   },
@@ -1635584,7 +1635584,7 @@
   },
   {
     "source": "Weekday names",
-    "target": "Veckodagar",
+    "target": "Veckodagsnamn",
     "flag": "terminology",
     "note": "Konfidensgrad: 100.0%"
   },
@@ -1637138,7 +1637138,7 @@
   },
   {
     "source": "Welcome to Language Pack Inspector",
-    "target": "Välkommen till Språkpaketsinspekteraren",
+    "target": "Välkommen till Language Pack Inspector",
     "flag": "terminology",
     "note": "Konfidensgrad: 100.0%"
   },
@@ -1925528,7 +1925528,7 @@
   },
   {
     "source": "{count} snaps have no translations",
-    "target": "{count} snappar har inga översättningar",
+    "target": "{count} snap-paket saknar översättningar",
     "flag": "terminology",
     "note": "Konfidensgrad: 100.0%"
   },
