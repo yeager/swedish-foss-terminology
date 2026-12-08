@@ -1,5 +1,5 @@
 {
-  "terms": 105972,
+  "terms": 105978,
   "glossaries": {
     "3d-slicer": 4953,
     "accrescent": 20,
@@ -149,6 +149,7 @@
     "zrythm": 1391,
     "readaloud": 4,
     "mqtt-dashboard": 4,
-    "transition-tracker": 5
+    "transition-tracker": 5,
+    "debian-installer-companion": 6
   }
 }
