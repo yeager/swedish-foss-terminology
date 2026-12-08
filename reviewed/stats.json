@@ -1,5 +1,5 @@
 {
-  "terms": 105950,
+  "terms": 105952,
   "glossaries": {
     "3d-slicer": 4953,
     "accrescent": 20,
@@ -54,6 +54,7 @@
     "danielnylander-l10n-preview": 5,
     "danielnylander-langpack-inspector": 4,
     "danielnylander-locale-tester": 11,
+    "danielnylander-log-viewer": 2,
     "danielnylander-moodtracker": 1,
     "danielnylander-snap-l10n": 9,
     "danielnylander-tm-manager": 6,
