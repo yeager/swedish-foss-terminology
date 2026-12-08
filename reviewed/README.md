@@ -1,6 +1,6 @@
 # Ordlistor från språkgranskningar
 
-Denna utgåva innehåller **105 953 uppslag i 145 projektordlistor** (se `stats.json` för aktuell verifierad fördelning).
+Denna utgåva innehåller **105 959 uppslag i 146 projektordlistor** (se `stats.json` för aktuell verifierad fördelning).
 
 [glossaries](glossaries/) innehåller CSV och TBX med korta termer och gränssnittsfraser från granskningarna. [data](data/) är motsvarande JSONL-källa och [stats.json](stats.json) innehåller verifierade antal. Uppslagen är avgränsade till respektive projekt och kontext; de ersätter inte den allmänna termbanken.
 

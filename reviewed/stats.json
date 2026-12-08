@@ -1,5 +1,5 @@
 {
-  "terms": 105953,
+  "terms": 105959,
   "glossaries": {
     "3d-slicer": 4953,
     "accrescent": 20,
@@ -57,6 +57,7 @@
     "danielnylander-log-viewer": 2,
     "danielnylander-mentor-dashboard": 1,
     "danielnylander-moodtracker": 1,
+    "danielnylander-new-queue-monitor": 6,
     "danielnylander-snap-l10n": 9,
     "danielnylander-tm-manager": 6,
     "denemo": 3411,
