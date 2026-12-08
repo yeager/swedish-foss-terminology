@@ -1,5 +1,5 @@
 {
-  "terms": 105949,
+  "terms": 105950,
   "glossaries": {
     "3d-slicer": 4953,
     "accrescent": 20,
@@ -53,7 +53,10 @@
     "danielnylander-font-preview": 6,
     "danielnylander-l10n-preview": 5,
     "danielnylander-langpack-inspector": 4,
+    "danielnylander-locale-tester": 11,
+    "danielnylander-moodtracker": 1,
     "danielnylander-snap-l10n": 9,
+    "danielnylander-tm-manager": 6,
     "denemo": 3411,
     "ente-mobile": 32,
     "fedora-anaconda": 1,
@@ -140,8 +143,6 @@
     "xfce4-xapp-status-plugin": 15,
     "xreader": 253,
     "xviewer": 220,
-    "zrythm": 1391,
-    "danielnylander-locale-tester": 11,
-    "danielnylander-tm-manager": 6
+    "zrythm": 1391
   }
 }
