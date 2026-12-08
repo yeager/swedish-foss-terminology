@@ -9,5 +9,20 @@
     "transifex_id": "o:lmms:p:lmms:r:lmms:s:82ad9b87f676baf3f2dfa4e4502573d9:l:sv",
     "source_context": "PluginBrowser",
     "manual_review": "2026-12-09"
-  }
+  },
+  "contextual_overrides": [
+    {
+      "source": "Sample length",
+      "target": "Vågformens längd",
+      "context": "lmms::BitInvader",
+      "reason": "The LMMS BitInvader control sets the number of points in the generated waveform; the general canonical “Ljudfilens längd” applies to audio-file duration and is not appropriate in this context.",
+      "evidence": {
+        "transifex_id": "o:lmms:p:lmms:r:lmms:s:bcc63f799f07096907708ab69c4bcee3:l:sv",
+        "source_occurrence": "../../plugins/BitInvader/BitInvader.cpp:137",
+        "manual": "https://docs.lmms.io/user-manual/instruments/bitinvader",
+        "manual_excerpt": "The Length knob sets the sample length of the waveform in a range from 8 to 128.",
+        "review_date": "2026-12-09"
+      }
+    }
+  ]
 }
