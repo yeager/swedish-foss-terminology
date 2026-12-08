@@ -1,5 +1,5 @@
 {
-  "terms": 105967,
+  "terms": 105972,
   "glossaries": {
     "3d-slicer": 4953,
     "accrescent": 20,
@@ -148,6 +148,7 @@
     "xviewer": 220,
     "zrythm": 1391,
     "readaloud": 4,
-    "mqtt-dashboard": 4
+    "mqtt-dashboard": 4,
+    "transition-tracker": 5
   }
 }
