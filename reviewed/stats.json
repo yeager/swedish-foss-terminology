@@ -1,5 +1,5 @@
 {
-  "terms": 105959,
+  "terms": 105963,
   "glossaries": {
     "3d-slicer": 4953,
     "accrescent": 20,
@@ -146,6 +146,7 @@
     "xfce4-xapp-status-plugin": 15,
     "xreader": 253,
     "xviewer": 220,
-    "zrythm": 1391
+    "zrythm": 1391,
+    "readaloud": 4
   }
 }
