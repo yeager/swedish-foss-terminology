@@ -1,5 +1,5 @@
 {
-  "terms": 105992,
+  "terms": 105997,
   "glossaries": {
     "3d-slicer": 4953,
     "accrescent": 20,
@@ -153,6 +153,7 @@
     "debian-installer-companion": 6,
     "debian-policy-checker": 4,
     "release-notes-editor": 4,
-    "firewall-manager": 6
+    "firewall-manager": 6,
+    "sleepcoach": 5
   }
 }
