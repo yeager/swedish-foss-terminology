@@ -1,0 +1,13 @@
+{
+  "date": "2026-12-09",
+  "source": "4-oscillator modulatable wavetable synth",
+  "old_canonical": "4-oscillators modulerbar vågtabellssynth",
+  "new_canonical": "Modulerbar vågtabellssynt med fyra oscillatorer",
+  "confidence": 1.0,
+  "reason": "Line-by-line Transifex review of LMMS resource row 177 found the existing termbank entry grammatically awkward and less natural than the context-reviewed target. The target retains the established Swedish technical term vågtabellssynt.",
+  "evidence": {
+    "transifex_id": "o:lmms:p:lmms:r:lmms:s:82ad9b87f676baf3f2dfa4e4502573d9:l:sv",
+    "source_context": "PluginBrowser",
+    "manual_review": "2026-12-09"
+  }
+}
