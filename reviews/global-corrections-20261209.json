@@ -1,0 +1,13 @@
+[
+  {
+    "date": "2026-12-09",
+    "source": "Deepin Store",
+    "previous": "Deepin Affär",
+    "canonical": "Deepin Store",
+    "historical_confidence": "1.0",
+    "reason": "Deepin Store är det officiella produktnamnet. Tidigare granskad svensk Deepin Store 5.0-TM behåller namnet; den enda posten som lokaliserade det som Deepin Affär kom från en ofullständigt granskad katalog och skapade en felaktig generell rekommendation.",
+    "context": "Deepin Store produktnamn i svenska programgränssnitt",
+    "review_source": "Manuell granskning av Deepin Store på Transifex; jämförd med officiell projektsida och tidigare granskad svensk Deepin Store 5.0-TM.",
+    "terminology_reference": "Officiell projektsida: https://www.deepin.org.cn/en/original/deepin-appstore/; reviewed TM: swedish-tm/sv-transifex-reviewed.tmx."
+  }
+]

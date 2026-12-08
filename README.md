@@ -254,6 +254,8 @@ Projektvisa ordlistor och korta gränssnittsfraser från de inventerade granskni
 
 Sex fel i den allmänna termbanken har rättats i [granskningsloggen](reviews/global-corrections-20260920.json), bland annat generalbas, påminnelseförtecken och mikrokontroller. Konfidensvärdena för dessa poster beskriver den historiska insamlingen före rättelserna; de har inte räknats om som om de vore nya observerade konsensusandelar. JSON och TBX anger detta vid respektive rättelse.
 
+Granskningen 2026-12-09 korrigerade även `Deepin Store` från `Deepin Affär` till det officiella produktnamnet. Den historiska konfidensen behålls och är inte ett nytt mått på konsensus; se [granskningsloggen](reviews/global-corrections-20261209.json).
+
 ## English reference
 
 This repository provides a Swedish FOSS terminology bank in CSV, TBX and JSON.
