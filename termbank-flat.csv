@@ -6704,7 +6704,7 @@ summa:·%s",1.0
 &Players,S&pelare,1.0
 &Plot,&Rita,1.0
 &Plugin:,Insticks&program:,1.0
-&Plugins,&Plugin,1.0
+&Plugins,&Insticksmoduler,1.0
 &Points,&Punkter,1.0
 &Polar,&Polärt,1.0
 &Polygons,&Polygoner,1.0
@@ -15392,7 +15392,7 @@ text",1.0
 200% - Extremely large,200% - Extremt stort,1.0
 200% Scale,200% skala,1.0
 "200,000 Data Source Items",200.000 Datakällans objekt,0.667
-2000+ plugins developed by community,2000+ plugins utvecklade av gemenskapen,1.0
+2000+ plugins developed by community,2000+ insticksmoduler utvecklade av gemenskapen,1.0
 200Mhz (Overclock),200 Mhz (överklockning),1.0
 200ms,200 ms,1.0
 "2011 Lisbon       4,400 €","2011 Lissabon       4,400 €",1.0
@@ -24268,7 +24268,7 @@ Activate pinned app 6,Aktivera nålat program 6,1.0
 Activate pinned app 7,Aktivera nålat program 7,1.0
 Activate pinned app 8,Aktivera nålat program 8,1.0
 Activate pinned app 9,Aktivera nålat program 9,1.0
-Activate plugin?,Aktivera plugin?,1.0
+Activate plugin?,Aktivera insticksmodulen?,1.0
 Activate previous document,Aktivera föregående dokument,1.0
 Activate previous tab,Aktivera föregående flik,1.0
 Activate primary icon,Aktivera primär ikon,1.0
@@ -24484,7 +24484,7 @@ Active Pose Marker,Aktiv Pose Marker,1.0
 Active Pose Marker Index,Aktiv Pose Markeringsindex,1.0
 Active PoseChannel constraint,Aktiv PoseChannel-begränsning,1.0
 Active Profile (%1) icon,Ikon för kktiv profil (%1),1.0
-Active Python plugins,Aktiva python plugin,1.0
+Active Python plugins,Aktiva Python-insticksmoduler,1.0
 Active Radiant - Confirmed Data,Aktiv radiant - bekräftade data,1.0
 Active Radiant - Generic Data,Aktiv radiant - allmänna data,1.0
 Active Raster Layer,Aktivt rasterlager,1.0
@@ -27549,7 +27549,7 @@ Additional subdivision along the curves,Ytterligare avstyckning längs kurvorna,
 Additional tag(s),Lägg till tagg(ar),1.0
 Additional threads for solar system,Ytterligare trådar för solsystemet,1.0
 Additional transcode options,Ytterligare omkodningsalternativ,1.0
-Additional trusted composer plugins,Ytterligare betrodda composer-plugins,1.0
+Additional trusted composer plugins,Ytterligare betrodda Composer-insticksmoduler,1.0
 Additional user defined NoData value.,Extra användardefinierat NoData-värde.,1.0
 Additional vanishing point,Ytterligare försvinnandepunkt,1.0
 Additional variables,Ytterligare variabler,1.0
@@ -33468,11 +33468,11 @@ Application menu,Programmeny,1.0
 Application name,Applikationsnamn,1.0
 Application not found,Program hittades inte,0.75
 Application or Realtime,Program eller realtid,1.0
-Application plugin library,Applikationspluginbibliotek,1.0
-Application plugin library (common files),Applikationspluginbibliotek (gemensamma filer),1.0
-Application plugin library (development files),Applikationspluginbibliotek (utvecklingsfiler),1.0
-Application plugin library (documentation),Applikationspluginbibliotek (dokumentation),1.0
-Application plugin library (introspection files),Applikationspluginbibliotek (introspektionsfiler),1.0
+Application plugin library,Applikationsinsticksmodulbibliotek,1.0
+Application plugin library (common files),Applikationsinsticksmodulbibliotek (gemensamma filer),1.0
+Application plugin library (development files),Applikationsinsticksmodulbibliotek (utvecklingsfiler),1.0
+Application plugin library (documentation),Applikationsinsticksmodulbibliotek (dokumentation),1.0
+Application plugin library (introspection files),Applikationsinsticksmodulbibliotek (introspektionsfiler),1.0
 Application rc file.,Programmets rc-fil.,1.0
 Application registry,Applikationsregister,1.0
 Application restart required by:,Omstart av program krävs av:,1.0
@@ -35059,7 +35059,7 @@ As multiple of 𝜋,Som en multipel av 𝜋,1.0
 As one object,Som ett objekt,1.0
 As percentage of the parent,Som procent av föräldern,1.0
 As plain text,Som ren text,1.0
-As plugin in extended bar,Som plugin i utökad bar,1.0
+As plugin in extended bar,Som insticksmodul i utökad bar,1.0
 As radical:,Som radikal:,1.0
 As soon as possible,Så snart som möjligt,1.0
 As sublayer of current,Som ett underlager till aktuellt,1.0
@@ -37014,7 +37014,7 @@ Authored on @date,Skrivet på @datum,1.0
 Authoring QGIS books,Skriva QGIS-böcker,1.0
 Authoring information,Skapa information,1.0
 Authoring mode,Läge för författande,1.0
-Authoring plugins,Skapa plugins,1.0
+Authoring plugins,Skapa insticksmoduler,1.0
 Authorities,Utfärdare,0.714
 Authorities Manager,Auktoritetshanterare,1.0
 Authorities editor,Myndighetsredaktör,1.0
@@ -38283,13 +38283,13 @@ Available Mirrors,Tillgängliga speglar,1.0
 Available Mods,Tillgängliga mods,1.0
 Available Music Hub sections,Tillgängliga sektioner i Music Hub,1.0
 Available Objects,Tillgängliga objekt,1.0
-Available Plugins,Tillgängliga plugins,0.667
+Available Plugins,Tillgängliga insticksmoduler,0.667
 Available Plugins:,Tillgängliga insticksmoduler:,1.0
 Available Protocols,Tillgängliga protokoll,1.0
-Available QGIS Authentication Method Plugins,Tillgängliga QGIS plugin för Autentiseringsmetoder,1.0
-Available QGIS Data Provider Plugins,Tillgängliga QGIS plugin för datakällor,1.0
-Available Qt Database Plugins,Tillgängliga plugin förQt Database,1.0
-Available Qt Image Plugins,Tillgängliga plugin förQt Image,1.0
+Available QGIS Authentication Method Plugins,Tillgängliga QGIS-insticksmoduler för autentiseringsmetoder,1.0
+Available QGIS Data Provider Plugins,Tillgängliga QGIS-insticksmoduler för datakällor,1.0
+Available Qt Database Plugins,Tillgängliga insticksmoduler för Qt-databaser,1.0
+Available Qt Image Plugins,Tillgängliga insticksmoduler för Qt-bilder,1.0
 Available SDKs,Tillgängliga SDK:er,1.0
 Available Scripts,Tillgängliga skript,1.0
 Available Sheets,Tillgängliga tabeller,1.0
@@ -38387,7 +38387,7 @@ Available methods are:,Tillgängliga metoder är:,1.0
 Available middleware,Tillgänglig middleware,1.0
 Available modes,Tillgängliga lägen,1.0
 Available networks,Tillgängliga nätverk,1.0
-Available new pluginviews,Tillgängliga nya insticksvyer,1.0
+Available new pluginviews,Tillgängliga nya vyer för insticksmoduler,1.0
 Available not installed packages,Tillgängliga icke installerade paket,1.0
 Available offline and online,Tillgänglig avmonterad och monterad,1.0
 Available offline only,Endast tillgänglig avmonterad,1.0
@@ -42903,7 +42903,7 @@ Blacklist,Svartlista,1.0
 Blacklist URL,Svartlista URL,1.0
 Blacklist cache TTL,Svartlista-cache TTL,1.0
 Blacklist segments,Svartlista segment,1.0
-Blacklist this plugin,Svartlista detta plugin,1.0
+Blacklist this plugin,Svartlista den här insticksmodulen,1.0
 Blacklisted,Svartlistad,1.0
 Blacklisted baud rates,Svartlistade porthastigheter,1.0
 Blacklisted files:,Svartlistade filer:,1.0
@@ -47461,8 +47461,8 @@ CJK mode,CJK-läge,1.0
 CJK squared font variant of,Kvadratisk CJK-typsnittsvariant av,1.0
 CJK symbols and punctuation,CJK-tecken och skiljetecken,1.0
 CKAN connectivity,CKAN-anslutning,1.0
-CKEditor 5 enabled configurable plugins,CKEditor 5 aktiverade konfigurerbara plugins,1.0
-CKEditor 5 plugin settings,Inställningar för CKEditor 5 plugin,1.0
+CKEditor 5 enabled configurable plugins,CKEditor 5 aktiverade konfigurerbara insticksmoduler,1.0
+CKEditor 5 plugin settings,Inställningar för CKEditor 5 insticksmodul,1.0
 CKEditor 5 settings,CKEditor 5 inställningar,1.0
 CLASS,KLASS,1.0
 CLASS IS integer IN alphabet-name,CLASS IS heltal IN alfabetnamn,1.0
@@ -54627,7 +54627,7 @@ Check Out,Checka ut,1.0
 Check PK unicity,Kontrollera unik PK,1.0
 Check Paired Directives,Kontrollera parade direktiv,1.0
 Check Phishing Url,Kontrollera nätfiskewebbadress,1.0
-Check Plugins Configuration,Kontrollera Plugins-konfigurationen,1.0
+Check Plugins Configuration,Kontrollera konfigurationen av insticksmoduler,1.0
 Check Policy?,Kontrollera policy?,1.0
 Check Prepared Article,Kontrollera förberedd artikel,1.0
 Check QGIS Version,Kontrollera Qgis version,1.0
@@ -54788,7 +54788,7 @@ Check single spaces between sentences.,Kontrollera enstaka mellanrum mellan ord.
 Check single spaces between words.,Kontrollera enstaka mellanrum mellan ord,1.0
 Check special regions,Kontrollera specialområden,1.0
 Check spelling,Kontrollera stavning,1.0
-Check spelling (with plugin).,Kontrollera stavning (med plugin).,1.0
+Check spelling (with plugin).,Kontrollera stavning med en insticksmodul.,1.0
 Check spelling as you type,Kontrollera stavningen medan du skriver,0.667
 Check spelling while I _type,Kontrollera stavning när jag skri_ver,1.0
 Check table,Kontrollera tabell,1.0
@@ -54985,7 +54985,7 @@ Checking password...,Kontrollerar lösenord...,1.0
 Checking password …,Kontrollerar lösenord …,1.0
 Checking password…,Kontrollerar lösenord…,1.0
 Checking project <%s> mapset <%s>,Kontrollerar projekt <%s> mapset <%s>,1.0
-Checking provider plugins,Kollar plugin för datakällor,1.0
+Checking provider plugins,Kontrollerar insticksmoduler för datakällor,1.0
 Checking reachability of account “%s”,Kontrollerar nåbarhet för kontot ”%s”,1.0
 Checking returned code,Kontrollerar returnerad kod,1.0
 Checking server settings…,Kontrollerar serverinställningar…,1.0
@@ -58408,7 +58408,7 @@ Close the Device Manager screen,Stäng skärmen Enhetshanteraren,1.0
 Close the Dialogue box,Stäng dialogrutan,1.0
 Close the Kexec MultiBoot Manager,Stäng Kexec MultiBoot Manager,1.0
 Close the Messages Window,Stäng meddelandefönstret,1.0
-Close the Plugin Browser screen,Stäng skärmen Plugin Browser,1.0
+Close the Plugin Browser screen,Stäng skärmen för insticksmodulbläddraren,1.0
 Close the active image view,Stäng den aktiva bildvyn,1.0
 Close the active window,Stäng det aktiva fönstret,1.0
 Close the bag,Stäng väskan,1.0
@@ -63054,7 +63054,7 @@ Configuring static files,Konfigurera statiska filer,1.0
 Configuring system settings,Konfigurerar systeminställningar,1.0
 Configuring system...,Konfigurerar system...,0.5
 Configuring taxonomy,Konfigurera taxonomi,1.0
-Configuring the Insert Date/Time Plugin,Konfigurera plugin-programmet Insert Date/Time,1.0
+Configuring the Insert Date/Time Plugin,Konfigurera insticksprogrammet Insert Date/Time,1.0
 Configuring the Processing Framework,Konfigurera ramverket för bearbetning,1.0
 Configuring the background layer,Konfigurera bakgrundslagret,1.0
 Configuring the debugger,Konfigurera felsökaren,1.0
@@ -67874,10 +67874,10 @@ Couldn't load PyQGIS.,Kunde inte ladda PyQGIS.,1.0
 Couldn't load PyQt.,Kunde inte ladda PyQt.,1.0
 Couldn't load QGIS utils.,Kunde inte ladda qgis.utils.,1.0
 Couldn't load SIP module.,Kunde inte läsa in SIP-modul.,1.0
-Couldn't load plugin '{0}',Kunde inte ladda plugin '{0}',1.0
+Couldn't load plugin '{0}',Kunde inte ladda insticksmodulen '{0}',1.0
 Couldn't load plugin:,Kunde inte ladda insticksprogrammet:,1.0
 Couldn't load qgis.user.,Kunde inte ladda qgis.user,1.0
-Couldn't load server plugin {0},Kunde inte ladda serverplugin {0},1.0
+Couldn't load server plugin {0},Kunde inte ladda serverinsticksmodul {0},1.0
 Couldn't load sha256,Kunde inte läsa in sha256,1.0
 Couldn't load sha512,Kunde inte läsa in sha512,1.0
 Couldn't load the camera,Kunde inte läsa in kameran,1.0
@@ -70525,7 +70525,7 @@ Crypto engine too old,Kryptomotorn är för gammal,1.0
 "Crypto operation failed:
 %s",Kryptoåtgärden misslyckades: %s,1.0
 Crypto payment,Kryptobetalning,1.0
-Crypto plugin for libblockdev,Kryptoplugin för libblockdev,1.0
+Crypto plugin for libblockdev,Kryptoinsticksmodul för libblockdev,1.0
 CryptoMaterial,KryptoMaterial,1.0
 CryptoObject,Kryptoobjekt,1.0
 Cryptocurrency donations,Kryptovalutedonationer,1.0
@@ -78888,7 +78888,7 @@ Delete these files?,Ta bort de här filerna?,1.0
 Delete these games,Tag bort dessa spel,1.0
 Delete these replays,Tag bort dessa repriser,1.0
 Delete this MyPaint brush,Ta bort denna MyPaint-pensel,1.0
-Delete this Plugin archive,Ta bort detta Plugin-arkiv,1.0
+Delete this Plugin archive,Ta bort detta insticksmodularkiv,1.0
 Delete this Qobuz playlist?,Ta bort denna Qobuz-spellista?,1.0
 Delete this account,Ta bort detta konto,1.0
 Delete this add-on,Radera detta tillägg,1.0
@@ -80577,7 +80577,7 @@ Device LLDP neighbors,LLDP-grannar för enhet,1.0
 Device List,Enhetslista,1.0
 Device Manager,Enhetshanterare,1.0
 Device Manager Actions,Åtgärder i Enhetshanteraren,1.0
-Device Mapper plugin for libblockdev,Device Mapper-plugin för libblockdev,1.0
+Device Mapper plugin for libblockdev,Device Mapper-insticksmodul för libblockdev,1.0
 Device Match Rule,Matchningsregel för enhet,0.667
 Device Monitoring Settings,Inställningar för enhetsövervakning,1.0
 Device Name,Enhetsnamn,0.706
@@ -81711,7 +81711,7 @@ Directory is not within repository,Katalogen är inte i arkivet,1.0
 Directory label,Katalogetikett,1.0
 Directory label:,Katalogetikett:,1.0
 Directory list,Kataloglista,1.0
-Directory listing (with plugin).,Kataloglistning (med plugin).,1.0
+Directory listing (with plugin).,Kataloglistning (med insticksmodul).,1.0
 Directory listing failed.,Kataloglistningen misslyckades.,1.0
 Directory must be set,Katalog måste anges,1.0
 Directory name,Katalognamn,1.0
@@ -81930,7 +81930,7 @@ Disable Page(s),Inaktivera sida (s),1.0
 Disable Panels,Avaktivera paneler,1.0
 Disable Picture in Picture,Inaktivera bild i bild,1.0
 Disable Pictures Panel,Avaktivera bildpanel,1.0
-Disable Plugin,Inaktivera plugin,0.4
+Disable Plugin,Inaktivera insticksmodulen,0.4
 Disable Plugins,Inaktivera insticksmoduler,1.0
 Disable Plymouth,Inaktivera Plymouth,1.0
 Disable Popup Auto-Hide,Inaktivera auto-dölj för popup,1.0
@@ -82180,7 +82180,7 @@ Disable parser warnings,Inaktivera tolkningsvarningar,1.0
 Disable password showing,Inaktivera lösenordsvisning,1.0
 Disable password-based authentication,Inaktivera lösenordsbaserad autentisering,1.0
 Disable passwords,Inaktivera lösenord,1.0
-Disable plugin,Inaktivera insticksmodul,0.75
+Disable plugin,Inaktivera insticksmodulen,0.75
 Disable preprocessing.,Avaktivera preprocessning.,1.0
 Disable print setup,Inaktivera utskriftsinställning,0.75
 Disable printing,Inaktivera utskrifter,1.0
@@ -82396,7 +82396,7 @@ Disabling Chkroot failed!,Inaktivering av Chkroot misslyckades!,1.0
 Disabling EGL VSync.,Inaktiverar EGL VSync.,1.0
 Disabling GLX VSync.,Inaktiverar GLX VSync.,1.0
 Disabling SQLite locking,Inaktivera SQLite-låsning,1.0
-Disabling a Plugin,Inaktivera ett plugin,1.0
+Disabling a Plugin,Inaktivera en insticksmodul,1.0
 Disabling a site-wide action,Inaktivera en webbplatsomfattande åtgärd,1.0
 Disabling actions,Inaktivera åtgärder,1.0
 Disabling comments,Inaktivera kommentarer,1.0
@@ -83554,7 +83554,7 @@ Display playback cursor in AudioFileProcessor,Visa uppspelningsmarkör i AudioFi
 Display playlist tree,Visa spellistträd,1.0
 Display playlists and their contents,Visa spellistor och deras innehåll,1.0
 Display plots inline:,Visar diagram på plats:,1.0
-Display plugin,Visa plugin,1.0
+Display plugin,Visa insticksmodulen,1.0
 Display population density,Visa befolkningsdensitet,1.0
 Display power mode.,Visa strömläge.,1.0
 Display precision of double numbers,Visa noggrannheten hos tal,1.0
@@ -85185,7 +85185,7 @@ Document Scanner,Dokumentbildläsare,1.0
 Document Sections,Dokumentsektioner,1.0
 Document Setup,Dokumentinställningar,1.0
 Document Statistics,Dokumentstatistik,1.0
-Document Statistics Plugin,Plugin för dokumentstatistik,1.0
+Document Statistics Plugin,Insticksmodul för dokumentstatistik,1.0
 Document Status,Dokumentstatus,1.0
 Document Structure,Dokumentstruktur,1.0
 Document Styles:,Dokumentstilar:,1.0
@@ -86129,8 +86129,8 @@ DownBow (Off/On),DownBow (av/på),1.0
 Downed Device Detection,Detektering av nedstängd enhet,1.0
 Downfall of the Dergue,Dergues fall,1.0
 Downgrade,Nedgradera,1.0
-Downgrade Experimental Plugin,Nedgradera experimentell plugin,1.0
-Downgrade Plugin,Nedgradera plugin,1.0
+Downgrade Experimental Plugin,Nedgradera experimentell insticksmodul,1.0
+Downgrade Plugin,Nedgradera insticksmodulen,1.0
 Downgrade conformance errors to warnings.,Nedgradera följsamhetsfel till varningar.,1.0
 Downgrade from <strong>%s</strong> to <strong>%s</strong>,Nedgradering från <strong>%s</strong> till <strong>%s</strong>,1.0
 Downgrade the following packages:,Nedgradera följande paket:,1.0
@@ -86230,7 +86230,7 @@ Download Path,Nerladdningsmapp,1.0
 Download Path (Albums),Nedladdningsmapp (album),1.0
 Download Path (Songs),Nedladdningsmapp (låtar),1.0
 Download Plugin,Hämta insticksmodul,1.0
-Download Plugins,Ladda ner plugins,1.0
+Download Plugins,Ladda ner insticksmoduler,1.0
 Download QGIS,Ladda ner QGIS,1.0
 Download QRCode,Ladda ner QR-kod,1.0
 Download Release,Ladda ner utgåva,1.0
@@ -86276,7 +86276,7 @@ Download again?,Försök igen?,1.0
 Download all data,Ladda ner all data,1.0
 Download already running.,Hämtning pågår redan.,1.0
 Download and Installation,Hämtning och installation,1.0
-Download and install Plugins,Ladda ner och installera plugins,1.0
+Download and install Plugins,Ladda ner och installera insticksmoduler,1.0
 Download and install cam,Ladda ner och installera cam,1.0
 Download and install the extension,Hämta ner och installera tillägget,1.0
 Download and manage Addons,Ladda ner och hantera tillägg,1.0
@@ -86445,7 +86445,7 @@ DownloadSize,HämtStorlek,1.0
 Download_File_Name,Ladda ner filnamn,1.0
 Downloadable Spelling Dictionaries,Nedladdningsbara stavningsordböcker,1.0
 Downloadable formats,Nedladdningsbara format,1.0
-Downloadable plugins,Nedladdningsbara plugins,1.0
+Downloadable plugins,Nedladdningsbara insticksmoduler,1.0
 Downloaded,Hämtat,0.545
 Downloaded %(cur)sB of %(total)sB,Laddat ner %(cur)sB av %(total)sB,1.0
 Downloaded %s,Hämtade ner %s,1.0
@@ -86565,7 +86565,7 @@ Downloading package data…,Hämtar ner paketdata…,1.0
 Downloading packages,Hämtar paket,0.727
 Downloading playlist file failed,Hämtning av spellista misslyckades,1.0
 Downloading playlist file...,Hämtar spellistefil...,1.0
-Downloading plugin information. Please wait...,Nedladdning av plugin-information. Vänligen vänta...,1.0
+Downloading plugin information. Please wait...,Nedladdning av information om insticksmoduler. Vänligen vänta...,1.0
 Downloading podcast,Hämtar poddsändning,1.0
 Downloading release information,Nedladdning av releaseinformation,1.0
 Downloading repository information,Hämtar förrådsinformation,0.667
@@ -92611,7 +92611,7 @@ Enable Kernel Hashes,Aktivera Kernel Hashes,1.0
 Enable Kexec MultiBoot,Aktivera Kexec MultiBoot,1.0
 Enable Keyboard Control,Aktivera tangentbordskontroll,1.0
 Enable Kiosk Mode,Aktivera kioskläge,1.0
-Enable Kodi Companion (server plugin),Aktivera Kodi Companion (serverplugin),1.0
+Enable Kodi Companion (server plugin),Aktivera Kodi Companion (serverinsticksmodul),1.0
 Enable Kodi Intro Movie,Aktivera Kodi introfilm,1.0
 Enable Kodi version check?,Aktivera Kodi versionskontroll?,1.0
 Enable KodiDirect capture,Aktivera KodiDirect inspelning,1.0
@@ -92916,7 +92916,7 @@ Enable UUIDs:,Aktivera UUID:er:,1.0
 Enable Undo/Redo System,Aktivera Ångra/Redo-system,1.0
 Enable Unicode input,Aktivera Unicode-inmatning,1.0
 Enable Unofficial Achievements,Aktivera inofficiella prestationer,1.0
-Enable Unsafe Plugin Installs,Aktivera osäkra plugin-installationer,0.5
+Enable Unsafe Plugin Installs,Aktivera osäkra installationer av insticksmoduler,0.5
 Enable Usage Statistics Reporting,Aktivera statistikrapportering,1.0
 Enable Use of Graph Permissions,Aktivera användning av diagrambehörigheter,1.0
 Enable User,Aktivera användare,1.0
@@ -92932,7 +92932,7 @@ Enable VNET header,Aktivera VNET-huvud,1.0
 Enable VP9 video,Aktivera VP9-video,1.0
 Enable VPS,Aktivera VPS,1.0
 Enable VPS on instant records,Aktivera VPS på omedelbara poster,1.0
-Enable VPS-Plugin,Aktivera VPS-plugin,1.0
+Enable VPS-Plugin,Aktivera VPS-insticksmodulen,1.0
 Enable VSync,Aktivera VSync,1.0
 Enable Variable Management,Aktivera variabelhantering,1.0
 Enable Variation Trees,Aktivera variationsträd,1.0
@@ -94064,7 +94064,7 @@ Enabled shuffle mode: %s,Aktivera blandningsläge: %s,1.0
 Enabled shutdown menu options,Aktiverade alternativ för avstängningsmeny,1.0
 Enabled submenu buttons,Aktiverade undermenyknappar,1.0
 Enabled text format %format.,Aktiverat textformat %format.,1.0
-Enabled these plugins: (%plugins).,Aktiverade dessa plugins: (%plugins).,1.0
+Enabled these plugins: (%plugins).,Aktiverade dessa insticksmoduler: (%plugins).,1.0
 Enabled two-finger button-click emulation,Aktivera två-fingrars knapptrycks-efterlikning,1.0
 Enabled/disabled,Aktiverad/inaktiverad,1.0
 Enabled:,Aktiverad:,1.0
@@ -94119,7 +94119,7 @@ Enabling IMAP extensions,Aktiverar IMAP-utökningar,1.0
 Enabling JSON1 extension on SQLite,Aktivera JSON1-tillägget på SQLite,1.0
 Enabling PHP-TUF protection,Aktivering av PHP-TUF-skydd,1.0
 Enabling Paint mode.,Aktivering av Paint-läge.,1.0
-Enabling a Plugin,Aktivera ett plugin,1.0
+Enabling a Plugin,Aktivera en insticksmodul,1.0
 Enabling a built-in extension,Aktivering av en inbyggd förlängning,1.0
 Enabling and disabling maintenance mode,Aktivering och inaktivering av underhållsläge,1.0
 Enabling and disabling views,Aktivera och inaktivera vyer,1.0
@@ -94686,7 +94686,7 @@ End: %d,Slut: %d,1.0
 End: 0,Slut: 0,1.0
 End?,Slut?,1.0
 Ended,Slutade,1.0
-Enderal Support Plugin,Plugin för stöd av Enderal,1.0
+Enderal Support Plugin,Insticksmodul för stöd av Enderal,1.0
 Ending,Slut,0.6
 Ending Banner,Slutbaner,1.0
 Ending Banner:,Slutblad:,1.0
@@ -96674,7 +96674,7 @@ Error exchanging credentials,Fel vid utbyte av kreditiv,1.0
 Error executing EQL command,Fel vid körning av EQL-kommando,1.0
 Error executing algorithm,Fel vid körning av algoritmen,1.0
 Error executing mkvmerge,Fel vid körning av mkvmerge,1.0
-Error executing plugin,Fel vid exekvering av plugin,1.0
+Error executing plugin,Fel vid exekvering av insticksmodul,1.0
 Error executing the delete query.,Fel vid körning av raderingsfrågan.,1.0
 Error exporting bookmark file,Fel vid export av bokmärkesfil,1.0
 Error expunging message,Fel vid radering av meddelande,1.0
@@ -98462,7 +98462,7 @@ Example Application,Exempelprogram,1.0
 Example Authorize URL,Exempel auktoriserings-URL,1.0
 Example KMediaSession Player,Exempel KMediaSession-spelare,1.0
 Example Path:,Exempelsökväg:,1.0
-Example Plugin Settings,Inställningar för exempelplugin,1.0
+Example Plugin Settings,Inställningar för exempelinsticksmodul,1.0
 Example Presets menu.,Exempel meny Presets.,1.0
 Example Python extension,Exempel på Python-utökning,1.0
 Example Scripts,Exempelskript,1.0
@@ -100886,7 +100886,7 @@ Extended M3U,Utökad M3U,1.0
 Extended Menu,Utökad meny,1.0
 Extended Menu Page:,Utökad menysida:,1.0
 Extended Net,Utvidgat nät,0.5
-Extended Networksetup Plugin...,Utökat plugin för nätverksuppdatering...,1.0
+Extended Networksetup Plugin...,Utökat insticksmodul för nätverksuppdatering...,1.0
 Extended Partition,Utökad partition,1.0
 Extended Selection On,Utökad markering på,1.0
 Extended Setup...,Utökad inställning...,1.0
@@ -100929,7 +100929,7 @@ Extending:,Förlängning:,1.0
 Extends,Utökar,1.0
 Extensibility,Utökad tillgänglighet,1.0
 Extensible analysis environment,Utökad analysmiljö,1.0
-Extensible plugin architecture,Utökad plugin-arkitektur,1.0
+Extensible plugin architecture,Utökad insticksmodularkitektur,1.0
 Extension,Tillägg,0.444
 Extension &Blacklist,Svartlistade &utökningar,1.0
 Extension (%S),Tillägg (%S),1.0
@@ -101141,7 +101141,7 @@ External Storage %s,Extern lagring %s,1.0
 External Subtitles,Externa undertexter,1.0
 External Tools,Externa verktyg,1.0
 External Tools Manager,Hantera externa verktyg,1.0
-External Tools Plugin,Plugin för externa verktyg,1.0
+External Tools Plugin,Insticksmodul för externa verktyg,1.0
 External Tools and Applications,Externa verktyg och applikationer,1.0
 External Type,Extern typ,1.0
 External URIs,Externa URI:er,1.0
@@ -104595,7 +104595,7 @@ Fetch Cover Art,Hämta omslagsbilder,1.0
 Fetch DDTSS statuses on load,Hämta DDTSS-status vid inläsning,1.0
 Fetch Error,Hämtningsfel,1.0
 Fetch Items,Hämta element,1.0
-Fetch Latest Plugin Archives,Hämta senaste plugin-arkiv,1.0
+Fetch Latest Plugin Archives,Hämta senaste insticksmodularkiv,1.0
 Fetch List,Hämta lista,1.0
 Fetch Meta Data,Hämta metadata,1.0
 Fetch Packages,Hämta paket,1.0
@@ -105079,7 +105079,7 @@ File Browser Filter Pattern,Filbläddrarens filtermönster,1.0
 File Browser Main,Filbläddrare Huvud,1.0
 File Browser Mode,Läge för filbläddrare,1.0
 File Browser Pane,Filbläddrarpanel,1.0
-File Browser Pane Plugin,Plugin för filbläddrare,1.0
+File Browser Pane Plugin,Insticksmodul för filbläddrare,1.0
 File Browser Panel,Filbläddrarpanel,1.0
 File Browser Root Directory,Filbläddrarens rotkatalog,1.0
 File Browser Virtual Root Directory,Filbläddrarens virtuella rotkatalog,1.0
@@ -112855,7 +112855,7 @@ GC time:,GC-tid:,1.0
 GCC %s Cross-Compiler (System),GCC %s korskompilator (System),1.0
 GCC OpenMP (GOMP) support library,GCC OpenMP (GOMP) stödbibliotek,1.0
 GCC Quad-Precision Math Library (32bit),GCC Quad-Precision Math Library (32-bitars),1.0
-GCC cc1 plugin for GDB,GCC cc1-plugin för GDB,1.0
+GCC cc1 plugin for GDB,GCC cc1-insticksmodul för GDB,1.0
 GCC support library,GCC stödbibliotek,1.0
 GCC support library (64bit),GCC-stödbibliotek (64 bitar),1.0
 GCC support library (amd64),GCC-stödbibliotek (amd64),1.0
@@ -113545,7 +113545,7 @@ GRAPHICS CHIP TYPE,GRAFIKKORTSTYP,1.0
 GRAPHICS MEMORY,GRAFIKMINNE,1.0
 GRAPHICS PLUGIN,GRAFIKINSTICKSMODUL,1.0
 GRAPHICS RENDERER,GRAFIKRENDERARE,1.0
-GRASS %1 (deprecated plugin),GRASS %1 (föråldrad plugin),1.0
+GRASS %1 (deprecated plugin),GRASS %1 (föråldrad insticksmodul),1.0
 GRASS %1 vector provider,GRASS %1 vektor leverantör,1.0
 GRASS ASCII vector format,GRASS ASCII-vektorformat,1.0
 GRASS Addons <%s> not found,GRASS Addons <%s> hittades inte,1.0
@@ -113641,7 +113641,7 @@ GSettings desktop-wide schemas,GSettings-scheman för hela skrivbordet,1.0
 GSocketControlMessage not supported on Windows,GSocketControlMessage stöds inte på Windows,1.0
 GStreamer Based Decoder,Avkodare baserad på GStreamer,1.0
 GStreamer Element “%s”,GStreamer-element ”%s”,1.0
-GStreamer FDK AAC plugins,GStreamer FDK AAC-plugins,1.0
+GStreamer FDK AAC plugins,GStreamer FDK Aac-insticksmoduler,1.0
 GStreamer GL libraries,GStreamer GL-bibliotek,1.0
 GStreamer Matroska muxer (%s),GStreamer Matroska-multiplexor (%s),1.0
 GStreamer OpenH264 video encoder (%s),GStreamer OpenH264-videokodare (%s),1.0
@@ -113657,9 +113657,9 @@ GStreamer element %s,GStreamer-elementet %s,1.0
 GStreamer error: clock problem.,GStreamer-fel: klockproblem.,1.0
 GStreamer error: negotiation problem.,GStreamer-fel: förhandlingsproblem.,1.0
 GStreamer extra plugins,Extra GStreamer-insticksmoduler,1.0
-GStreamer plugin for ALSA,GStreamer-plugin för ALSA,1.0
-GStreamer plugin for GTK+3,GStreamer-plugin för GTK+3,1.0
-GStreamer plugins for GL,GStreamer-plugins för GL,1.0
+GStreamer plugin for ALSA,Gstreamer-insticksmodul för ALSA,1.0
+GStreamer plugin for GTK+3,Gstreamer-insticksmodul för GTK+3,1.0
+GStreamer plugins for GL,Gstreamer-insticksmoduler för GL,1.0
 GStreamer port,Överföring till Gstreamer,1.0
 GStreamer x264 video encoder (%s),GStreamer x264-videokodare (%s),1.0
 GTAMSAnalyzer,GTAMS Analyzer,1.0
@@ -129325,9 +129325,9 @@ Indefinite,Obestämd tid,1.0
 Indefinitely,Ingen gräns,0.5
 Inden_t,Indr_ag,1.0
 Indent,Indrag,0.6
-Indent (with plugin).,Indrag (med plugin).,1.0
+Indent (with plugin).,Indrag (med insticksmodul).,1.0
 Indent :kbd:`Tab`,Indrag :kbd:`Tab`,1.0
-Indent Lines Plugin,Indragna linjer Plugin,1.0
+Indent Lines Plugin,Indragna linjer Insticksmodul,1.0
 Indent Mode,Indragningsläge,1.0
 Indent Selection,Val av indrag,1.0
 Indent Selections on Tab,Indentera markeringar vid tabb,1.0
@@ -130938,7 +130938,7 @@ Insert Date / Time,Infoga datum / tid,1.0
 Insert Date Content Control,Infoga innehållskontroll för datum,1.0
 Insert Date and Time,Infoga datum och tid,1.0
 Insert Date/Time,Infoga datum/tid,1.0
-Insert Date/Time Plugin,Plugin för att infoga datum/tid,1.0
+Insert Date/Time Plugin,Insticksmodul för att infoga datum/tid,1.0
 Insert Date…,Infoga datum…,1.0
 Insert Db Major,Infoga Db Dur,1.0
 Insert Disc,Mata in skiva,1.0
@@ -131674,7 +131674,7 @@ Install Django,Installera Django,1.0
 Install Documentation…,_Installera dokumentation…,1.0
 Install Duration,Installationstid,1.0
 Install Error,Installationsfel,1.0
-Install Experimental Plugin,Installera experimentell plugin,1.0
+Install Experimental Plugin,Installera experimentell insticksmodul,1.0
 Install Extension,Installera tillägg,0.818
 Install Extensions,Installera tillägg,1.0
 Install Failed,Installation misslyckades,0.429
@@ -131808,7 +131808,7 @@ Install for POSIX type shells,Installera för skal av POSIX-typ,1.0
 Install from Blender,Installera från Blender,1.0
 Install from Disk,Installera från diskett,0.75
 Install from Disk...,Installera från disk...,1.0
-Install from Downloaded Plugins,Installera från nedladdade plugins,1.0
+Install from Downloaded Plugins,Installera från nedladdade insticksmoduler,1.0
 Install from F-Droid,Installera från F-Droid,1.0
 Install from Folder…,Installera från katalog…,1.0
 Install from Google Play,Installera från Google Play,1.0
@@ -131834,7 +131834,7 @@ Install mod above...,Installera mod ovan...,1.0
 Install mod below...,Installera mod nedan...,1.0
 Install mod inside...,Installera mod inuti...,1.0
 Install mod...,Installera mod...,1.0
-Install new Plugins...,Installera nya tillägg...,1.0
+Install new Plugins...,Installera nya insticksmoduler…,1.0
 Install new theme,Installera nytt tema,1.0
 Install on home screen,Installera på hemskärmen,1.0
 Install option: <strong>%1</strong>,Installations alternativ: <strong>%1</strong>,1.0
@@ -131980,7 +131980,7 @@ Installed Libraries,Installerade bibliotek,1.0
 Installed NAND Titles,Installerade NAND-titlar,1.0
 Installed Packages:,Installerade paket:,1.0
 Installed Platforms,Installerade plattformar,1.0
-Installed Plugins,Installerade plugins,0.4
+Installed Plugins,Installerade insticksmoduler,0.4
 Installed SD Titles,Installerade SD-titlar,1.0
 Installed SDKs,Installerade SDK:er,1.0
 Installed Size,Installerad storlek,1.0
@@ -131992,7 +131992,7 @@ Installed Updates,Installerade uppdateringar,1.0
 Installed Version,Installerad version,1.0
 Installed and Active,Installerad och aktiv,1.0
 Installed and Inactive,Installerad och inaktiv,1.0
-Installed authentication method plugins,Installerade plugin för autentiseringsmetod,1.0
+Installed authentication method plugins,Installerade insticksmodul för autentiseringsmetod,1.0
 Installed configuration for %recipe recipe.,Installerad konfiguration för %recipe recept.,1.0
 Installed control file information,Installerad kontrollfilsinformation för,1.0
 Installed file,Installerade fil,1.0
@@ -132133,7 +132133,7 @@ Installing packages…,Installerar paket…,1.0
 Installing plugin from %(url)s...,Installerar tillägg från %(url)s...,1.0
 Installing plugin from uploaded file...,Installerar tillägg från uppskickad fil...,1.0
 Installing plugin...,Installerar tillägg...,1.0
-Installing plugin:,Installerar plugin:,1.0
+Installing plugin:,Installerar insticksmodul:,1.0
 Installing plugins from uploaded file...,Installerar tillägg från uppladdad fil...,1.0
 Installing plugins...,Installerar tillägg...,1.0
 Installing project,Installerar projekt,1.0
@@ -132529,7 +132529,7 @@ Integrating validation,Integrering av validering,1.0
 Integrating with :mod:`django.contrib.sitemaps`,Integrering med :mod:`django.contrib.sitemaps`,1.0
 Integrating with Weblate,Integrering med Weblate,1.0
 Integration,Integrering,1.0
-Integration (i.e. Outlook plugin),Integration (t.ex. Outlook-plugin),1.0
+Integration (i.e. Outlook plugin),Integration (t.ex. Outlook-insticksmodul),1.0
 Integration API,Integrations-API,1.0
 Integration Type,Typ av integration,0.75
 Integration by left hand rule,Integration med vänster rektangelregel,1.0
@@ -136772,7 +136772,7 @@ JPEG Interchange Format,JPEG Interchange-format,0.6
 JPEG Interchange Format Length,JPEG Interchange-formatlängd,0.6
 JPEG Procedure,JPEG-procedur,1.0
 JPEG Quality,JPEG-kvalitet,1.0
-JPEG XL Plugin for gdk-pixbuf,JPEG XL-plugin för gdk-pixbuf,1.0
+JPEG XL Plugin for gdk-pixbuf,JPEG Xl-insticksmodul för gdk-pixbuf,1.0
 JPEG XL container,JPEG XL-behållare,1.0
 JPEG XL image,JPEG XL-bild,1.0
 JPEG XR image,JPEG XR-bild,1.0
@@ -140438,10 +140438,10 @@ LV Name,LV-namn,1.0
 LV Path,LV-sökväg,1.0
 LV2 plugins host for JACK,LV2-insticksvärd för JACK,1.0
 LV2 synths host for JACK,LV2-syntvärd för JACK,1.0
-LVM DBus plugin for libblockdev,LVM DBus-plugin för libblockdev,1.0
+LVM DBus plugin for libblockdev,LVM Dbus-insticksmodul för libblockdev,1.0
 LVM LV name,LVM LV namn,1.0
 LVM Storage,LVM-lagring,1.0
-LVM plugin for libblockdev,LVM-plugin för libblockdev,1.0
+LVM plugin for libblockdev,Lvm-insticksmodul för libblockdev,1.0
 LVM-Thin Storage,LVM tunn lagring,1.0
 LVM2 D-Bus daemon,LVM2 D-Bus-daemon,1.0
 LVM2 command library,LVM2-kommandobibliotek,1.0
@@ -143175,7 +143175,7 @@ Lens Cover Present,Objektivskydd närvarande,1.0
 Lens Data,Objektivdata,1.0
 Lens Distortion,Linsförvrängning,1.0
 Lens Distortion Estimator,Beräkning av linsdistorsion,1.0
-Lens Distortion Estimator Plug-in,Plug-in för beräkning av linsdistorsion,1.0
+Lens Distortion Estimator Plug-in,Insticksmodul för linsförvrängningsberäkning,1.0
 Lens Distortion Node,Linsförvrängning Node,1.0
 Lens Distortion Node.,Linsförvrängning Node.,1.0
 Lens Distortion Parameters,Parametrar för objektivdistorsion,1.0
@@ -146354,7 +146354,7 @@ Load a keyboard layout.,Läs in en tangentbordslayout.,1.0
 Load a multiboot 2 module.,Läs in en multiboot 2-modul.,1.0
 Load a new song,Läs in en ny sång,1.0
 Load a plugin,Läs in en insticksmodul,1.0
-Load a plugin library,Ladda ett plugin-bibliotek,1.0
+Load a plugin library,Ladda ett insticksmodulbibliotek,1.0
 Load a preset,Ladda en förinställning,0.667
 Load a saved game.,Läs in ett sparat spel.,1.0
 Load a script file,Ladda en skriptfil,1.0
@@ -146482,7 +146482,7 @@ Load particle file,Läs in partikelfil,1.0
 Load person,Läs in person,1.0
 Load persons,Läs in personer,1.0
 Load play list,Ladda spellista,1.0
-Load plugins,Läs in plugins,1.0
+Load plugins,Läs in insticksmoduler,1.0
 Load position file name?,Läs in positionsfilsnamn?,1.0
 Load previous feed,Ladda föregående flöde,1.0
 Load previous folder,Ladda föregående mapp,1.0
@@ -146535,7 +146535,7 @@ Load the Standard Palette Set,Ladda standardpalettuppsättningen,1.0
 Load the selected shortcut set,Läs in den valda genvägsuppsättningen,1.0
 Load this game,Läs in detta spel,1.0
 Load this image,Läs in denna bild,1.0
-Load this plugin,Ladda detta plugin,1.0
+Load this plugin,Ladda den här insticksmodulen,1.0
 Load this replay,Läs in denna repris,1.0
 Load time:,Laddningstid:,1.0
 Load title from page,Hämta titel från sidan,1.0
@@ -146575,7 +146575,7 @@ Loaded CA certificate '%s',Läste in CA-certifikatet ”%s”,1.0
 Loaded CD Image: %s,Läste in CD-avbildning: %s,1.0
 Loaded CRL file '%s',Läste in CRL-filen ”%s”,1.0
 Loaded Hours,Timmar laddad,1.0
-Loaded Plugins,Laddade plugins,1.0
+Loaded Plugins,Laddade insticksmoduler,1.0
 Loaded SBI file: %s.,Läste in SBI-fil: %s.,1.0
 Loaded Wintun v%lu.%lu,Läste in Wintun v%lu.%lu,1.0
 Loaded a sub component,En underkomponent lästes in,1.0
@@ -146662,7 +146662,7 @@ Loading PDF,Läser in PDF,1.0
 Loading PVR Channels...,Laddar... PVR Kanaler...,1.0
 Loading Packages,Läser in paket,1.0
 Loading Patterns,Läser in mönster,1.0
-Loading Plugins,Läser in Plugin,1.0
+Loading Plugins,Läser in Insticksmodul,1.0
 Loading Python support,Läser in pythonstöd,1.0
 Loading QGIS 2.x compositions,Läser in QGIS 2.x komponerare,1.0
 Loading README content,Laddar README-innehåll,1.0
@@ -148582,7 +148582,7 @@ Loop count,Antal omgångar,1.0
 Loop de Loop,Looping,1.0
 Loop detected,Loop upptäckt,1.0
 Loop detected by LDAP,Slinga upptäckt av LDAP,1.0
-Loop device plugin for libblockdev,Loop-enhetsplugin för libblockdev,1.0
+Loop device plugin for libblockdev,Loop-enhetsinsticksmodul för libblockdev,1.0
 Loop end,Loop slut,1.0
 Loop for the list elements:,Loop för listposterna:,1.0
 Loop in a Mesh data-block,Loop i ett Mesh-datablock,1.0
@@ -149453,7 +149453,7 @@ MCH (Mechanism),MCH (mekanism),1.0
 MCM Configuration,MCM-konfiguration,1.0
 MCU 8051 IDE,Integrerad utvecklingsmiljö för MCU 8051,1.0
 MCU option requires a name,MCU-flagga kräver ett namn,1.0
-MD RAID plugin for libblockdev,MD RAID-plugin för libblockdev,1.0
+MD RAID plugin for libblockdev,MD Raid-insticksmodul för libblockdev,1.0
 MD2 with RSA,MD2 med RSA,1.0
 "MD2, with EMSA3","MD2, med EMSA3",1.0
 MD4 hash,MD4-hash,1.0
@@ -149835,7 +149835,7 @@ MS PowerPoint Document,MS PowerPoint dokument,1.0
 MS PowerPoint Show,MS PowerPoint-bildspel,1.0
 MS PowerPoint Template,MS PowerPoint-mall,1.0
 MS SQL Server Connection,MS SQL Server-anslutning,1.0
-MS SQL Server Provider,MS SQL Server-dataplugin,1.0
+MS SQL Server Provider,MS SQL Server-datainsticksmodul,1.0
 MS Visio Importer,MS Visio-importerare,1.0
 MS Word document,MS Word dokument,1.0
 MS Word support (requires openOffice/libreOffice),MS Word stöd (kräver OpenOffice/LibreOffice),1.0
@@ -151230,8 +151230,8 @@ Manage Passwords,Hantera lösenord,1.0
 Manage Personal Access Token,Hantera personlig åtkomsttoken,1.0
 Manage Play Time,Hantera speltid,1.0
 Manage Players,Hantera spelare,1.0
-Manage Plugins,Hantera plugins,0.667
-Manage Plugins…,Hantera plugins…,1.0
+Manage Plugins,Hantera insticksmoduler,0.667
+Manage Plugins…,Hantera insticksmoduler…,1.0
 Manage Profiles,Hantera profiler,1.0
 Manage Profiles...,Hantera profiler...,1.0
 Manage Profiles…,Hantera profiler …,1.0
@@ -155854,8 +155854,8 @@ Meta-documentation and miscellany,Metadokumentation och diverse,1.0
 Meta-package for FM and Driver,Metapaket för FM och drivrutin,1.0
 MetaDataJobBase,Metadata-jobbas,1.0
 MetaSearch,MetaSök,1.0
-MetaSearch plugin,MetaSök-plugin,1.0
-MetaSearch plugin help,Hjälp för MetaSök-plugin,1.0
+MetaSearch plugin,MetaSök-insticksmodul,1.0
+MetaSearch plugin help,Hjälp för MetaSök-insticksmodul,1.0
 MetaStrip,Meta-remsa,1.0
 Meta_l (MS-compatible),Metal_l (MS-kompatibel),1.0
 Metaball,Metaboll,1.0
@@ -155959,7 +155959,7 @@ Metallicity of host star,Värdstjärnans metallicitet,1.0
 Metallized Paint,Metallfärg,1.0
 Metallized Ridge,Metalliserad kulle,1.0
 Metalness,Metalliskhet,1.0
-Metapackage package for MythTV plugins,Metapaket för MythTV-plugins,1.0
+Metapackage package for MythTV plugins,Metapaket för Mythtv-insticksmoduler,1.0
 Metaserver Lobby,Metaserverlobby,1.0
 Metaserver did not answer,Metaservern svarade inte,1.0
 Metatag,Metatagg,1.0
@@ -157513,7 +157513,7 @@ Missing files or folders,Saknade filer eller mappar,1.0
 Missing files: %s,Saknar filer: %s,1.0
 Missing filter,Saknar filter,1.0
 Missing filter expression.,Filteruttryck saknas.,1.0
-Missing filter plugin: %filter.,Saknar plugin för filter: %ffilter.,1.0
+Missing filter plugin: %filter.,Saknar insticksmodul för filter: %ffilter.,1.0
 Missing filter type,Saknar filtertyp,1.0
 Missing folder.,Mapp saknas.,1.0
 Missing forced substitution terminator ':',Saknar tvingande ersättningsterminator ”:”,1.0
@@ -157648,7 +157648,7 @@ Missing resource in URI,Saknar resurs i URI,1.0
 Missing resources,Saknar resurser,1.0
 Missing restrict-file-name type,restrict-file-name-typ saknas,1.0
 Missing right parenthesis at %C,Saknad högerparentes vid %C,1.0
-Missing row plugin,Saknar plugin för rad,1.0
+Missing row plugin,Saknar insticksmodul för rad,1.0
 Missing scheme in URI,Saknar schema i URI,1.0
 Missing script files,Saknade skriptfiler,1.0
 Missing scsi_host PCI address element,Saknat PCI-adresselement till scsi_host,1.0
@@ -157671,7 +157671,7 @@ Missing stop address.,Saknar stoppadress.,1.0
 Missing storage block path,Saknad lagringsblockssökväg,1.0
 Missing storage host block path,Saknad lagringsvärdblockssökväg,1.0
 Missing string continuation record.,Saknar fortsättande post för sträng.,1.0
-Missing style plugin,Saknar plugin för stil,1.0
+Missing style plugin,Saknar insticksmodul för stil,1.0
 Missing surface mesh,Saknar ytnät,1.0
 Missing symbol,Symbol saknas,1.0
 Missing symbol 'dia_plugin_init',Symbolen ”dia_plugin_init” saknas,1.0
@@ -159059,7 +159059,7 @@ Morphological description,Morfologisk beskrivning,1.0
 Morphological profiles,Morfologiska profiler,1.0
 Morphologically:,Morfologiskt:,1.0
 Morphology,Morfologi,1.0
-Morrowind Support Plugin,Plugin för stöd för Morrowind,1.0
+Morrowind Support Plugin,Insticksmodul för stöd för Morrowind,1.0
 Morse value: %1,Morsevärde: %1,1.0
 Mortar,Murbruk,0.6
 Mortar Size,Storlek på murbruk,1.0
@@ -159069,7 +159069,7 @@ Mosaic,Mosaik,1.0
 Mosaic Camera,Kameramosaik,1.0
 Mosaic Camera Configuration,Konfiguration för kameramosaik,1.0
 Mosaic Camera Overlay,Överlägg för mosaikkamera,1.0
-Mosaic Camera Plug-in,Kameramosaik-plugin,1.0
+Mosaic Camera Plug-in,Kameramosaik-insticksmodul,1.0
 Mosaic Tiles,Mosaikplattor,1.0
 Mosaic alignment,Mosaikjustering,1.0
 Mosaic bridge,Mosaikbrygga,1.0
@@ -161038,7 +161038,7 @@ Multipart JPEG muxer,Multipart JPEG-muxer,1.0
 Multipart Subject,Flerdelat ämne,1.0
 Multipart to singleparts,Multipart till singelpart,1.0
 Multipass ratecontrol,Multipass hastighetskontroll,1.0
-Multipath plugin for libblockdev,Multipath-plugin för libblockdev,1.0
+Multipath plugin for libblockdev,Multipath-insticksmodul för libblockdev,1.0
 Multipathed devices,Flervägsenheter,1.0
 Multiplayer,Flera spelare,0.571
 Multiplayer Demo,Flerspelardemo,1.0
@@ -161163,7 +161163,7 @@ Multiple of grid spacing,Multipel av rutnätsavstånd,1.0
 Multiple operations,Multipel räkneoperation,1.0
 Multiple pages support,Stöd för flera sidor,1.0
 Multiple paths are allowed.,Flera sökvägar är tillåtna.,1.0
-Multiple plugin updates are available,Flera uppdateringar av plugin tillgängliga,1.0
+Multiple plugin updates are available,Flera uppdateringar av insticksmodul tillgängliga,1.0
 Multiple press interval,Tidsintervall för flera tryckningar,1.0
 Multiple principal entries in database,Flera huvudnamnsposter i databasen,1.0
 Multiple problems found,Flera problem hittades,1.0
@@ -161762,7 +161762,7 @@ My feet hurt..,Fötterna värker..,1.0
 My first action,Min första åtgärd,1.0
 My first keyboard,Mitt första tangentbord,1.0
 My first mouse,Min första mus,1.0
-My first plugin action,Min första pluginfunktion,0.5
+My first plugin action,Min första insticksmodulfunktion,0.5
 My first raster module,Min första rastermodul,1.0
 My first vector module,Min första vektormodul,1.0
 My first word processor,Min första ordbehandlare,1.0
@@ -162495,7 +162495,7 @@ NV-CONTROL X extension (runtime library),NV-CONTROL X-tillägg (körningsbibliot
 NVBLAS runtime library,NVBLAS-körningsbibliotek,1.0
 NVDEC emulation:,NVDEC-emulering:,1.0
 NVDIMM Device,NVDIMM-enhet,1.0
-NVDIMM plugin for libblockdev,NVDIMM-plugin för libblockdev,1.0
+NVDIMM plugin for libblockdev,Nvdimm-insticksmodul för libblockdev,1.0
 NVENC Video Encoding runtime library,NVENC-bibliotek för videokodning,1.0
 NVIDIA ACCINJ Library (64-bit),NVIDIA ACCINJ-bibliotek (64-bitars),1.0
 NVIDIA CUDA Runtime Library,NVIDIA CUDA-körningsbibliotek,1.0
@@ -162539,7 +162539,7 @@ NVMe management library (development),NVMe-hanteringsbibliotek (utveckling),1.0
 NVMe management library (library),NVMe-hanteringsbibliotek (bibliotek),1.0
 NVMe management tool,NVMe-hanteringsverktyg,1.0
 NVMe namespace can't be zero,NVMe-namnrymden kan inte vara noll,1.0
-NVMe plugin for libblockdev,NVMe-plugin för libblockdev,1.0
+NVMe plugin for libblockdev,Nvme-insticksmodul för libblockdev,1.0
 NVRAM STORAGE,NVRAM-LAGRING,1.0
 NVSwitch Configuration and Query library,NVSwitch-konfigurations- och frågebibliotek,1.0
 NW,NV,1.0
@@ -162955,7 +162955,7 @@ Name of the new theme,Namn på det nya temat,1.0
 Name of the object.,Objektets namn.,1.0
 Name of the output file,Namn på utmatningsfilen,1.0
 Name of the pie menu,Namn på cirkelmenyn,1.0
-Name of the plugin,Namn på plugin-programmet,1.0
+Name of the plugin,Namn på insticksprogrammet,1.0
 Name of the profile,Namn på profilen,1.0
 Name of the query,Namn på frågan,1.0
 Name of the replacement,Namn på ersättaren,1.0
@@ -163578,8 +163578,8 @@ Neargreen,Närgröna,1.0
 Neat Videocard TOP,Snyggt grafikkort TOP,1.0
 Nebula,Nebulosa,1.0
 Nebula Textures,Nebulosatexturer,1.0
-Nebula Textures Plug-in Configuration,Konfigurera Nebulosatexturplugin,1.0
-Nebula Textures Plugin,Nebulosatexturplugin,1.0
+Nebula Textures Plug-in Configuration,Konfigurera Nebulosatexturinsticksmodul,1.0
+Nebula Textures Plugin,Nebulosatexturinsticksmodul,1.0
 Nebula background,Nebulosabakgrund,1.0
 Nebula hints,Nebulosahjälp,1.0
 Nebula names,Nebulosanamn,1.0
@@ -163714,7 +163714,7 @@ Negotiating encryption...,Förhandlar kryptering...,1.0
 Negotiating relay information,Förhandlar reläinformation,1.0
 Negotiator weights,Förhandlarens vikter,1.0
 Negros Occidental [2],Negros Occidental,1.0
-Nehrim Support Plugin,Plugin för stöd för Nehrim,1.0
+Nehrim Support Plugin,Insticksmodul för stöd för Nehrim,1.0
 Neighbor,Granne,1.0
 Neighbor Index,Index för grannar,1.0
 Neighbor Rejection,Avvisning av grannar,1.0
@@ -165358,7 +165358,7 @@ New persons (multiple),Nya personer (flera),1.0
 New pin,Nytt stift,1.0
 New playlist,Ny spellista,1.0
 New playlist...,Ny spellista...,1.0
-New plugin “%s” available,Ny insticksmodul ”%s” tillgänglig,1.0
+New plugin “%s” available,En ny insticksmodul ”%s” är tillgänglig,1.0
 New port,Ny port,1.0
 New precondition,Nytt förvillkor,1.0
 New prerelease available:,Ny förhandsutgåva tillgänglig:,1.0
@@ -166235,7 +166235,7 @@ No %s Found,Inga %s hittades,1.0
 No %s color spaces available,Inga %s-färgrymder tillgängliga,1.0
 No %s section present,Det finns ingen %s-sektion,1.0
 No %title option selected.,Inget %title-alternativ har valts.,1.0
-No '%S' protocol plugin.,Inget plugin för protokollet '%S'.,1.0
+No '%S' protocol plugin.,Inget insticksmodul för protokollet '%S'.,1.0
 No ':' in the uri,"Ingen "":"" i uri:n",1.0
 No '@iot.count' value in response,Inget '@iot.count' -värde i svaret,1.0
 No 'down' extent,Ingen ”ner“-utsträckning,1.0
@@ -166836,8 +166836,8 @@ No Physics,Ingen fysik,1.0
 No Picture,Ingen bild,1.0
 No Platforms,Inga plattformar,1.0
 No Playlists!,Inga spellistor.,1.0
-No Plugins,Inga Plugin,1.0
-No Plugins Found,Inga plugins hittades,0.667
+No Plugins,Inga Insticksmodul,1.0
+No Plugins Found,Inga insticksmoduler hittades,0.667
 No Plugins configured,Inga tillägg konfigurerade,1.0
 No Ponds,Inga dammar,1.0
 No Port Can Be Built,Ingen hamn kan byggas,1.0
@@ -167331,7 +167331,7 @@ No authentication callback available,Inget autentiseringåteranrop tillgängligt
 No authentication database file found,Ingen fil för autentiseringsdatabas hittad,1.0
 No authentication information provided.,Ingen autentiseringsinformation angavs.,1.0
 No authentication is set,Ingen autentisering är inställd,1.0
-No authentication method plugins found,Inget plugin för autentiseringsmetod hittades,1.0
+No authentication method plugins found,Inget insticksmodul för autentiseringsmetod hittades,1.0
 No authentication method provided.,Ingen autentiseringsmetod angiven.,1.0
 No authentication methods supplied,Inga autentiseringsmetoder angivna,1.0
 No author specified.,Ingen upphovsperson angiven.,1.0
@@ -168937,7 +168937,7 @@ No players available,Inga spelare tillgängliga,1.0
 No playtime saved,Ingen speltid sparad,1.0
 No plot available,Inget diagram tillgängligt,1.0
 No plugin command specified.,Inget instickskommando angivet.,1.0
-No plugin found.,Inget plugin hittades.,1.0
+No plugin found.,Inget insticksmodul hittades.,1.0
 No plugins found,Inga tillägg hittades,1.0
 No plugins found.,Inga insticksmoduler hittades.,1.0
 No plugout command specified.,Inget utstickskommando angivet.,1.0
@@ -169941,7 +169941,7 @@ No “select” in table scope.,Ingen ”select” i table-området.,1.0
 "No, never","Nej, aldrig",1.0
 "No, not yet.","Nej, inte än.",1.0
 "No, scan later manually","Nej, skanna senare manuellt",1.0
-"No, show Plugin Browser","Nej, visa Plugin Browser",1.0
+"No, show Plugin Browser","Nej, visa insticksmodulen Browser",1.0
 "No, show RecordTimer Overview","Nej, visa RecordTimer Översikt",1.0
 "No, take me back","Nej, ta mig tillbaka",1.0
 No-Id,Inget-Id,1.0
@@ -174023,7 +174023,7 @@ Objfile not found.,Objfilen hittades inte.,1.0
 Oblasts,Oblaster,1.0
 Oblique,Oblik,0.5
 Oblique italic,Sned kursiv,1.0
-Oblivion Support Plugin,Plugin för stöd för Oblivion,1.0
+Oblivion Support Plugin,Insticksmodul för stöd för Oblivion,1.0
 Obscure features.,Osynliga funktioner.,1.0
 Observability,Observerbarhet,1.0
 Observability Analysis,Observationsanalys,1.0
@@ -174079,7 +174079,7 @@ Obsolete and locally created packages,Föråldrade och lokalt skapade paket,1.0
 Obsolete extensions installed,Föråldrade tillägg installerade,1.0
 Obsolete functions,Föråldrade funktioner,1.0
 Obsolete options:,Föråldrade flaggor:,1.0
-Obsolete plugin:,Föråldrat plugin:,1.0
+Obsolete plugin:,Föråldrat insticksmodul:,1.0
 Obsolete/local,Gamla/lokala,1.0
 Obsolete; use GCN_STACK_SIZE at runtime.,Föråldrat; använd GCN_STACK_SIZE vid körtillfället.,1.0
 Obsoleted,Föråldrade,0.5
@@ -174217,7 +174217,7 @@ Ocular FL: %1 mm,Okularets fokallängd: %1 mm,1.0
 Ocular aFOV: %1,Skenbart synfält okular: %1,1.0
 Ocular view,Okular-vy,1.0
 Oculars,Okular,1.0
-Oculars Plug-in,Okular plug-in,1.0
+Oculars Plug-in,Oculars-insticksmodul,1.0
 Oculars popup menu,Oculars meny,1.0
 Oculus Plugin,Oculus-insticksprogram,1.0
 Od razu cieplej.,Omedelbart varmare.,1.0
@@ -174362,7 +174362,7 @@ Offler's Temple,Offlers tempel,1.0
 Offline,Frånkopplad,0.698
 Offline (Django %(version)s):,Offline  (Django %(version)s):,1.0
 Offline (development version):,Offline (utvecklingsversion):,1.0
-Offline Editing Plugin,Plugin för offlineredigering,0.5
+Offline Editing Plugin,Insticksmodul för offlineredigering,0.5
 Offline Email notification:,Nerkopplad e-postunderrättelse:,1.0
 Offline IMAP support,Nerkopplat IMAP-stöd,1.0
 Offline Mode,Offlineläge,1.0
@@ -176088,7 +176088,7 @@ Open Loop,Öppen slinga,1.0
 Open MLT XML As Clip...,Öppna MLT XML som klipp...,1.0
 Open MO2 Install folder,Öppna MO2-installationsmappen,1.0
 Open MO2 Logs folder,Öppna mappen MO2 Loggar,1.0
-Open MO2 Plugins folder,Öppna MO2 Plugins-mappen,1.0
+Open MO2 Plugins folder,Öppna MO2 Insticksmoduls-mappen,1.0
 Open MO2 Stylesheets folder,Öppna MO2 Stylesheets-mappen,1.0
 Open Main Menu,Öppna huvudmeny,0.923
 Open Main Window,Öppna huvudfönstret,1.0
@@ -176153,8 +176153,8 @@ Open Particle Directory,Öppna partikelkatalog,1.0
 Open Particle Editor,Öppna partikelredigeraren,1.0
 Open Personal Folder,Öppna personlig mapp,1.0
 Open Playlist,Öppna Spelningslista,1.0
-Open Plugin Browser,Öppna Plugin Browser,1.0
-Open Plugin Folder,Öppna plugin-mappen,1.0
+Open Plugin Browser,Öppna Insticksmodul Browser,1.0
+Open Plugin Folder,Öppna mappen för insticksmoduler,1.0
 Open Podcast,Öppna poddradioprogram,1.0
 Open Point Cloud Dataset,Öppna dataset för punktmoln,1.0
 Open Polygon (Polygonal Line),Öppen polygon (polygonlinje),1.0
@@ -176893,7 +176893,7 @@ Open the Objectives window,Öppna Mål-fönstret,1.0
 Open the OpenPGP Key Manager,Öppna OpenPGP-nyckelhanterare,1.0
 Open the Page Deck,Öppna sidpanelen,1.0
 Open the Parental Controls app,Öppna programmet Föräldrakontroller,1.0
-Open the Plugin Browser,Öppna Plugin-webbläsaren,1.0
+Open the Plugin Browser,Öppna webbläsaren för insticksmoduler,1.0
 Open the Preferences dialog,Öppna dialogrutan Inställningar,1.0
 Open the Print dialog.,Öppna dialogrutan utskrift.,1.0
 Open the Properties Deck,Öppna panelen egenskapar,1.0
@@ -177053,7 +177053,7 @@ Open with File Manager,Öppna med filhanterare,1.0
 Open with Gimp,Öppna med GIMP,1.0
 Open with KVIrc,Öppna med KVIrc,1.0
 Open with PDF reader application,Öppna _med PDF-läsningsprogram,1.0
-Open with Preview Plugin,Öppna med Preview Plugin,1.0
+Open with Preview Plugin,Öppna med Preview Insticksmodul,1.0
 Open with QPA platform XCB,Öpnna med QPA platform XCB,1.0
 Open with _Document Viewer,Öppna med _Dokumentvisare,1.0
 Open with default,Öppna med förval,1.0
@@ -177894,7 +177894,7 @@ Optional Modules,Valfria moduler,1.0
 Optional Participant,Suppleant,0.5
 Optional Participants,Valfria deltagare,1.0
 Optional Participants:,Valfria deltagare:,1.0
-Optional Plugins,Valfria Plugin,0.5
+Optional Plugins,Valfria Insticksmodul,0.5
 Optional Recommended Components,Valfria rekommenderade komponenter,1.0
 Optional Settings,Valfria inställningar,1.0
 Optional Source,Valfri källa,1.0
@@ -178179,8 +178179,8 @@ Orcish Mob,Orchpöbel,1.0
 Orcs of Kor,Kors orcher,1.0
 Order,Ordning,0.441
 Order :guilabel:`Rotation`,Beställning :guilabel:`Rotation`,1.0
-Order After Next Plugin,Plugin för beställning efter nästa,0.667
-Order Before Previous Plugin,Plugin för beställning före tidigare,0.667
+Order After Next Plugin,Insticksmodul för beställning efter nästa,0.667
+Order Before Previous Plugin,Insticksmodul för beställning före tidigare,0.667
 Order By,Sortera efter,1.0
 Order By:,Sortera efter:,1.0
 Order Certificate,Beställ certifikat,1.0
@@ -182770,7 +182770,7 @@ Parent object,Overordnat objekt,1.0
 Parent of this pose bone,Förälder till detta poseben,1.0
 Parent path,Föräldrarnas väg,1.0
 Parent permalink,Förälder permalink,1.0
-Parent plugin ID,ID för överordnat plugin,1.0
+Parent plugin ID,ID för överordnat insticksmodul,1.0
 Parent process Browser Console,Överordnad process för webbläsarkonsol,1.0
 Parent process Browser Toolbox,Webbläsarverktyg för föräldraprocess,1.0
 Parent process only,Endast föräldraprocess,1.0
@@ -183119,7 +183119,7 @@ Partitioned Table,Partitionerad tabell,1.0
 Partitioned by:,Partitionerade av:,1.0
 Partitioned table?,Partitionerad tabell?,1.0
 Partitioning,Partitionering,1.0
-Partitioning plugin for libblockdev,Partitioneringsplugin för libblockdev,1.0
+Partitioning plugin for libblockdev,Partitioneringsinsticksmodul för libblockdev,1.0
 Partitioning...,Delar upp disken...,0.5
 Partitioning…,Partitionerar...,1.0
 Partitions,Partitioner,0.8
@@ -187421,7 +187421,7 @@ Please name your Constellation,Vänligen namnge din sjärnbild,1.0
 Please name your Dark Constellation,Vänligen namnge din mörka stjärnbild,1.0
 Please note the following.,Observera följande.,1.0
 Please note!,Observera!,1.0
-"Please open the ""Plugins"" tab...","Vänligen öppna fliken ""Plugins""...",1.0
+"Please open the ""Plugins"" tab...","Vänligen öppna fliken ""Insticksmoduler""...",1.0
 Please pick a folder,Välj en mapp,1.0
 Please place in the map:<br/><b>%1</b>,Placera på kartan:<br/><b>%1</b>,1.0
 Please play,Spela,1.0
@@ -187721,7 +187721,7 @@ Plug-in Folders,Mappar för insticksmodul,0.5
 Plug-in Interpreters,Insticksmodultolkar,1.0
 Plug-in and GUI programming,Programmering för GUI och insticksprogram,1.0
 Plug-in handled load,Inssticksmodul hanterar inläsning,0.5
-Plug-in object,Plug-in-objekt,1.0
+Plug-in object,insticksmodulobjekt,1.0
 Plug-ins,Insticksmoduler,1.0
 Pluggable Authentication Modules for PAM,Insticksmoduler för autentisering för PAM,1.0
 Pluggable Authentication Modules library,Bibliotek för insticksmoduler för autentisering,1.0
@@ -187731,99 +187731,99 @@ Plugged In,Inkopplad,1.0
 Plugged in,Inkopplad,1.0
 Plugin,Insticksmodul,0.483
 Plugin     : %1,Insticksprogram: %1,1.0
-"Plugin ""%1"" failed","Plugin ""%1"" misslyckades",1.0
-"Plugin ""%1"" failed: %2","Plugin ""%1"" misslyckades: %2",1.0
-Plugin %1 crashed QGIS,Plugin %1 kraschade QGIS,1.0
+"Plugin ""%1"" failed","Insticksmodul ""%1"" misslyckades",1.0
+"Plugin ""%1"" failed: %2","Insticksmodul ""%1"" misslyckades: %2",1.0
+Plugin %1 crashed QGIS,Insticksmodul %1 kraschade QGIS,1.0
 Plugin %1$s not accessible,Insticksmodulen %1$s är inte tillgänglig,1.0
 Plugin %s is absent,Insticksmodulen %s saknas,1.0
-Plugin %s is not registered.,Plugin %s är inte registrerat.,1.0
+Plugin %s is not registered.,Insticksmodul %s är inte registrerat.,1.0
 Plugin -> Cycle Graphs,Tillägg -> Cykelgrafer,1.0
 Plugin -> Flow Admin,Tillägg -> Flödesadministration,1.0
 Plugin -> Flow Viewer,Tillägg -> Flödesvisare,1.0
-Plugin Action Log,Plugin-åtgärdslogg,1.0
-Plugin Action Log Actions,Plugin-åtgärdslogg Åtgärder,1.0
-Plugin Administration,Plugin-administration,0.667
+Plugin Action Log,insticksmodulernas åtgärdslogg,1.0
+Plugin Action Log Actions,insticksmodulernas åtgärdslogg Åtgärder,1.0
+Plugin Administration,administration av insticksmoduler,0.667
 Plugin Blacklist,Svartlistade tillägg,1.0
-Plugin Browser,Plugin-webbläsare,1.0
-Plugin Browser Actions,Plugin-webbläsaråtgärder,1.0
-Plugin Browser Edit Actions,Plugin Browser Redigera åtgärder,1.0
-Plugin Browser Install Actions,Åtgärder för installation av plugin-webbläsare,1.0
-Plugin Browser Navigation Actions,Åtgärder för navigering i plugin-webbläsare,1.0
-Plugin Browser Remove Actions,Plugin Browser Ta bort åtgärder,1.0
-Plugin Browser Select Actions,Plugin-webbläsare Välj åtgärder,1.0
-Plugin Browser Settings,Plugin webbläsarinställningar,1.0
-Plugin Browser Update Actions,Åtgärder för uppdatering av plugin-webbläsare,1.0
-Plugin Browser layout,Plugin Layout för webbläsare,1.0
-Plugin ChangeLog File,Plugin ChangeLog-fil,1.0
+Plugin Browser,webbläsare för insticksmoduler,1.0
+Plugin Browser Actions,Insticksmodulwebbläsaråtgärder,1.0
+Plugin Browser Edit Actions,Insticksmodul Browser Redigera åtgärder,1.0
+Plugin Browser Install Actions,Åtgärder för installation av webbläsare för insticksmoduler,1.0
+Plugin Browser Navigation Actions,Åtgärder för navigering i webbläsare för insticksmoduler,1.0
+Plugin Browser Remove Actions,Insticksmodul Browser Ta bort åtgärder,1.0
+Plugin Browser Select Actions,webbläsare för insticksmoduler Välj åtgärder,1.0
+Plugin Browser Settings,Insticksmodul webbläsarinställningar,1.0
+Plugin Browser Update Actions,Åtgärder för uppdatering av webbläsare för insticksmoduler,1.0
+Plugin Browser layout,Insticksmodul Layout för webbläsare,1.0
+Plugin ChangeLog File,Insticksmodul ChangeLog-fil,1.0
 Plugin Configuration,Konfiguration för insticksmodul,0.6
 Plugin Data,Tilläggsdata,1.0
-Plugin Dependencies Manager,Hanteraren för pluginberoenden,1.0
+Plugin Dependencies Manager,Hanteraren för insticksmodulberoenden,1.0
 Plugin Description,Tilläggets beskrivning,0.667
 Plugin Details,Detaljer för insticksmodul,0.6
 Plugin Download,Hämta ner insticksmodul,1.0
 Plugin Error,Fel för insticksprogram,0.429
 Plugin Errors,Fel i instick,0.6
-Plugin Hooks complete,Plugin Hooks komplett,1.0
+Plugin Hooks complete,Insticksmodul Hooks komplett,1.0
 Plugin ID,Insticksmodul ID,0.333
 Plugin Language,Tilläggets språk,1.0
 Plugin List,Lista över insticksmoduler,1.0
-Plugin Management,Plugin-hantering,1.0
+Plugin Management,hantering av insticksmoduler,1.0
 Plugin Manager,Insticksmodulhanterare,0.5
 Plugin Menu Items,Menyobjekt för insticksprogram,1.0
 Plugin Name,Tilläggets namn,0.667
 Plugin Options,Tilläggsalternativ,1.0
-Plugin Packages,Plugin-paket,1.0
+Plugin Packages,insticksmodulpaket,1.0
 Plugin Path,Sökväg för insticksmoduler,1.0
-Plugin Paths,Sökvägar till plugin,1.0
-Plugin Permissions,Plugin-behörigheter,0.667
-Plugin Reame File,Plugin Reame-fil,1.0
-Plugin Repositories,Centralkataloger med plugin,1.0
-Plugin Requires,Plugin kräver,1.0
+Plugin Paths,Sökvägar till insticksmodul,1.0
+Plugin Permissions,behörigheter för insticksmoduler,0.667
+Plugin Reame File,Insticksmodul Reame-fil,1.0
+Plugin Repositories,Centralkataloger med insticksmodul,1.0
+Plugin Requires,Insticksmodul kräver,1.0
 Plugin Restart,Starta om insticksmodul,1.0
 Plugin ServCheck Details,Detaljer om ServCheck-tillägget,1.0
 Plugin Settings,Insticksprograminställningar,1.0
-Plugin Skin Packages,Plugin Skin-paket,1.0
+Plugin Skin Packages,Insticksmodul Skin-paket,1.0
 Plugin View,Insticksvy,1.0
 Plugin View (%d),Insticksvy (%d),1.0
 Plugin blacklist processing,Svartlisthantering av tillägg,1.0
-Plugin cannot be installed.,Plugin kan inte installeras.,1.0
+Plugin cannot be installed.,Insticksmodul kan inte installeras.,1.0
 Plugin dependencies,Beroenden för insticksmodulen,0.75
-Plugin dependencies for <b>%s</b>,Pluginberoende för <b>%s</b>,1.0
+Plugin dependencies for <b>%s</b>,Insticksmodulberoende för <b>%s</b>,1.0
 Plugin dependencies missing,Beroenden för insticksmodul saknas,1.0
-Plugin dependency <b>%s</b> successfully installed,Pluginberoende <b>%s</b> lyckades installeras,1.0
-Plugin dependency <b>%s</b> successfully upgraded,Pluginberoende <b>%s</b> lyckades uppgraderas,1.0
-Plugin designed for QGIS %1,Plugin desginat för QGIS %1,1.0
-Plugin directory is missing!,Plugin-katalogen saknas!,0.667
+Plugin dependency <b>%s</b> successfully installed,Insticksmodulberoende <b>%s</b> lyckades installeras,1.0
+Plugin dependency <b>%s</b> successfully upgraded,Insticksmodulberoende <b>%s</b> lyckades uppgraderas,1.0
+Plugin designed for QGIS %1,Insticksmodul desginat för QGIS %1,1.0
+Plugin directory is missing!,katalogen för insticksmoduler saknas!,0.667
 Plugin directory:,Insticksmodulkatalog:,1.0
 Plugin enabled,Insticksmodul aktiverad,1.0
 Plugin error,Fel i insticksprogrammet,1.0
-Plugin exists,Plugin finns,1.0
+Plugin exists,Insticksmodul finns,1.0
 Plugin folder,Tilläggsmapp,1.0
-Plugin for @title,Plugin för @title,1.0
+Plugin for @title,Insticksmodul för @title,1.0
 Plugin for YouTube,Insticksmodul för YouTube,1.0
-Plugin has disappeared,Plugin har försvunnit,1.0
+Plugin has disappeared,Insticksmodul har försvunnit,1.0
 Plugin has no id.,Insticksmodulen har inget id.,1.0
-Plugin hooks complete,Plugin-hooks kompletta,0.667
+Plugin hooks complete,insticksmodulernas krokar kompletta,0.667
 Plugin installation,Installation av tillägg,1.0
 Plugin installation failed,Installationen misslyckades,1.0
 Plugin installed successfully,Installationen lyckades,1.0
-Plugin installer,Installerare för plugin,1.0
+Plugin installer,Installerare för insticksmodul,1.0
 Plugin installs queued,Tilläggsinstallationer i kö,1.0
 Plugin is disposing already,Insticksmodul frigör redan resurser,1.0
-Plugin is not compatible,Plugin är inte kompatibelt,0.667
-Plugin is not compatible (Pre-1.x),Plugin är inte kompatibelt (Pre-1.x),0.667
+Plugin is not compatible,Insticksmodul är inte kompatibelt,0.667
+Plugin is not compatible (Pre-1.x),Insticksmodul är inte kompatibelt (Pre-1.x),0.667
 Plugin is only for testing,Insticksmodulen är endast för tester,1.0
-Plugin layer,Pluginlager,1.0
+Plugin layer,Insticksmodullager,1.0
 Plugin loader,Inläsare för insticksmoduler,1.0
 Plugin management log,Logg för tilläggshantering,1.0
-Plugin manager,Pluginhanterare,1.0
+Plugin manager,Insticksmodulhanterare,1.0
 Plugin name,Namn på insticksmodul,1.0
-Plugin not found,Tillägget hittades inte,1.0
-Plugin not found (%1),Insticksprogram hittades inte (%1),1.0
-Plugin not found.,Tillägget hittades inte.,1.0
-Plugin not found: %1,Hittade inte plugin: %1,1.0
-Plugin not found: “%s”,Insticksmodul hittades inte: ”%s”,1.0
-Plugin packages (*.zip *.ZIP),Pluginpaket (*.zip *.ZIP),1.0
+Plugin not found,Insticksmodulen hittades inte,1.0
+Plugin not found (%1),Insticksmodulen hittades inte (%1),1.0
+Plugin not found.,Insticksmodulen hittades inte.,1.0
+Plugin not found: %1,Insticksmodulen hittades inte: %1,1.0
+Plugin not found: “%s”,Insticksmodulen ”%s” hittades inte,1.0
+Plugin packages (*.zip *.ZIP),Insticksmodulpaket (*.zip *.ZIP),1.0
 Plugin reinstalled successfully,Återinstallationen lyckades,1.0
 Plugin repository configuration,Konfiguration av tilläggsförråd,1.0
 Plugin services,Funktioner för insticksmodulen,1.0
@@ -187842,16 +187842,16 @@ Plugin: %1 initialized ok,Insticksmodul: %1 uppstart ok,1.0
 Plugin: %1 loaded,Insticksmodul: %1 inläst,1.0
 Plugin: loading %1,Insticksmodul: Läser in %1,1.0
 Plugins,Insticksmoduler,0.45
-Plugins (ESP/ESM/ESL),Plugin (ESP/ESM/ESL),1.0
+Plugins (ESP/ESM/ESL),Insticksmodul (ESP/ESM/ESL),1.0
 Plugins ({ $pid }),Insticksmoduler ({ $pid }),1.0
 Plugins Enabled,Insticksprogram aktiverade,1.0
 Plugins Path:,Tilläggssökväg:,1.0
-Plugins Preferences,Plugins-inställningar,1.0
-Plugins Reloaded,Plugins omladdade,1.0
-Plugins Selected,Plugins valda,1.0
-Plugins Toolbar,Pluginverktyg,1.0
+Plugins Preferences,Insticksmoduls-inställningar,1.0
+Plugins Reloaded,Insticksmoduler omladdade,1.0
+Plugins Selected,Insticksmoduler valda,1.0
+Plugins Toolbar,Insticksmodulverktyg,1.0
 Plugins and extensions,Insticksmoduler och tillägg,1.0
-Plugins are loaded from: {},Plugins laddas från: {},1.0
+Plugins are loaded from: {},Insticksmoduler laddas från: {},1.0
 Plugins list,Lista över tillägg,1.0
 Plugins:,Insticksmoduler:,1.0
 Plum,Plommon,1.0
@@ -192970,7 +192970,7 @@ Protect main menu,Skydda huvudmenyn,1.0
 Protect movie list,Skydda filmlistan,1.0
 Protect on epg age,Skydda mot epg-ålder,1.0
 Protect parentheses in expressions.,Skydda parenteser i uttryck.,1.0
-Protect plugin browser,Skydda plugin-webbläsare,1.0
+Protect plugin browser,Skydda webbläsare för insticksmoduler,1.0
 Protect services,Skydda tjänster,1.0
 Protect sheet,Skydda blad,1.0
 Protect special character,Skydda specialtecken,1.0
@@ -193112,7 +193112,7 @@ Provided by a third party,Tillhandahålls av en tredje part,1.0
 Provided by modules,Tillhandahålls av moduler,1.0
 Provided by plugins:,Tillhandahållna av insticksprogram:,1.0
 Provided by themoviedb.org,Erhållen av themoviedb.org,1.0
-Provided information about plugins.,Tillhandahåller information om plugins.,1.0
+Provided information about plugins.,Tillhandahåller information om insticksmoduler.,1.0
 Provided interface,Tillhandahållet gränssnitt,1.0
 Provided object is too large,Tillhandahållet objekt är för stort,1.0
 Provided object is too short,Tillhandahållet objekt är för kort,1.0
@@ -193126,18 +193126,18 @@ Provider Time Settings,Inställningar av tid för källan,1.0
 Provider URL,URL till leverantör,1.0
 Provider connection parameter,Anslutningsparameter för källa,1.0
 Provider data,Uppgifter om leverantör,1.0
-Provider does not support deletion,Datapluginet stödjer inte radering,1.0
+Provider does not support deletion,Datainsticksmodulet stödjer inte radering,1.0
 Provider errors:,Datakällefel:,1.0
 Provider expression dialect,Datakällans dialekt för uttryck,1.0
 Provider icon,Leverantörsikon,1.0
 Provider name,Leverantörsnamn,1.0
 Provider name mapping file,Mappningsfil för leverantörsnamn,1.0
-Provider of this block plugin,Leverantör av detta block plugin,1.0
+Provider of this block plugin,Leverantör av detta block insticksmodul,1.0
 Provider type,Datakälltyp,1.0
 Provider-Extra,Leverantör-Extra,1.0
 Provider-based loading tools,Leverantörsbaserade laddningsverktyg,1.0
 Provider:,Leverantör:,1.0
-Provider: %1,Dataplugin: %1,1.0
+Provider: %1,Datainsticksmodul: %1,1.0
 Provider: %s,Leverantör: %s,1.0
 Provider: { $name },Leverantör: { $name },1.0
 Providers,Leverantörer,0.8
@@ -193929,7 +193929,7 @@ Python Code Sample,Exempel på Python-kod,1.0
 Python Configuration,Python-konfiguration,1.0
 Python Console,Python-konsol,0.8
 Python Console Help,Hjälp för pythonkonsol,1.0
-Python Console Plugin,Plugin för Python-konsol,1.0
+Python Console Plugin,Insticksmodul för Python-konsol,1.0
 Python Console Settings,Pythonkonsolens inställningar,1.0
 Python Console.,Python-konsolen.,1.0
 Python Console: Save File,Pythonkonsol - Spara fil,1.0
@@ -194176,7 +194176,7 @@ QGIS Mexico,QGIS Mexiko,1.0
 QGIS News,QGIS Nyheter,1.0
 QGIS Norge (Norway),QGIS Norge (Norge),1.0
 QGIS OAuth2 verification has finished,QGIS OAuth2 verifiering har slutförts,1.0
-QGIS Official Plugin Repository,QGIS officiella centralkatalog för plugin,1.0
+QGIS Official Plugin Repository,QGIS officiella centralkatalog för insticksmodul,1.0
 QGIS Open project,QGIS Öppet projekt,1.0
 QGIS Open project result,QGIS Open projektresultat,1.0
 QGIS Organizational Structure,QGIS organisationsstruktur,1.0
@@ -194188,7 +194188,7 @@ QGIS Plugins,QGIS tillägg,1.0
 QGIS Project Formats,Format för QGIS-projekt,1.0
 QGIS Project Organisation,QGIS Projektorganisation,1.0
 "QGIS Project file (.qgz, .qgs)","QGIS-projektfil (.qgz, .qgs)",1.0
-QGIS Python Plugin Installer,QGIS Installerare för Python-plugin,1.0
+QGIS Python Plugin Installer,QGIS Installerare för Python-insticksmodul,1.0
 QGIS Python console,QGIS Python-konsol,1.0
 QGIS Quickstart,Snabbstart för QGIS,1.0
 QGIS Ready!,QGIS Klar!,1.0
@@ -195297,7 +195297,7 @@ RANK.EQ,RANG.EKV,1.0
 RAR Archived Comic Book (.cbr),Rar-arkiverad serietidning (.cbr),1.0
 RAR archive,RAR-arkiv,1.0
 RAR compression/uncompression tool,Komprimeringsverktyg för RAR,1.0
-RAR plugin for 7-Zip,RAR-plugin för 7-Zip,1.0
+RAR plugin for 7-Zip,Rar-insticksmodul för 7-Zip,1.0
 RAS - Sun Raster,RAS - Raster för sol,1.0
 RATE,RÄNTA,0.667
 RATING,BETYG,1.0
@@ -195374,7 +195374,7 @@ RDP auth username,RDP-användarnamn,1.0
 RDP doesn't support 'multiUser',"RDP saknar stöd för ""multiUser""",1.0
 RDP doesn't support 'replaceUser',RDP saknar stöd för 'replaceUser',1.0
 RDP password expiration isn't supported,RDP-lösenordets giltighetstid stöds inte,1.0
-RDP plugin for Remmina,RDP-plugin för Remmina,1.0
+RDP plugin for Remmina,Rdp-insticksmodul för Remmina,1.0
 RDP protocol security,RDP-protokollets säkerhet,1.0
 RDS Actions,RDS-åtgärder,1.0
 RDT Memory Bandwidth allocation unsupported,RDT-minnesbandbreddsallokering ej stött,1.0
@@ -195549,7 +195549,7 @@ REST resource config ID,Konfigurations-ID för REST-resurs,1.0
 REST resource configuration,Konfiguration av REST-resurser,1.0
 REST resource configuration granularity,Granularitet i konfigurationen av REST-resurser,1.0
 REST resource configurations,Konfigurationer av REST-resurser,1.0
-REST resource plugin id,ID för plugin för REST-resurs,1.0
+REST resource plugin id,ID för insticksmodul för REST-resurs,1.0
 REST service access library,REST-tjänståtkomstbibliotek,1.0
 REST service access library (documentation),REST-tjänståtkomstbibliotek (dokumentation),1.0
 RESTART QGIS,STARTA OM QGIS,1.0
@@ -197714,7 +197714,7 @@ Reading package data,Läser paketdata,1.0
 Reading package header,Läser pakethuvud,1.0
 Reading package...,Läser paket...,1.0
 Reading pending DTCs…,Läser väntande DTC-koder...,1.0
-Reading plugins,Läsning av plugins,1.0
+Reading plugins,Läsning av insticksmoduler,1.0
 Reading point features...,Läspunktens funktioner...,1.0
 Reading point/line file ...,Läser punkt/linje-fil ...,1.0
 Reading points...,Läsning av punkter...,1.0
@@ -197899,11 +197899,11 @@ Really delete folder “{0}”?,Verkligen ta bort mappen ”{0}”?,1.0
 Really delete profile “%s”?,Verkligen ta bort profilen ”%s”?,1.0
 Really delete this notebook?,Verkligen ta bort detta anteckningsblock?,1.0
 Really disable %1 mod(s)?,Verkligen inaktivera %1 mod(s)?,1.0
-Really disable all plugins?,Inaktivera verkligen alla plugins?,1.0
-Really disable plugin?,Verkligen inaktivera plugin?,1.0
+Really disable all plugins?,Inaktivera verkligen alla insticksmoduler?,1.0
+Really disable plugin?,Verkligen inaktivera insticksmodulen?,1.0
 Really discard changes?,Verkligen avfärda ändringarna?,1.0
 Really enable %1 mod(s)?,Verkligen aktivera %1 mod(s)?,1.0
-Really enable all plugins?,Aktivera verkligen alla plugins?,1.0
+Really enable all plugins?,Aktivera verkligen alla insticksmoduler?,1.0
 Really exit from Lynx?,Verkligen avsluta Lynx?,1.0
 Really high (slow),Mycket hög (långsam),1.0
 Really quit Aptitude?,Verkligen avsluta Aptitude?,1.0
@@ -200039,10 +200039,10 @@ Reins Holder,Tygelhållare,1.0
 Reinstall,Installera om,0.75
 Reinstall %s to %s?,Återinstallera %s till %s?,1.0
 Reinstall Experimental,Ominstallera experimentell,1.0
-Reinstall Experimental Plugin,Ominstallera experimentell plugin,1.0
+Reinstall Experimental Plugin,Ominstallera experimentell insticksmodul,1.0
 Reinstall Minetest Game,Ominstallera Minetest Game,1.0
 Reinstall Mod,Installera om Mod,1.0
-Reinstall Plugin,Ominstallera plugin,1.0
+Reinstall Plugin,Ominstallera insticksmodul,1.0
 Reinstall Skin,Ominstallera skal,1.0
 Reinstall selected Addons extensions,Installera om valda Addons-tillägg,1.0
 Reinstall the given packages,Installera om angivna paket,1.0
@@ -200493,7 +200493,7 @@ Reload Page,Läs in sida på nytt,1.0
 Reload Panel,Panel för omladdning,1.0
 Reload Panel Definitions,Definitioner för omladdningspanel,1.0
 Reload Plugin,Läs in tillägg igen,1.0
-Reload Plugins,Ladda om plugins,1.0
+Reload Plugins,Ladda om insticksmoduler,1.0
 Reload QGIS,Starta QGIS igen,1.0
 Reload Query,Ladda om förfrågan,0.667
 Reload Repository,Ladda om centralkatalog,1.0
@@ -200736,14 +200736,14 @@ Remmina Files,Remmina-filer,1.0
 Remmina Preferences,Remmina-inställningar,1.0
 Remmina Remote Desktop Client,Remmina fjärrskrivbordsklient,1.0
 Remmina Report Bug,Rapportera Remmina-bugg,1.0
-Remmina VNC Plugin,Remmina VNC-plugin,1.0
-Remmina VNC listener Plugin,Remmina VNC-lyssnarplugin,1.0
+Remmina VNC Plugin,Remmina VNC-insticksmodul,1.0
+Remmina VNC listener Plugin,Remmina Vnc-lyssnarinsticksmodul,1.0
 Remmina couldn't export.,Remmina kunde inte exportera.,1.0
 Remmina data folder,Remmina-datamapp,1.0
 Remmina debugging window,Remmina-felsökningsfönster,1.0
 Remmina main menu,Remminas huvudmeny,1.0
 Remmina password,Remmina-lösenord,1.0
-Remmina web-browser plugin,Remmina webbläsarplugin,1.0
+Remmina web-browser plugin,Remmina webbläsarinsticksmodul,1.0
 RemminaProtocolWidget* gp is 'NULL'!,RemminaProtocolWidget* gp är 'NULL'!,1.0
 Remo_ve Attachments,Ta b_ort bilagor,1.0
 Remote,Fjärr,0.636
@@ -200850,8 +200850,8 @@ Remote Server,Fjärrserver,0.833
 Remote Settings,Fjärrinställningar,1.0
 Remote Store,Fjärrlager,1.0
 Remote Sync,Fjärrsynkronisering,1.0
-Remote Sync Plug-in,Plug-in för fjärrsynkronisering,1.0
-Remote Sync Plug-in Configuration,Konfiguration av plug-in för fjärrsynkronisering,1.0
+Remote Sync Plug-in,Remote Sync-insticksmodul,1.0
+Remote Sync Plug-in Configuration,Konfiguration av Remote Sync-insticksmodulen,1.0
 Remote System Updates,Uppdateringar av fjärrsystem,1.0
 Remote TCP port.,Fjärr-TCP-port.,1.0
 Remote Tasks,Fjärruppgifter,1.0
@@ -201257,7 +201257,7 @@ Remove Image from List,Ta bort bild från listan,1.0
 Remove Images from Stack,Ta bort bilder från högen,1.0
 Remove Important Mark,Ta bort markering som viktig,1.0
 Remove Important Status,Ta bort markering som viktig,1.0
-Remove Indent (with plugin).,Ta bort indrag (med plugin).,1.0
+Remove Indent (with plugin).,Ta bort indrag (med insticksmodul).,1.0
 Remove Info,Ta bort information,1.0
 Remove Inkscape-specific SVG attributes/properties,Ta bort Inkscape-specifika SVG-attribut/egenskaper,1.0
 Remove Installed Game Contents?,Ta bort installerat spelinnehåll?,1.0
@@ -201358,8 +201358,8 @@ Remove Photos,Ta bort foton,1.0
 Remove Photos From Library,Ta bort bilder från bibliotek,1.0
 Remove Play Time Data,Ta bort data för speltid,0.5
 Remove Player,Ta bort spelare,1.0
-Remove Plugin,Ta bort plugin,1.0
-Remove Plugin Data,Ta bort Plugin-data,1.0
+Remove Plugin,Ta bort insticksmodul,1.0
+Remove Plugin Data,Ta bort insticksmoduldata,1.0
 Remove Plugins,Ta bort insticksprogram,1.0
 Remove Podcast,Ta bort poddradioprogram,1.0
 Remove Precedent,Ta bort spår till överordnade,1.0
@@ -204923,8 +204923,8 @@ Reset persistent PIN code,Återställning av PIN-kod,1.0
 Reset play time?,Nollställ speltid?,0.5
 Reset playback position,Återställ uppspelningsposition,1.0
 Reset plug-in _Folders,Återställ _mappar för insticksmodul,0.5
-Reset plugin executables,Återställ plugin-körbara filer,1.0
-Reset plugin widget,Återställ plugin widget,1.0
+Reset plugin executables,Återställ insticksmodulernas körbara filer filer,1.0
+Reset plugin widget,Återställ insticksmodul widget,1.0
 Reset pose bones between actions,Återställ poseben mellan åtgärder,1.0
 Reset progress data,Rensa framstegshistorik,1.0
 Reset recent files,Återställ senaste filer,1.0
@@ -205691,8 +205691,8 @@ Restore On-Canvas Editor Position,Återställ redigerarposition på rityta,1.0
 Restore Operator Defaults,Återställ operatörens standardvärden,1.0
 Restore Partition Image…,Återställ partitionsavbild…,1.0
 Restore Photos from Trash,Återställ bilder från papperskorgen,1.0
-Restore Plugin from the archive,Återställ Plugin från arkivet,1.0
-Restore Plugins,Återställa plugins,1.0
+Restore Plugin from the archive,Återställ Insticksmodul från arkivet,1.0
+Restore Plugins,Återställa insticksmoduler,1.0
 Restore Position,Återställ position,1.0
 Restore Previous,Återställ föregående,1.0
 Restore Previous Action,Återställ tidigare åtgärd,1.0
@@ -205821,7 +205821,7 @@ Restoring files...,Återskapar filer...,1.0
 Restoring files…,Återställer filer…,1.0
 Restoring from backup...,Återskapar från säkerhetskopian...,1.0
 Restoring from the file %s,Återställer från filen %s,1.0
-Restoring loaded plugins,Återställer laddade plugin,1.0
+Restoring loaded plugins,Återställer laddade insticksmodul,1.0
 Restoring original LUKS2 header.,Återställer ursprungligt LUKS2-huvud.,1.0
 Restoring pre-away nickname (%Q),Återställning av tidigare smeknamn (%Q),1.0
 Restoring previous RAW developer,Återställer tidigare RAW-framkallare,1.0
@@ -210021,8 +210021,8 @@ SLUDGE Engine,SLUDGE spelmotor,1.0
 SLUDGE Project Manager,Projekthantering för SLUDGE,1.0
 SLUDGE Sprite Bank Editor,SLUDGE sprite-arkiv redigerare,1.0
 SLUDGE Translation Editor,SLUDGE översättningsredigerare,1.0
-SLURM NVML plugin development files,SLURM NVML-plugin-utvecklingsfiler,1.0
-SLURM NVML plugins,SLURM NVML-plugins,1.0
+SLURM NVML plugin development files,SLURM Nvml-insticksmodul-utvecklingsfiler,1.0
+SLURM NVML plugins,SLURM Nvml-insticksmoduler,1.0
 SM bytes,SM-byte,1.0
 SM frames,SM-ramar,1.0
 SM frames/bytes,SM-ramar/-byte,1.0
@@ -210042,7 +210042,7 @@ SMART _Attributes,SMART-_attribut,1.0
 SMART data,SMART-data,1.0
 SMART is not enabled,SMART är inte aktiverat,1.0
 SMART is not supported,SMART stöds inte,1.0
-SMART plugin for libblockdev,SMART-plugin för libblockdev,1.0
+SMART plugin for libblockdev,Smart-insticksmodul för libblockdev,1.0
 SMART self-test of $target,SMART-självtest av $target,1.0
 SMASSII spectral type,SMASSII-spektraltyp,1.0
 SMB Chunk Size,Storlek på SMB-data,1.0
@@ -211284,7 +211284,7 @@ Samba Directory Services Database,Samba-katalogtjänstdatabas,1.0
 Samba Server,Samba-server,1.0
 Samba Settings,Samba-inställningar,1.0
 Samba core libraries,Samba-kärnbibliotek,1.0
-Samba nameservice integration plugins,Plugins för integration av Samba-namntjänst,1.0
+Samba nameservice integration plugins,Insticksmoduler för integration av Samba-namntjänst,1.0
 Samba winbind client library,Samba winbind-klientbibliotek,1.0
 Same Channel,Samma kanal,1.0
 Same Content:,Samma innehåll:,1.0
@@ -212344,7 +212344,7 @@ Save Web Page,Spara webbsida,1.0
 Save Web Proxy,Spara webbproxy,1.0
 Save Window Positions _Now,Spara fönsterpositioner _nu,1.0
 Save Without Trailing Spaces,Spara utan eftersläpande blanksteg,1.0
-Save Without Trailing Spaces Plugin,Spara utan efterföljande mellanslag Plugin,1.0
+Save Without Trailing Spaces Plugin,Spara utan efterföljande mellanslag Insticksmodul,1.0
 Save World File,Spara världsfil,1.0
 Save Worldmap,Spara världskarta,1.0
 Save X.509 certificate,Spara X.509-certifikat,1.0
@@ -216009,7 +216009,7 @@ Secret key:,Hemlig nyckel:,1.0
 Secret not found,Hemligheten finns inte,1.0
 Secret not found: %1$s,Hemligheten finns inte: %1$s,1.0
 Secret pass phrase:,Hemlig lösenfras:,1.0
-Secret plugin for Remmina,Hemlig plugin för Remmina,1.0
+Secret plugin for Remmina,Hemlig insticksmodul för Remmina,1.0
 Secret store,Hemlig butik,1.0
 Secret store (GObject-Introspection),Hemlig lagring (GObject-Introspection),1.0
 Secret store (common files),Hemlig butik (gemensamma filer),1.0
@@ -217371,7 +217371,7 @@ Select Playback Location,Välj plats för uppspelning,1.0
 Select Playback Rate,Välj uppspelningshastighet,1.0
 Select Playlist,Välj spellista,1.0
 Select Playlist directory,Välj spellistkatalog,1.0
-Select Plugin(s),Välj Plugin(s),0.667
+Select Plugin(s),Välj Insticksmodul(s),0.667
 Select Point,Välj punkt,1.0
 Select Point Color,Välj punktfärg,1.0
 Select Pose Bones,Välj Pose Bones,1.0
@@ -218751,7 +218751,7 @@ Select the <emph>Description</emph> tab.,Klicka på fliken <emph>Beskrivning</em
 Select the <emph>Font</emph> tab.,Klicka på fliken <emph>Teckensnitt</emph>.,1.0
 Select the <gui>Page Setup</gui> tab.,Välj fliken <gui>Page Setup</gui>.,1.0
 Select the <guilabel>Insert Date/Time</guilabel> plugin.,Välj tillägget <guilabel>Insert Date/Time</guilabel>.,1.0
-Select the <guilabel>Plugins</guilabel> tab.,Välj fliken <guilabel>Plugins</guilabel>.,1.0
+Select the <guilabel>Plugins</guilabel> tab.,Välj fliken <guilabel>Insticksmoduler</guilabel>.,1.0
 Select the Backend,Välj bakgrundsprogram,1.0
 Select the Destination,Välj målet,1.0
 Select the First Line,Markera den första raden,1.0
@@ -219560,7 +219560,7 @@ Selective Device Debug,Selektiv enhetsfelsökning,1.0
 Selective File Debug,Selektiv felsökning av filer,0.667
 Selective Gaussian Blur,Selektiv gaussisk oskärpa,1.0
 Selective Packing,Selektiv packning,1.0
-Selective Plugin Debug,Felsökning av selektivt plugin,0.667
+Selective Plugin Debug,Felsökning av selektivt insticksmodul,0.667
 Selective Unpacking,Selektiv uppackning,1.0
 Selective Wait,Selektiv väntan,1.0
 Selective color,Selektiv färg,1.0
@@ -222540,7 +222540,7 @@ Set playlist bookmark 6,Ange spellistbokmärke 6,1.0
 Set playlist bookmark 7,Ange spellistbokmärke 7,1.0
 Set playlist bookmark 8,Ange spellistbokmärke 8,1.0
 Set playlist bookmark 9,Ange spellistbokmärke 9,1.0
-Set plug-in thumb,Välj plug-in miniatyrbild,1.0
+Set plug-in thumb,Ange miniatyrbild för insticksmodulen,1.0
 Set plugin options,Ställ in insticksmodulsalternativ,1.0
 Set plugin titles,Ställ in insticksmodulstitlar,1.0
 Set pmilter debug verbosity level.,Ställ in pmilter debug-ordningsnivå.,1.0
@@ -223312,8 +223312,8 @@ Setup MiniDLNA,Inställning MiniDLNA,1.0
 Setup Network Connection,Konfigurera nätverksanslutning,1.0
 Setup Network Services,Konfigurera nätverkstjänster,1.0
 Setup Output,Konfigurationsutdata,1.0
-Setup Plugin Browser,Konfigurera plugin-webbläsare,1.0
-Setup Plugins,Konfigurera plugins,1.0
+Setup Plugin Browser,Konfigurera webbläsare för insticksmoduler,1.0
+Setup Plugins,Konfigurera insticksmoduler,1.0
 Setup Printer,Konfigurera skrivare,1.0
 Setup Printer...,Konfigurera skrivare...,1.0
 Setup Processing registry,Starta upp register för geobearbetning,1.0
@@ -223363,7 +223363,7 @@ Setup needed,Installation krävs,1.0
 Setup network content cache,Starta upp cache för nätverksinnehåll,1.0
 Setup numeric formats,Starta upp numeriska format,1.0
 Setup paint effect,Starta upp ritningseffekter,1.0
-Setup plugin layer registry,Starta upp register för pluginlager,1.0
+Setup plugin layer registry,Starta upp register för insticksmodullager,1.0
 Setup point cloud renderer registry,Starta upp register för punktmolnsrenderare,1.0
 Setup printer page,Konfigurera utskriftssida,1.0
 Setup profile source registry,Starta upp register för profilkällor,1.0
@@ -225723,7 +225723,7 @@ Show Player Position,Visa spelarposition,1.0
 Show Playing,Visa uppspelning,1.0
 Show Playlists,Visa spellistor,1.0
 Show Plot,Visa handling på HUB,1.0
-Show Plugin Skin packages,Visa Plugin Skin-paket,1.0
+Show Plugin Skin packages,Visa insticksmodulen Skin-paket,1.0
 Show Pointer,Visa pekare,1.0
 Show Points,Visa punkter,1.0
 Show Polar Circles,Visa polcirklar,1.0
@@ -225945,7 +225945,7 @@ Show System,Visa system,1.0
 Show System Clock,Visa systemklocka,1.0
 Show System Locations,Visa system-platser,1.0
 Show System Overrides,Visa systemöverskrivningar,1.0
-Show System Plugin packages,Visa System Plugin-paket,1.0
+Show System Plugin packages,Visa System insticksmodulpaket,1.0
 Show System Processes,Visa systemprocesser,1.0
 Show SystemTap expression debugging.,Visa felsökning av SystemTap-uttryck.,1.0
 Show T&ext View,Visa &textvy,1.0
@@ -226345,8 +226345,8 @@ Show all the view layers,Visa alla vyskikt,1.0
 Show all tracks,Visa alla spår,1.0
 Show all video layers,Visa alla videolager,1.0
 Show all windows,Visa alla fönster,1.0
-Show also Deprecated Plugins,Visa även föråldrade plugin,1.0
-Show also Experimental Plugins,Visa även experimentella plugin,1.0
+Show also Deprecated Plugins,Visa även föråldrade insticksmodul,1.0
+Show also Experimental Plugins,Visa även experimentella insticksmodul,1.0
 Show also percentage,Visa även procentandel,1.0
 Show also the list descriptions,Visa även listans beskrivningar,1.0
 Show also the list names,Visa även listans namn,1.0
@@ -226564,7 +226564,7 @@ Show computational extent,Visa beräkningsomfattning,1.0
 Show computational region extent,Visa beräkningsregionens omfattning,1.0
 Show confidence ellipses,Visa förtroendeellipser,1.0
 Show confirmation password,Visa bekräftelselösenord,1.0
-Show conflicts and plugins,Visa konflikter och plugins,1.0
+Show conflicts and plugins,Visa konflikter och insticksmoduler,1.0
 Show connected slaves,Visa anslutna slavar,1.0
 Show connection %(name)s,Visa anslutning %(name)s,1.0
 Show connections,Visa anslutningar,1.0
@@ -226750,7 +226750,7 @@ Show event preview pane,Visa förhandsgranskningspanelen för evenemang,1.0
 Show event-loop debugging.,Visa felsökning av händelseslinga.,1.0
 Show event-progress in channel selection,Visa händelseförloppet i kanalvalet,1.0
 Show event-tracing for record pt.,Visa händelsespårning för rekord pt.,1.0
-Show eventinfo plugins,Visa plugins för händelseinformation,1.0
+Show eventinfo plugins,Visa insticksmoduler för händelseinformation,1.0
 Show every n-th line,Visa var N:te linje,1.0
 Show everything including debug messages,Visa allting inklusive felsökningsmeddelanden,1.0
 Show everything the kernel provides,Visa allt kärnan tillhandahåller,1.0
@@ -226997,7 +226997,7 @@ Show in Info Log,Visa i Info Log,1.0
 Show in KOrganizer,Visa i Korganizer,1.0
 Show in Memory,Visa i minne,1.0
 Show in Overview,Visa i översikt,1.0
-Show in Plugin Browser,Visa i Plugin Browser,1.0
+Show in Plugin Browser,Visa i Insticksmodul Browser,1.0
 Show in Standby,Visa i standby,1.0
 Show in System Tray,Visa i systembrickan,1.0
 Show in Viewport (screen icon),Visa i vyport (skärmikon),1.0
@@ -230240,7 +230240,7 @@ Skip system information screen,Hoppa över skärm för systeminformation,1.0
 Skip the current word,Hoppa över det aktuella ordet,1.0
 Skip the initial intro video.,Hoppa över den inledande introduktionsvideon.,1.0
 Skip this file,Hoppa över denna fil,0.667
-Skip this plugin,Hoppa över detta plugin,1.0
+Skip this plugin,Hoppa över den här insticksmodulen,1.0
 Skip this step,Hoppa över det här steget,1.0
 Skip this time,Hoppa över denna gång,1.0
 Skip this version,Hoppa över denna version,1.0
@@ -230364,7 +230364,7 @@ Skype Name List,Lista med Skype-namn,1.0
 Skype Work Name 1,Skype-jobbnamn 1,1.0
 Skype Work Name 2,Skype-jobbnamn 2,1.0
 Skype Work Name 3,Skype-jobbnamn 3,1.0
-Skyrim Support Plugin,Plugin för stöd för Skyrim,1.0
+Skyrim Support Plugin,Insticksmodul för stöd för Skyrim,1.0
 Skytower,Himlatorn,1.0
 Skyview,Molnevy,1.0
 Skåne County,Skåne län,1.0
@@ -232374,9 +232374,9 @@ Sort Order: Ascending,Sorteringsordning: Stigande,1.0
 Sort Order: Descending,Sorteringsordning: Fallande,1.0
 Sort Palette,Sortera palett,1.0
 Sort Palette Colors,Sortera palettfärger,1.0
-Sort Plugin,Plugin för sortering,1.0
-Sort Plugin Browser,Sortera plugin-webbläsare,1.0
-Sort Plugin Browser entries,Sortera Plugin Browser-poster,1.0
+Sort Plugin,Insticksmodul för sortering,1.0
+Sort Plugin Browser,Sortera webbläsare för insticksmoduler,1.0
+Sort Plugin Browser entries,Sortera Insticksmodul Browser-poster,1.0
 Sort Range,Sorteringsintervall,1.0
 Sort Se&arch Results By Dictionary,Sortera sök&resultat enligt ordlista,1.0
 Sort Selection (Ascending),Sortera urval (stigande),1.0
@@ -232640,7 +232640,7 @@ Sorting members,Sorterar medlemmar,1.0
 Sorting of versions,Sortering av versioner,1.0
 Sorting order,Sorteringsordning,1.0
 Sorting order:,Sorteringsordning:,1.0
-Sorting plugins,Sortering av plugins,1.0
+Sorting plugins,Sortering av insticksmoduler,1.0
 Sorting priority: %(priority_number)s,Sorteringsprioritet: %(priority_number)s,1.0
 Sorting references,Sorterar referenser,1.0
 Sorting rules,Regler för sortering,1.0
@@ -234009,7 +234009,7 @@ Speech Cursor Blink Period,Talmarkörens blinkperiod,1.0
 Speech Cursor Percent Visible,Talmarkörens synliga procentandel,1.0
 Speech Cursor Style,Talmarkörsstil,1.0
 Speech Dispatcher,Uppläsningsassistent,1.0
-Speech Dispatcher: Audio output plugins,Speech Dispatcher: Plugins för ljudutgång,1.0
+Speech Dispatcher: Audio output plugins,Speech Dispatcher: Insticksmoduler för ljudutgång,1.0
 Speech Dispatcher: Espeak-ng output module,Talförmedlare: Espeak-ng-utmatningsmodul,1.0
 Speech Dispatcher: Ivona output module,Talfördelare: Ivona-utmatningsmodul,1.0
 Speech Dispatcher: Pico output module,Talfördelare: Pico-utgångsmodul,1.0
@@ -234160,7 +234160,7 @@ Spell Check,Stavningskontroll,1.0
 Spell Check Recognized Text,Stavningskontrollera igenkänd text,1.0
 Spell Checker,Stavningskontroll,1.0
 Spell Checker Dictionaries,Ordböcker för stavningskontroll,1.0
-Spell Checker Plugin,Plugin för stavningskontroll,1.0
+Spell Checker Plugin,Insticksmodul för stavningskontroll,1.0
 Spell Checking,Stavningskontroll,1.0
 Spell Checking Language,Rättstavningsspråk,1.0
 Spell Level 1,Besvärjelse nivå 1,1.0
@@ -236681,7 +236681,7 @@ Stellarium Satellites Plugin,Insticksprogram för satelliter till Stellarium,1.0
 Stellarium Script,Stellarium-skript,1.0
 Stellarium Script Files,Skriptfiler till Stellarium,1.0
 Stellarium remote control,Stellarium fjärrkontroll,1.0
-Stellarium remote control plugin,Stellarium fjärrkontrollsplugin,0.5
+Stellarium remote control plugin,Stellarium fjärrkontrollsinsticksmodul,0.5
 Stellarium screenshot gallery,Stellariums skärmbildsgalleri,1.0
 Stellarium team,Stellariumteamet,1.0
 Stellarium's team,Stellariums team,1.0
@@ -240283,7 +240283,7 @@ Swap operands,Byt operander,1.0
 Swap out,Växla ut,1.0
 Swap pages,Byt sidor,1.0
 Swap panels,Växla paneler,1.0
-Swap plugin for libblockdev,Byt plugin mot libblockdev,1.0
+Swap plugin for libblockdev,Byt insticksmodul mot libblockdev,1.0
 Swap records,Byt poster,1.0
 Swap screen,Byt skärm,1.0
 Swap screens,Växla skärmar,1.0
@@ -241547,7 +241547,7 @@ System Path (Compressed File),Systemsökväg (komprimerad fil),1.0
 System Path (Exported Files),Systemsökväg (exporterade filer),1.0
 System Path:,Systemsökväg:,1.0
 System Platform:,Systemplattform:,1.0
-System Plugin Packages,Plugin-paket för system,1.0
+System Plugin Packages,insticksmodulpaket för system,1.0
 System Profile,Systemprofil,1.0
 System Profiler and Benchmark,Systemprofilering och prestandamätning,1.0
 System Reboot Required,Omstart av dator krävs,1.0
@@ -243039,7 +243039,7 @@ Tag ID,Tagg-ID,1.0
 Tag Image(s),Tagga bild(er),1.0
 Tag Item,Etikettobjekt,1.0
 Tag Line:,Slogan:,1.0
-Tag List Plugin,Plugin för tagglista,1.0
+Tag List Plugin,Insticksmodul för tagglista,1.0
 Tag Packages,Tagga paket,1.0
 Tag Scope,Taggområde,1.0
 Tag Seam,Tagga sömmen,1.0
@@ -247054,7 +247054,7 @@ The attributes to get,Attributen att hämta,1.0
 The auth system consists of:,Autentiseringssystemet består av:,1.0
 The authentication app was removed.,Autentiseringsappen har tagits bort.,1.0
 The authentication prompt was canceled,Behörighetskontrollen avbröts,1.0
-The author of this Plugin.,Författaren till detta Plugin.,0.667
+The author of this Plugin.,Författaren till den här insticksmodulen.,0.667
 The author of this template,Författaren till den här mallen,1.0
 The author of this translation.,Författaren till denna översättning.,1.0
 The author's host name.,Författarens värdnamn.,1.0
@@ -248337,7 +248337,7 @@ The pirates were defeated.,Piraterna besegrades.,1.0
 The pivot :kbd:`L`,Pivoten :kbd:`L`,1.0
 The pixmap is not valid,Pixmapen är inte giltig,1.0
 The pixmap is null,Pixmapen är noll,1.0
-The plugin ID,Plugin-ID,1.0
+The plugin ID,insticksmodulens ID,1.0
 The plugin worked!,Insticksmodul fungerade!,1.0
 The plugins to load automatically,Insticksmodulerna att läsa in automatiskt,1.0
 The pluginview layout,Layout för insticksvy,1.0
@@ -248739,7 +248739,7 @@ The stated reason was: %s,Den givna anledningen var: %s,1.0
 The statement::,Uttalandet::,1.0
 The statues,Statyerna,1.0
 The status of the format,Status för formatet,1.0
-The status of this Plugin.,Status för detta plugin.,1.0
+The status of this Plugin.,Status för den här insticksmodulen.,1.0
 The stream was closed,Strömmen stängdes,1.0
 The strength of smudging,Utsmetningsstyrka,1.0
 The strength of the pattern.,Styrkan i mönstret.,1.0
@@ -248988,7 +248988,7 @@ The vector to be transformed.,Den vektor som ska transformeras.,1.0
 The vector to rotate.,Den vektor som ska roteras.,1.0
 The vector.,Vektorn.,1.0
 The version Id.,Versionen Id.,1.0
-The version of this Plugin.,Versionen av detta Plugin.,1.0
+The version of this Plugin.,Versionen av den här insticksmodulen.,1.0
 The vertex group name.,Namnet på toppunktsgruppen.,1.0
 The vertex group to affect.,Den toppunktsgrupp som ska påverkas.,1.0
 The vertical image resolution.,Vertikal bildupplösning.,1.0
@@ -249726,7 +249726,7 @@ This is a directory.,Detta är en katalog.,1.0
 This is a draft message.,Detta meddelande är ett utkast.,1.0
 This is a good dump.,Detta är en korrekt kopia.,1.0
 This is a legacy option.,Detta är ett äldre alternativ.,1.0
-This is a new plugin,Detta är ett nytt plugin,1.0
+This is a new plugin,Det här är en ny insticksmodul,1.0
 This is a numeric value.,Detta är ett numeriskt värde.,1.0
 This is a preview,Detta är en förhandsvisning,1.0
 This is a preview style,Detta är en förhandsvisningsstil,1.0
@@ -249959,8 +249959,8 @@ This piece has several movements,Detta stycke har flera satser,1.0
 This plugin expands URL.,Insticksprogrammet expanderar webbadresser.,1.0
 This plugin is based on:,Detta insticksprogram är baserat på:,1.0
 This plugin is blacklisted,Detta tillägg är svartlistat,1.0
-This plugin is broken,Detta plugin är trasigt,1.0
-This plugin is deprecated,Detta plugin är föråldrat,1.0
+This plugin is broken,Den här insticksmodulen är trasig,1.0
+This plugin is deprecated,Den här insticksmodulen är föråldrad,1.0
 This plugin opens AI chat.,Insticksprogrammet öppnar en AI-chatt.,1.0
 This polygon contains the point.,Den här polygonen innehåller punkten.,1.0
 This polygon is convex.,Den här polygonen är konvex.,1.0
@@ -250764,7 +250764,7 @@ Time Modified,Senast ändrad,1.0
 Time Modified:,Ändrad:,1.0
 Time Modifier Segment,Segment för tidsmodifiering,1.0
 Time Navigator,Tidsnavigatör,1.0
-Time Navigator Plug-in,Plugin för Tidsnavigatör,1.0
+Time Navigator Plug-in,Insticksmodul för tidsnavigering,1.0
 Time Offset,Tidsförskjutning,0.6
 Time Offset Keyframes,Tidsförskjutning Keyframes,1.0
 Time Offset Modifier,Modifierare för tidsförskjutning,1.0
@@ -253540,7 +253540,7 @@ Topology fix error,Topologi fixa fel,1.0
 Topology management,Hantera topologi,1.0
 Topology missing,Topologi saknas,1.0
 Topology not checked yet,Topologin är ännu inte kontrollerad,1.0
-Topology plugin,Topologi-plugin,1.0
+Topology plugin,Topologi-insticksmodul,1.0
 Topology recursion Step,Topologisk rekursion Steg,1.0
 Topology schema not found.,Topologischema hittades inte.,1.0
 Topology test,Topologitest,1.0
@@ -256045,7 +256045,7 @@ Trusted Sources,Betrodda källor,0.5
 Trusted _certificate,Betrott _certifikat,1.0
 Trusted certificates,Tillförlitliga certifikat,1.0
 Trusted client,Betrodd klient,1.0
-Trusted composer plugin,Pålitligt plugin för kompositör,1.0
+Trusted composer plugin,Betrodd Composer-insticksmodul,1.0
 Trusted connection,Betrodd anslutning,1.0
 Trusted federation,Betrodd federation,1.0
 Trusted file locations,Tillförlitliga sökvägar,1.0
@@ -256120,7 +256120,7 @@ Try searching for article:,Försök att söka efter artikel:,1.0
 Try searching?,Försök att söka?,1.0
 Try split view,Testa delad vy,1.0
 Try system language,Försök med systemspråket,1.0
-Try the QGIS plugin OGR-Layer-Konverter.,Prova QGIS-plugin-programmet OGR-Layer-Konverter.,1.0
+Try the QGIS plugin OGR-Layer-Konverter.,Prova insticksmodulen OGR-Layer-Konverter i QGIS.,1.0
 Try the texstrings backend,Prova texstrings-bakänden,1.0
 Try to avoid common words,Försök att undvika vanliga ord,1.0
 Try to avoid common words.,Försök att undvika vanliga ord.,1.0
@@ -256478,7 +256478,7 @@ Turn on editor mode,Aktivera redigeringsläge,1.0
 Turn on location services,Slå på platstjänster,1.0
 Turn on notifications,Slå på aviseringar,1.0
 Turn on or off pinning,Aktivera eller inaktivera pinning,1.0
-Turn on plugin support,Aktivera plugin-stöd,1.0
+Turn on plugin support,Aktivera stöd för insticksmoduler,1.0
 Turn on script,Slå på skript,1.0
 Turn on smooth scrolling,Aktivera smidig rullning,1.0
 Turn on spatial navigation,Aktivera rumslig navigering,1.0
@@ -258405,7 +258405,7 @@ Unable to get disk format,Kan inte hämta diskformat,1.0
 Unable to get disk parent,Kan inte hämta diskförälder,1.0
 Unable to get disk uuid,Kan inte hämta disk-uuid,1.0
 Unable to get domain capabilities,Kan inte hämta domänförmågor,1.0
-Unable to get driver %1,Kan inte hämta dataplugin %1,1.0
+Unable to get driver %1,Kan inte hämta drivrutinen %1,1.0
 Unable to get filesystem information,Kan inte hämta filsystemsinformation,1.0
 Unable to get hypervisor name,Kan inte hämta hypervisor-namnet,1.0
 Unable to get hypervisor version,Kan inte hämta hypervisor-versionen,1.0
@@ -258473,7 +258473,7 @@ Unable to launch: %1,Kan inte starta: %1,1.0
 Unable to list RBD images,Kan inte lista RBD-avbilder,1.0
 Unable to listen on socket,Kan inte lyssna på uttaget,1.0
 Unable to load %1,Kan inte läsa in %1,1.0
-Unable to load %1 provider,Kan inte ladda %1 dataplugin,1.0
+Unable to load %1 provider,Kan inte läsa in dataleverantören %1,1.0
 Unable to load %1$s: %2$s,Kan inte ladda %1$s: %2$s,1.0
 Unable to load DLL.,Kan inte ladda en DLL.,1.0
 Unable to load catalog,Kunde inte läsa in katalogen,1.0
@@ -259703,7 +259703,7 @@ Uninstall App <em>%(app_name)s</em>?,Avinstallera app <em>%(app_name)s</em>?,1.0
 Uninstall Application,Avinstallera program,1.0
 Uninstall Failed,Avinstallation misslyckades,1.0
 Uninstall Marked,Avinstallera Marked,0.5
-Uninstall Plugin,Avinstallera plugin,0.667
+Uninstall Plugin,Avinstallera insticksmodulen,0.667
 Uninstall Studio Light,Avinstallera Studio Light,1.0
 Uninstall Veyon in *silent* mode:,Avinstallera Veyon i *tyst* läge:,1.0
 Uninstall Web App?,Avinstallera webbapp?,1.0
@@ -259719,7 +259719,7 @@ Uninstall failed,Avinstallation misslyckades,1.0
 Uninstall from the NAND,Avinstallera från NAND-minnet,1.0
 Uninstall selected Addons extensions,Avinstallera valda Addons-tillägg,1.0
 Uninstall the Service and exit.,Avinstallera tjänsten och avsluta.,1.0
-Uninstall the selected plugin,Avinstallera valt plugin,1.0
+Uninstall the selected plugin,Avinstallera den valda insticksmodulen,1.0
 Uninstall was completed successfully.,Avinstallationen genomfördes korrekt.,1.0
 Uninstall was not completed successfully.,Avinstallationen har inte genomförts.,1.0
 Uninstall/remove,Avinstallera/ta bort,1.0
@@ -262941,21 +262941,21 @@ Upgrade,Uppgradera,1.0
 Upgrade All,Uppgradera alla,1.0
 Upgrade Assistant,Uppgraderingsassistent,1.0
 Upgrade Engine,Uppgradera motor,1.0
-Upgrade Experimental Plugin,Uppgradera experimentell plugin,1.0
+Upgrade Experimental Plugin,Uppgradera den experimentella insticksmodulen,1.0
 Upgrade Face Rig,Uppgradera Face Rig,0.5
 Upgrade Failed,Uppgradering misslyckades,1.0
 Upgrade Graphics Driver,Uppgradera grafikdrivrutin,1.0
 Upgrade Hook,Uppgraderingskrok,1.0
 Upgrade Metarig,Uppgradera Metarig,1.0
 Upgrade Needed,Uppgradering krävs,1.0
-Upgrade Plugin,Uppgradera plugin,1.0
-Upgrade Plugin from the archive,Uppgradera plugin från arkivet,1.0
+Upgrade Plugin,Uppgradera insticksmodulen,1.0
+Upgrade Plugin from the archive,Uppgradera insticksmodulen från arkivet,1.0
 Upgrade Required,Uppgradering krävs,1.0
 Upgrade Summary,Sammanfattning av uppgraderingen,1.0
 Upgrade System,Uppgradera system,0.667
 Upgrade Weblate,Uppgradera Weblate,1.0
 Upgrade all (%u),Uppgradera alla (%u),1.0
-Upgrade all upgradeable plugins,Uppgradera alla uppgraderingsbara plugin,1.0
+Upgrade all upgradeable plugins,Uppgradera alla uppgraderingsbara insticksmoduler,1.0
 Upgrade analysis report,Analysrapport för uppgradering,1.0
 Upgrade any outdated packages.,Uppgradera eventuella föråldrade paket.,1.0
 Upgrade available,Uppgradering tillgänglig,1.0
@@ -266888,7 +266888,7 @@ VFP registers must be adjacent,VFP-register måste vara intilliggande,1.0
 VFP single precision register expected,VFP-enkelprecisionsregister förväntades,1.0
 VFP system register expected,VFP-systemregister förväntades,1.0
 VFS options: %s,VFS-flaggor: %s,1.0
-VFS plugins and scripts:,VFS-plugin och skript:,1.0
+VFS plugins and scripts:,VFS-insticksmoduler och skript:,1.0
 VFS propagation flags,VFS-propageringsflaggor,1.0
 VFS specific mount options,VFS-specifika monteringsflaggor,1.0
 VFX (Visual Effects),VFX (visuella effekter),1.0
@@ -267035,7 +267035,7 @@ VNC connection info,VNC-anslutningsinformation,1.0
 VNC hostname or IP address.,Värdnamn eller IP-adress för VNC.,1.0
 VNC password,VNC-lösenord,1.0
 VNC password.,Lösenord för VNC.,1.0
-VNC plugin for Remmina,VNC-plugin för Remmina,1.0
+VNC plugin for Remmina,VNC-insticksmodul för Remmina,1.0
 VNC poll interval,Pollningsintervall för VNC,1.0
 VNC polling,VNC-pollning,1.0
 VNC port number.,Portnummer för VNC.,1.0
@@ -267105,7 +267105,7 @@ VPN-as-a-Service driver for OpenStack Neutron,VPN-as-a-Service-drivrutin för Op
 VPR expected last,VPR förväntas sist,1.0
 VPS Settings,VPS-inställningar,1.0
 VPS enabled by default,VPS aktiverat som standard,1.0
-VPS-Plugin Information,Information om VPS-plugin,1.0
+VPS-Plugin Information,Information om VPS-insticksmodulen,1.0
 VPS-Time (date),VPS-tid (datum),1.0
 VPS-Time (time),VPS-tid (tid),1.0
 VR Controller Poses Indicator,VR-styrenhet ställer ut indikator,1.0
@@ -268346,7 +268346,7 @@ Versions Manager: {0:s},Versionshanterare: {0:s},1.0
 Versions affected,Versioner som påverkas,1.0
 Versions and Build Numbers,Versioner och versionsnummer,1.0
 Versions of %s,Versioner för %s,1.0
-Versions plugin is not enabled,Versions-plugin är inte aktiverat,1.0
+Versions plugin is not enabled,Insticksmodulen Versions är inte aktiverad,1.0
 Versions seen,Versioner som setts,1.0
 Versions will be shown.,Versioner kommer att visas.,1.0
 Versions will not be shown.,Versioner kommer inte att visas.,1.0
@@ -269852,9 +269852,9 @@ View team info,Visa teaminformation,1.0
 View temporary file,Visa temporär fil,1.0
 View terms of service,Visa användarvillkoren,1.0
 View the Genius manual,Visa användarhandboken för Genius,1.0
-View the Plugins ChangeLog,Visa Plugins ChangeLog,1.0
-View the Plugins ChangeLog File,Visa Plugins ChangeLog-filen,1.0
-View the Plugins Readme File,Visa Plugins Readme-filen,1.0
+View the Plugins ChangeLog,Visa ändringsloggen för insticksmoduler,1.0
+View the Plugins ChangeLog File,Visa filen med ändringsloggen för insticksmoduler,1.0
+View the Plugins Readme File,Visa README-filen för insticksmoduler,1.0
 View the administration theme,Visa administrationens tema,1.0
 View the archive contents,Visa arkivets innehåll,1.0
 View the bibliography entry <biblioentry.label/>.,Visa bibliografiposten <biblioentry.label/>.,1.0
@@ -270292,7 +270292,7 @@ Virtualization daemon SCSI storage driver,Virtualiseringsdemon SCSI-lagringsdriv
 Virtualization daemon common files,Vanliga filer för virtualiseringsdaemon,1.0
 Virtualization daemon disk storage driver,Virtualiseringsdemon disk lagringsdrivrutin,1.0
 Virtualization daemon iSCSI storage driver,Virtualiseringsdemon iSCSI-lagringsdrivrutin,1.0
-Virtualization daemon lockd plugin,Virtualiseringsdemon lockd-plugin,1.0
+Virtualization daemon lockd plugin,Virtualiseringsdemon lockd-insticksmodul,1.0
 Virtualization daemon logical storage driver,Virtualiseringsdemonens logiska lagringsdrivrutin,1.0
 Virtualization daemon mpath storage driver,Virtualiseringsdemon mpath-lagringsdrivrutin,1.0
 Virtualization daemon network driver,Virtualiseringsdemon nätverksdrivrutin,1.0
@@ -270654,7 +270654,7 @@ Voices added for Ukrainian,Röster tillagda för Ukrainska,1.0
 Voices for your language,Röster för ditt språk,1.0
 Voices:,Röster:,1.0
 VoidSymbol not allowed,VoidSymbol inte tillåten,1.0
-Voikko spell-checker libenchant plugin,Voikko stavningskontroll libenchant-plugin,1.0
+Voikko spell-checker libenchant plugin,Voikko stavningskontroll libenchant-insticksmodul,1.0
 Vojtech; Czechoslovakian astronomer (1829-1902).,Vojtech; Tjeckoslovakisk astronom (1829-1902).,1.0
 Vol %1$s cloned from %2$s,Volym %1$s klonad från %2$s,1.0
 Vol %1$s created,Vol %1$s skapad,1.0
@@ -272386,7 +272386,7 @@ Web application additional URLs,Ytterligare URL:er för webbapplikation,1.0
 Web application cache file,Webbapplikationscachefil,1.0
 Web browser,Webbläsare,1.0
 Web browser base visibility,Synlighet i webbläsarens bas,1.0
-Web browser plugin for MythTV,Webbläsarplugin för MythTV,1.0
+Web browser plugin for MythTV,Webbläsarinsticksmodul för MythTV,1.0
 Web browsing settings,Inställningar för webbläsare,1.0
 Web chat,Webbchat,1.0
 Web client,Webklient,1.0
@@ -274816,7 +274816,7 @@ Windows compile bug fixing,Kompileringsrättningar för Windows,1.0
 Windows computer icon file format,Windows datorikonfilformat,1.0
 Windows cursor,Windows-muspekare,1.0
 Windows documents,Windows dokument,1.0
-Windows domain authentication integration plugin,Plugin för integrering av Windows-domänautentisering,1.0
+Windows domain authentication integration plugin,Insticksmodul för integrering av Windows-domänautentisering,1.0
 Windows event log,Händelselogg för Windows,1.0
 Windows files,Windows filer,1.0
 Windows firewall,Windows brandvägg,1.0
@@ -275538,7 +275538,7 @@ Working with Groups,Arbeta med grupper,1.0
 Working with Layers,Arbeta med nivåer,1.0
 Working with Limits,Arbeta med gränser,1.0
 Working with Multiple Objects,Arbeta med flera objekt,1.0
-Working with Plugins,Arbeta med plugins,1.0
+Working with Plugins,Arbeta med insticksmoduler,1.0
 Working with Queries,Arbeta med sökningar,1.0
 Working with Rigid Bodies,Arbeta med stela kroppar,1.0
 Working with Symbol Layers,Arbeta med symbollager,1.0
@@ -276601,7 +276601,7 @@ X11 video window (XCB),X11-videofönster (XCB),1.0
 X11 window ID,X11 fönster-ID,1.0
 X2 Mouse Button,Simulera musknapp X2,1.0
 X2Go Client,X2Go-klient,1.0
-X2Go plugin loaded.,X2Go-plugin laddad.,1.0
+X2Go plugin loaded.,Insticksmodulen för X2Go har lästs in.,1.0
 X400 Address,X400-adress,1.0
 X509 Certificate File,X509-certifikatfil,1.0
 X509_digest(): Out of memory!,X509_digest(): slut på minne!,1.0
@@ -279152,7 +279152,7 @@ Zły moment...,Dålig tajming...,1.0
 [Permission Denied],[Tillåtelse nekas],1.0
 [Player],[Uppspelare],1.0
 [Playlist],[Spellista],1.0
-[Plugin] group not found,Gruppen [Plugin] hittades inte,1.0
+[Plugin] group not found,Gruppen [Insticksmodul] hittades inte,1.0
 [Press 'h' for instructions.],[Tryck ”h” för instruktioner.],1.0
 [Prev],[Föreg],1.0
 [Preview],[Förhandsvisning],1.0
@@ -280471,7 +280471,7 @@ _Configuration,_Konfiguration,1.0
 _Configure Color and Opacity...,_Konfigurera färg och opacitet…,1.0
 _Configure Display Settings…,_Konfigurera skärminställningar...,0.5
 _Configure Plugins…,Konfigurera _insticksmoduler…,1.0
-_Configure Spell Checker plugin...,_Konfigurera Stavningskontroll plugin,0.5
+_Configure Spell Checker plugin...,_Konfigurera stavningskontrollens insticksmodul…,0.5
 _Configure VPN…,_Konfigurera VPN…,1.0
 _Confirm Password,_Bekräfta lösenord,1.0
 _Confirm password:,Bekräfta lösenord:,1.0
@@ -296237,7 +296237,7 @@ execute COMMAND,kör KOMMANDO,1.0
 execute GRASS module or script,exekvera GRASS-modul eller -skript,1.0
 execute command macro,utför kommandomakro,1.0
 execute command without timeout,kör kommandot utan tidsgräns,1.0
-execute cuts (requires MovieCut plugin),köra klipp (kräver MovieCut plugin),1.0
+execute cuts (requires MovieCut plugin),kör klipp (kräver insticksmodulen MovieCut),1.0
 "execute the command, without forking.","kör kommandot, utan att grena.",1.0
 execute/searc&h by others,exek&vering/sökning av andra,1.0
 execute_coproc: coproc [%d:%s] still exists,execute_coproc: coproc [%d:%s] finns fortfarande,1.0
@@ -296721,7 +296721,7 @@ extended screen I/O,utökad skärm-I/O,1.0
 extended selection list,utökad vallista,1.0
 extended version of MODE (rwxD[Ll]m),utökad version av MODE (rwxD[Ll]m),1.0
 extending shift is not permitted,utökad skift tillåts inte,1.0
-extensible profile plugin architecture,utdragbar arkitektur för profilplugin,1.0
+extensible profile plugin architecture,utbyggbar arkitektur för profilinsticksmoduler,1.0
 "extensible, general perl server engine","utbyggbar, allmän perl-servermotor",1.0
 extension,tillägg,1.0
 extension `%s' unrecognized,okänd utökning ”%s”,1.0
@@ -297499,7 +297499,7 @@ file size,filstorlek,1.0
 file size adjusted,filstorlek justerad,1.0
 file size does not match,filstorlek stämmer inte,1.0
 file suffix (default: rst),filsuffix (standard: rst),1.0
-file system plugin for libblockdev,filsystemplugin för libblockdev,1.0
+file system plugin for libblockdev,filsystemsinsticksmodul för libblockdev,1.0
 file system was left uncorrected,filsystem lämnades okorrigerat,1.0
 file table ends unexpectedly,filtabellen slutar oväntat,1.0
 file to delete,fil att radera,1.0
@@ -302112,7 +302112,7 @@ invalid pid argument,ogiltigt pid-argument,1.0
 invalid pid number %s,felaktigt pid-tal %s,1.0
 invalid pinentry mode '%s',ogiltigt PIN-inmatningsläge '%s',1.0
 invalid pivotroot conditional '%s',"ogiltigt pivotroot-villkorlig ""%s""",1.0
-invalid plugin state %1,ogiltigt plugintillstånd %1,1.0
+invalid plugin state %1,ogiltigt tillstånd för insticksmodulen %1,1.0
 invalid plural expression,ogiltigt pluraluttryck,1.0
 invalid pointer mode %qs,ogiltigt pekarläge %qs,1.0
 invalid pointer size,ogiltig pekarstorlek,1.0
@@ -303550,7 +303550,7 @@ libc pseudo-random functions,pseudoslumpstalsfunktioner från libc,1.0
 libcrypt development files,libcrypt-utvecklingsfiler,1.0
 libcrypt shared library,libcrypt delat bibliotek,1.0
 libcurl wrapper using ffi,libcurl-wrapper med ffi,1.0
-libdecor decoration plugin using GTK,libdecor dekorationsplugin som använder GTK,1.0
+libdecor decoration plugin using GTK,libdecor dekorationsinsticksmodul som använder GTK,1.0
 libdsm NETBIOS discovery module,libdsm NETBIOS-modul för upptäckt,1.0
 libdsm SMB input,libdsm SMB-inmatning,1.0
 liberapay_receipt_{number},liberapay_kvitto_{number},1.0
@@ -305850,7 +305850,7 @@ misplaced },felplacerat },1.0
 missing,saknas,1.0
 "missing ""","saknar """,1.0
 "missing ""family""","saknar ""familj""",1.0
-"missing ""plugin"" setting",saknar ”plugin”-inställning,1.0
+"missing ""plugin"" setting",saknar ”insticksmodul”-inställning,1.0
 missing %1,saknar %1,1.0
 missing %1$s in <virtualport type='%2$s'>,%1$s saknas i <virtualport type='%2$s'>,1.0
 missing %<(%> after predicate,saknas %<(%> efter predikat,1.0
@@ -310245,11 +310245,11 @@ plugged in,ansluten,1.0
 plugin,insticksmodul,0.667
 plugin for waveshaping,tillägg för vågformande,1.0
 plugin missing,insticksmodul saknas,1.0
-plugin not initialized,plugin ej initialiserat,1.0
+plugin not initialized,Insticksmodulen har inte initierats,1.0
 plugins,insticksmoduler,0.667
-plugins api documentation,plugins Api-dokumentation,1.0
+plugins api documentation,API-dokumentation för insticksmoduler,1.0
 plugins displayed,tillägg visas,1.0
-plugins for rhythmbox music player,plugins för musikspelaren Rhythmbox,1.0
+plugins for rhythmbox music player,insticksmoduler för musikspelaren Rhythmbox,1.0
 plugintimings.log is enabled,plugintimings.log är aktiverad,0.5
 plum,plommon,1.0
 plum (#DDA0DD),plommon (#DDA0DD),1.0
@@ -316578,7 +316578,7 @@ the four of hearts,hjärter fyra,1.0
 the four of spades,spader fyra,1.0
 the fourth,den fjärde,1.0
 the full input string,hela ingående textsträngen,1.0
-the georeferencer plugin,plugin för georeferenser,1.0
+the georeferencer plugin,georefereringsinsticksmodulen,1.0
 the hand of the Mouse,Musens hand,0.5
 the hands of Nunki,Nunkis händer,1.0
 the home directory to use,hemkatalogen som ska användas,1.0

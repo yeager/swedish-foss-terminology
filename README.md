@@ -51,6 +51,9 @@ konfidens innan ändringar publiceras. Senaste verifierade korrigering: [kalkyla
 
 ### 📊 CSV-struktur
 
+Engelska former av `plugin` godkänns inte som svenska målord. Använd
+`insticksmodul` i svensk löptext; identifierare, kod och platshållare bevaras.
+
 ```csv
 source,canonical,confidence
 Cancel,Avbryt,1.0

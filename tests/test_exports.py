@@ -52,6 +52,25 @@ def test_duplicate_source_rejected(tmp_path):
         exports.load_rows(path)
 
 
+@pytest.mark.parametrize('target', [
+    'plugin', 'plugins', 'plug-in', 'plug-ins', 'webbläsarplugin',
+    'insticksmodul-plugin',
+])
+def test_english_plugin_terms_are_rejected_from_swedish_targets(tmp_path, target):
+    path = tmp_path / 'terms.csv'
+    path.write_text(f'source,canonical,confidence\nPlugin,"{target}",1.0\n', encoding='utf-8')
+    with pytest.raises(ValueError, match='English plugin term is forbidden'):
+        exports.load_rows(path)
+
+
+def test_plugin_identifiers_and_placeholders_are_not_swedish_words():
+    assert exports.forbidden_plugin_terms('Välj en insticksmodul') == []
+    assert exports.forbidden_plugin_terms(
+        'WeatherPlugin, %(plugin)s, @plugin_title, --plugin, '
+        '<code>plugintimings.log</code>, `dia_plugin_init()`'
+    ) == []
+
+
 def test_tbx_language_attributes_are_checked(tmp_path, rows):
     path = tmp_path / 'terms.tbx'
     exports.write_tbx(rows, path)
@@ -104,6 +123,20 @@ def test_write_glossary_synchronizes_canonical_data_and_preserves_metadata(tmp_p
         'source': rows[0]['source'], 'target': rows[0]['canonical'], 'flag': 'terminology',
         'note': 'Konfidensgrad: 90.0%, Domänvarianter: ui',
     }]
+
+
+def test_write_glossary_preserves_existing_json_order(tmp_path):
+    rows = [
+        {'source': 'First in CSV', 'canonical': 'Första', 'confidence': '1.0'},
+        {'source': 'Second in CSV', 'canonical': 'Andra', 'confidence': '1.0'},
+    ]
+    glossary = {
+        'Second in CSV': {'source': 'Second in CSV', 'target': 'Andra', 'flag': 'terminology', 'note': 'Konfidensgrad: 100.0%'},
+        'First in CSV': {'source': 'First in CSV', 'target': 'Första', 'flag': 'terminology', 'note': 'Konfidensgrad: 100.0%'},
+    }
+    path = tmp_path / 'glossary.json'
+    exports.write_glossary(rows, glossary, path)
+    assert [entry['source'] for entry in json.loads(path.read_text())] == list(glossary)
 
 
 def test_review_note_is_preserved_in_tbx(tmp_path):

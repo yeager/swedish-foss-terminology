@@ -5,12 +5,31 @@ import csv
 import json
 import math
 from pathlib import Path
+import re
 import sys
 import tempfile
 import xml.etree.ElementTree as ET
 from xml.sax.saxutils import escape
 
 XML_LANG = '{http://www.w3.org/XML/1998/namespace}lang'
+
+_PLUGIN_CODE = re.compile(
+    r'(?is:``.*?``|`[^`]*`|:bl-icon:`[^`]+`|'
+    r'<(?:code|tt|kbd|pre)[^>]*>.*?</(?:code|tt|kbd|pre)>)|'
+    r'(?i:%\{[^}]+\}|%\([^)]*\)[#0 +\-]?(?:\d+)?(?:\.\d+)?[a-zA-Z]|'
+    r'%<-.*?%>|%[A-Za-z_]\w*|@[A-Za-z_]\w*|--[\w-]+|-plugin-opt\b|'
+    r'plugintimings\.log\b)|'
+    r'\b(?:[A-Z][A-Za-z0-9]*Plugin|\w*plugin_\w*)\b'
+)
+_PLUGIN_WORD = re.compile(r'(?i)\b[\w-]*plug(?:-?in)[\w-]*\b')
+
+
+def forbidden_plugin_terms(text):
+    """Return visible English plugin terms, leaving literals and API IDs intact."""
+    text = re.sub(r'`?:bl-icon:`[^`]+`{1,2}', ' ', text)
+    visible = _PLUGIN_CODE.sub(' ', text)
+    visible = re.sub(r'<[^>]+>', ' ', visible)
+    return _PLUGIN_WORD.findall(visible)
 
 
 def load_rows(path):
@@ -29,6 +48,12 @@ def load_rows(path):
         value = float(row['confidence'])
         if not math.isfinite(value) or not 0 <= value <= 1:
             raise ValueError('confidence must be a finite ratio between 0 and 1')
+        forbidden = forbidden_plugin_terms(row['canonical'])
+        if forbidden:
+            raise ValueError(
+                f'English plugin term is forbidden in Swedish target for '
+                f'{row["source"]!r}: {forbidden[0]!r}'
+            )
     if not rows:
         raise ValueError('empty termbank')
     return rows
@@ -115,22 +140,24 @@ def write_glossary(rows, glossary, path):
     """Synchronize the JSON export to the canonical CSV, preserving metadata."""
     canonical_rows = {row['source']: row for row in rows}
     synchronized = []
+    # Keep the existing JSON order stable; the CSV may use a different order.
+    # Append only genuinely new sources in canonical CSV order.
+    for source, existing in glossary.items():
+        row = canonical_rows[source]
+        entry = dict(existing)
+        suffix = entry['note'][len(confidence_note(row)):]
+        entry['target'] = row['canonical']
+        entry['note'] = confidence_note(row) + suffix
+        synchronized.append(entry)
     for row in rows:
         source = row['source']
-        entry = glossary.get(source)
-        if entry is None:
+        if source not in glossary:
             synchronized.append({
                 'source': source,
                 'target': row['canonical'],
                 'flag': 'terminology',
                 'note': confidence_note(row) + ', Granskad term: 2026-09-20',
             })
-            continue
-        entry = dict(entry)
-        suffix = entry['note'][len(confidence_note(row)):]
-        entry['target'] = row['canonical']
-        entry['note'] = confidence_note(row) + suffix
-        synchronized.append(entry)
     with tempfile.NamedTemporaryFile(mode='w', encoding='utf-8', newline='\n',
                                      dir=path.parent, delete=False) as out:
         temporary = Path(out.name)

@@ -61333,7 +61333,7 @@
   },
   {
     "source": "&Plugins",
-    "target": "&Plugin",
+    "target": "&Insticksmoduler",
     "flag": "terminology",
     "note": "Konfidensgrad: 100.0%"
   },
@@ -106171,7 +106171,7 @@
   },
   {
     "source": "2000+ plugins developed by community",
-    "target": "2000+ plugins utvecklade av gemenskapen",
+    "target": "2000+ insticksmoduler utvecklade av gemenskapen",
     "flag": "terminology",
     "note": "Konfidensgrad: 100.0%"
   },
@@ -158371,7 +158371,7 @@
   },
   {
     "source": "Activate plugin?",
-    "target": "Aktivera plugin?",
+    "target": "Aktivera insticksmodulen?",
     "flag": "terminology",
     "note": "Konfidensgrad: 100.0%"
   },
@@ -159667,7 +159667,7 @@
   },
   {
     "source": "Active Python plugins",
-    "target": "Aktiva python plugin",
+    "target": "Aktiva Python-insticksmoduler",
     "flag": "terminology",
     "note": "Konfidensgrad: 100.0%"
   },
@@ -177949,7 +177949,7 @@
   },
   {
     "source": "Additional trusted composer plugins",
-    "target": "Ytterligare betrodda composer-plugins",
+    "target": "Ytterligare betrodda Composer-insticksmoduler",
     "flag": "terminology",
     "note": "Konfidensgrad: 100.0%"
   },
@@ -213319,31 +213319,31 @@
   },
   {
     "source": "Application plugin library",
-    "target": "Applikationspluginbibliotek",
+    "target": "Applikationsinsticksmodulbibliotek",
     "flag": "terminology",
     "note": "Konfidensgrad: 100.0%"
   },
   {
     "source": "Application plugin library (common files)",
-    "target": "Applikationspluginbibliotek (gemensamma filer)",
+    "target": "Applikationsinsticksmodulbibliotek (gemensamma filer)",
     "flag": "terminology",
     "note": "Konfidensgrad: 100.0%"
   },
   {
     "source": "Application plugin library (development files)",
-    "target": "Applikationspluginbibliotek (utvecklingsfiler)",
+    "target": "Applikationsinsticksmodulbibliotek (utvecklingsfiler)",
     "flag": "terminology",
     "note": "Konfidensgrad: 100.0%"
   },
   {
     "source": "Application plugin library (documentation)",
-    "target": "Applikationspluginbibliotek (dokumentation)",
+    "target": "Applikationsinsticksmodulbibliotek (dokumentation)",
     "flag": "terminology",
     "note": "Konfidensgrad: 100.0%"
   },
   {
     "source": "Application plugin library (introspection files)",
-    "target": "Applikationspluginbibliotek (introspektionsfiler)",
+    "target": "Applikationsinsticksmodulbibliotek (introspektionsfiler)",
     "flag": "terminology",
     "note": "Konfidensgrad: 100.0%"
   },
@@ -222787,7 +222787,7 @@
   },
   {
     "source": "As plugin in extended bar",
-    "target": "Som plugin i utökad bar",
+    "target": "Som insticksmodul i utökad bar",
     "flag": "terminology",
     "note": "Konfidensgrad: 100.0%"
   },
@@ -234415,7 +234415,7 @@
   },
   {
     "source": "Authoring plugins",
-    "target": "Skapa plugins",
+    "target": "Skapa insticksmoduler",
     "flag": "terminology",
     "note": "Konfidensgrad: 100.0%"
   },
@@ -241981,7 +241981,7 @@
   },
   {
     "source": "Available Plugins",
-    "target": "Tillgängliga plugins",
+    "target": "Tillgängliga insticksmoduler",
     "flag": "terminology",
     "note": "Konfidensgrad: 66.7%"
   },
@@ -241999,25 +241999,25 @@
   },
   {
     "source": "Available QGIS Authentication Method Plugins",
-    "target": "Tillgängliga QGIS plugin för Autentiseringsmetoder",
+    "target": "Tillgängliga QGIS-insticksmoduler för autentiseringsmetoder",
     "flag": "terminology",
     "note": "Konfidensgrad: 100.0%"
   },
   {
     "source": "Available QGIS Data Provider Plugins",
-    "target": "Tillgängliga QGIS plugin för datakällor",
+    "target": "Tillgängliga QGIS-insticksmoduler för datakällor",
     "flag": "terminology",
     "note": "Konfidensgrad: 100.0%"
   },
   {
     "source": "Available Qt Database Plugins",
-    "target": "Tillgängliga plugin förQt Database",
+    "target": "Tillgängliga insticksmoduler för Qt-databaser",
     "flag": "terminology",
     "note": "Konfidensgrad: 100.0%"
   },
   {
     "source": "Available Qt Image Plugins",
-    "target": "Tillgängliga plugin förQt Image",
+    "target": "Tillgängliga insticksmoduler för Qt-bilder",
     "flag": "terminology",
     "note": "Konfidensgrad: 100.0%"
   },
@@ -242605,7 +242605,7 @@
   },
   {
     "source": "Available new pluginviews",
-    "target": "Tillgängliga nya insticksvyer",
+    "target": "Tillgängliga nya vyer för insticksmoduler",
     "flag": "terminology",
     "note": "Konfidensgrad: 100.0%, Domänvarianter: desktop"
   },
@@ -269365,7 +269365,7 @@
   },
   {
     "source": "Blacklist this plugin",
-    "target": "Svartlista detta plugin",
+    "target": "Svartlista den här insticksmodulen",
     "flag": "terminology",
     "note": "Konfidensgrad: 100.0%"
   },
@@ -296581,13 +296581,13 @@
   },
   {
     "source": "CKEditor 5 enabled configurable plugins",
-    "target": "CKEditor 5 aktiverade konfigurerbara plugins",
+    "target": "CKEditor 5 aktiverade konfigurerbara insticksmoduler",
     "flag": "terminology",
     "note": "Konfidensgrad: 100.0%"
   },
   {
     "source": "CKEditor 5 plugin settings",
-    "target": "Inställningar för CKEditor 5 plugin",
+    "target": "Inställningar för CKEditor 5 insticksmodul",
     "flag": "terminology",
     "note": "Konfidensgrad: 100.0%"
   },
@@ -339021,7 +339021,7 @@
   },
   {
     "source": "Check Plugins Configuration",
-    "target": "Kontrollera Plugins-konfigurationen",
+    "target": "Kontrollera konfigurationen av insticksmoduler",
     "flag": "terminology",
     "note": "Konfidensgrad: 100.0%"
   },
@@ -339987,7 +339987,7 @@
   },
   {
     "source": "Check spelling (with plugin).",
-    "target": "Kontrollera stavning (med plugin).",
+    "target": "Kontrollera stavning med en insticksmodul.",
     "flag": "terminology",
     "note": "Konfidensgrad: 100.0%, Domänvarianter: desktop"
   },
@@ -341169,7 +341169,7 @@
   },
   {
     "source": "Checking provider plugins",
-    "target": "Kollar plugin för datakällor",
+    "target": "Kontrollerar insticksmoduler för datakällor",
     "flag": "terminology",
     "note": "Konfidensgrad: 100.0%"
   },
@@ -361635,7 +361635,7 @@
   },
   {
     "source": "Close the Plugin Browser screen",
-    "target": "Stäng skärmen Plugin Browser",
+    "target": "Stäng skärmen för insticksmodulbläddraren",
     "flag": "terminology",
     "note": "Konfidensgrad: 100.0%"
   },
@@ -389247,7 +389247,7 @@
   },
   {
     "source": "Configuring the Insert Date/Time Plugin",
-    "target": "Konfigurera plugin-programmet Insert Date/Time",
+    "target": "Konfigurera insticksprogrammet Insert Date/Time",
     "flag": "terminology",
     "note": "Konfidensgrad: 100.0%, Domänvarianter: desktop"
   },
@@ -417921,7 +417921,7 @@
   },
   {
     "source": "Couldn't load plugin '{0}'",
-    "target": "Kunde inte ladda plugin '{0}'",
+    "target": "Kunde inte ladda insticksmodulen '{0}'",
     "flag": "terminology",
     "note": "Konfidensgrad: 100.0%"
   },
@@ -417939,7 +417939,7 @@
   },
   {
     "source": "Couldn't load server plugin {0}",
-    "target": "Kunde inte ladda serverplugin {0}",
+    "target": "Kunde inte ladda serverinsticksmodul {0}",
     "flag": "terminology",
     "note": "Konfidensgrad: 100.0%"
   },
@@ -433785,7 +433785,7 @@
   },
   {
     "source": "Crypto plugin for libblockdev",
-    "target": "Kryptoplugin för libblockdev",
+    "target": "Kryptoinsticksmodul för libblockdev",
     "flag": "terminology",
     "note": "Konfidensgrad: 100.0%"
   },
@@ -483579,7 +483579,7 @@
   },
   {
     "source": "Delete this Plugin archive",
-    "target": "Ta bort detta Plugin-arkiv",
+    "target": "Ta bort detta insticksmodularkiv",
     "flag": "terminology",
     "note": "Konfidensgrad: 100.0%"
   },
@@ -493611,7 +493611,7 @@
   },
   {
     "source": "Device Mapper plugin for libblockdev",
-    "target": "Device Mapper-plugin för libblockdev",
+    "target": "Device Mapper-insticksmodul för libblockdev",
     "flag": "terminology",
     "note": "Konfidensgrad: 100.0%"
   },
@@ -500373,7 +500373,7 @@
   },
   {
     "source": "Directory listing (with plugin).",
-    "target": "Kataloglistning (med plugin).",
+    "target": "Kataloglistning (med insticksmodul).",
     "flag": "terminology",
     "note": "Konfidensgrad: 100.0%, Domänvarianter: desktop"
   },
@@ -501681,7 +501681,7 @@
   },
   {
     "source": "Disable Plugin",
-    "target": "Inaktivera plugin",
+    "target": "Inaktivera insticksmodulen",
     "flag": "terminology",
     "note": "Konfidensgrad: 40.0%"
   },
@@ -503175,7 +503175,7 @@
   },
   {
     "source": "Disable plugin",
-    "target": "Inaktivera insticksmodul",
+    "target": "Inaktivera insticksmodulen",
     "flag": "terminology",
     "note": "Konfidensgrad: 75.0%, Domänvarianter: desktop"
   },
@@ -504471,7 +504471,7 @@
   },
   {
     "source": "Disabling a Plugin",
-    "target": "Inaktivera ett plugin",
+    "target": "Inaktivera en insticksmodul",
     "flag": "terminology",
     "note": "Konfidensgrad: 100.0%, Domänvarianter: desktop"
   },
@@ -511377,7 +511377,7 @@
   },
   {
     "source": "Display plugin",
-    "target": "Visa plugin",
+    "target": "Visa insticksmodulen",
     "flag": "terminology",
     "note": "Konfidensgrad: 100.0%"
   },
@@ -521127,7 +521127,7 @@
   },
   {
     "source": "Document Statistics Plugin",
-    "target": "Plugin för dokumentstatistik",
+    "target": "Insticksmodul för dokumentstatistik",
     "flag": "terminology",
     "note": "Konfidensgrad: 100.0%, Domänvarianter: desktop"
   },
@@ -526738,13 +526738,13 @@
   },
   {
     "source": "Downgrade Experimental Plugin",
-    "target": "Nedgradera experimentell plugin",
+    "target": "Nedgradera experimentell insticksmodul",
     "flag": "terminology",
     "note": "Konfidensgrad: 100.0%"
   },
   {
     "source": "Downgrade Plugin",
-    "target": "Nedgradera plugin",
+    "target": "Nedgradera insticksmodulen",
     "flag": "terminology",
     "note": "Konfidensgrad: 100.0%"
   },
@@ -527344,7 +527344,7 @@
   },
   {
     "source": "Download Plugins",
-    "target": "Ladda ner plugins",
+    "target": "Ladda ner insticksmoduler",
     "flag": "terminology",
     "note": "Konfidensgrad: 100.0%"
   },
@@ -527620,7 +527620,7 @@
   },
   {
     "source": "Download and install Plugins",
-    "target": "Ladda ner och installera plugins",
+    "target": "Ladda ner och installera insticksmoduler",
     "flag": "terminology",
     "note": "Konfidensgrad: 100.0%"
   },
@@ -528610,7 +528610,7 @@
   },
   {
     "source": "Downloadable plugins",
-    "target": "Nedladdningsbara plugins",
+    "target": "Nedladdningsbara insticksmoduler",
     "flag": "terminology",
     "note": "Konfidensgrad: 100.0%"
   },
@@ -529318,7 +529318,7 @@
   },
   {
     "source": "Downloading plugin information. Please wait...",
-    "target": "Nedladdning av plugin-information. Vänligen vänta...",
+    "target": "Nedladdning av information om insticksmoduler. Vänligen vänta...",
     "flag": "terminology",
     "note": "Konfidensgrad: 100.0%"
   },
@@ -565402,7 +565402,7 @@
   },
   {
     "source": "Enable Kodi Companion (server plugin)",
-    "target": "Aktivera Kodi Companion (serverplugin)",
+    "target": "Aktivera Kodi Companion (serverinsticksmodul)",
     "flag": "terminology",
     "note": "Konfidensgrad: 100.0%"
   },
@@ -567232,7 +567232,7 @@
   },
   {
     "source": "Enable Unsafe Plugin Installs",
-    "target": "Aktivera osäkra plugin-installationer",
+    "target": "Aktivera osäkra installationer av insticksmoduler",
     "flag": "terminology",
     "note": "Konfidensgrad: 50.0%"
   },
@@ -567328,7 +567328,7 @@
   },
   {
     "source": "Enable VPS-Plugin",
-    "target": "Aktivera VPS-plugin",
+    "target": "Aktivera VPS-insticksmodulen",
     "flag": "terminology",
     "note": "Konfidensgrad: 100.0%"
   },
@@ -574120,7 +574120,7 @@
   },
   {
     "source": "Enabled these plugins: (%plugins).",
-    "target": "Aktiverade dessa plugins: (%plugins).",
+    "target": "Aktiverade dessa insticksmoduler: (%plugins).",
     "flag": "terminology",
     "note": "Konfidensgrad: 100.0%"
   },
@@ -574450,7 +574450,7 @@
   },
   {
     "source": "Enabling a Plugin",
-    "target": "Aktivera ett plugin",
+    "target": "Aktivera en insticksmodul",
     "flag": "terminology",
     "note": "Konfidensgrad: 100.0%, Domänvarianter: desktop"
   },
@@ -577816,7 +577816,7 @@
   },
   {
     "source": "Enderal Support Plugin",
-    "target": "Plugin för stöd av Enderal",
+    "target": "Insticksmodul för stöd av Enderal",
     "flag": "terminology",
     "note": "Konfidensgrad: 100.0%"
   },
@@ -589600,7 +589600,7 @@
   },
   {
     "source": "Error executing plugin",
-    "target": "Fel vid exekvering av plugin",
+    "target": "Fel vid exekvering av insticksmodul",
     "flag": "terminology",
     "note": "Konfidensgrad: 100.0%"
   },
@@ -600016,7 +600016,7 @@
   },
   {
     "source": "Example Plugin Settings",
-    "target": "Inställningar för exempelplugin",
+    "target": "Inställningar för exempelinsticksmodul",
     "flag": "terminology",
     "note": "Konfidensgrad: 100.0%, Domänvarianter: kde"
   },
@@ -614410,7 +614410,7 @@
   },
   {
     "source": "Extended Networksetup Plugin...",
-    "target": "Utökat plugin för nätverksuppdatering...",
+    "target": "Utökat insticksmodul för nätverksuppdatering...",
     "flag": "terminology",
     "note": "Konfidensgrad: 100.0%"
   },
@@ -614662,7 +614662,7 @@
   },
   {
     "source": "Extensible plugin architecture",
-    "target": "Utökad plugin-arkitektur",
+    "target": "Utökad insticksmodularkitektur",
     "flag": "terminology",
     "note": "Konfidensgrad: 100.0%"
   },
@@ -615910,7 +615910,7 @@
   },
   {
     "source": "External Tools Plugin",
-    "target": "Plugin för externa verktyg",
+    "target": "Insticksmodul för externa verktyg",
     "flag": "terminology",
     "note": "Konfidensgrad: 100.0%, Domänvarianter: desktop"
   },
@@ -636436,7 +636436,7 @@
   },
   {
     "source": "Fetch Latest Plugin Archives",
-    "target": "Hämta senaste plugin-arkiv",
+    "target": "Hämta senaste insticksmodularkiv",
     "flag": "terminology",
     "note": "Konfidensgrad: 100.0%"
   },
@@ -639317,7 +639317,7 @@
   },
   {
     "source": "File Browser Pane Plugin",
-    "target": "Plugin för filbläddrare",
+    "target": "Insticksmodul för filbläddrare",
     "flag": "terminology",
     "note": "Konfidensgrad: 100.0%, Domänvarianter: desktop"
   },
@@ -685447,7 +685447,7 @@
   },
   {
     "source": "GCC cc1 plugin for GDB",
-    "target": "GCC cc1-plugin för GDB",
+    "target": "GCC cc1-insticksmodul för GDB",
     "flag": "terminology",
     "note": "Konfidensgrad: 100.0%"
   },
@@ -689581,7 +689581,7 @@
   },
   {
     "source": "GRASS %1 (deprecated plugin)",
-    "target": "GRASS %1 (föråldrad plugin)",
+    "target": "GRASS %1 (föråldrad insticksmodul)",
     "flag": "terminology",
     "note": "Konfidensgrad: 100.0%"
   },
@@ -690151,7 +690151,7 @@
   },
   {
     "source": "GStreamer FDK AAC plugins",
-    "target": "GStreamer FDK AAC-plugins",
+    "target": "GStreamer FDK Aac-insticksmoduler",
     "flag": "terminology",
     "note": "Konfidensgrad: 100.0%"
   },
@@ -690247,19 +690247,19 @@
   },
   {
     "source": "GStreamer plugin for ALSA",
-    "target": "GStreamer-plugin för ALSA",
+    "target": "Gstreamer-insticksmodul för ALSA",
     "flag": "terminology",
     "note": "Konfidensgrad: 100.0%"
   },
   {
     "source": "GStreamer plugin for GTK+3",
-    "target": "GStreamer-plugin för GTK+3",
+    "target": "Gstreamer-insticksmodul för GTK+3",
     "flag": "terminology",
     "note": "Konfidensgrad: 100.0%"
   },
   {
     "source": "GStreamer plugins for GL",
-    "target": "GStreamer-plugins för GL",
+    "target": "Gstreamer-insticksmoduler för GL",
     "flag": "terminology",
     "note": "Konfidensgrad: 100.0%"
   },
@@ -783685,7 +783685,7 @@
   },
   {
     "source": "Indent (with plugin).",
-    "target": "Indrag (med plugin).",
+    "target": "Indrag (med insticksmodul).",
     "flag": "terminology",
     "note": "Konfidensgrad: 100.0%, Domänvarianter: desktop"
   },
@@ -783697,7 +783697,7 @@
   },
   {
     "source": "Indent Lines Plugin",
-    "target": "Indragna linjer Plugin",
+    "target": "Indragna linjer Insticksmodul",
     "flag": "terminology",
     "note": "Konfidensgrad: 100.0%, Domänvarianter: desktop"
   },
@@ -793255,7 +793255,7 @@
   },
   {
     "source": "Insert Date/Time Plugin",
-    "target": "Plugin för att infoga datum/tid",
+    "target": "Insticksmodul för att infoga datum/tid",
     "flag": "terminology",
     "note": "Konfidensgrad: 100.0%, Domänvarianter: desktop"
   },
@@ -797671,7 +797671,7 @@
   },
   {
     "source": "Install Experimental Plugin",
-    "target": "Installera experimentell plugin",
+    "target": "Installera experimentell insticksmodul",
     "flag": "terminology",
     "note": "Konfidensgrad: 100.0%"
   },
@@ -798475,7 +798475,7 @@
   },
   {
     "source": "Install from Downloaded Plugins",
-    "target": "Installera från nedladdade plugins",
+    "target": "Installera från nedladdade insticksmoduler",
     "flag": "terminology",
     "note": "Konfidensgrad: 100.0%"
   },
@@ -798631,7 +798631,7 @@
   },
   {
     "source": "Install new Plugins...",
-    "target": "Installera nya tillägg...",
+    "target": "Installera nya insticksmoduler…",
     "flag": "terminology",
     "note": "Konfidensgrad: 100.0%"
   },
@@ -799507,7 +799507,7 @@
   },
   {
     "source": "Installed Plugins",
-    "target": "Installerade plugins",
+    "target": "Installerade insticksmoduler",
     "flag": "terminology",
     "note": "Konfidensgrad: 40.0%"
   },
@@ -799579,7 +799579,7 @@
   },
   {
     "source": "Installed authentication method plugins",
-    "target": "Installerade plugin för autentiseringsmetod",
+    "target": "Installerade insticksmodul för autentiseringsmetod",
     "flag": "terminology",
     "note": "Konfidensgrad: 100.0%"
   },
@@ -800419,7 +800419,7 @@
   },
   {
     "source": "Installing plugin:",
-    "target": "Installerar plugin:",
+    "target": "Installerar insticksmodul:",
     "flag": "terminology",
     "note": "Konfidensgrad: 100.0%"
   },
@@ -802771,7 +802771,7 @@
   },
   {
     "source": "Integration (i.e. Outlook plugin)",
-    "target": "Integration (t.ex. Outlook-plugin)",
+    "target": "Integration (t.ex. Outlook-insticksmodul)",
     "flag": "terminology",
     "note": "Konfidensgrad: 100.0%"
   },
@@ -827899,7 +827899,7 @@
   },
   {
     "source": "JPEG XL Plugin for gdk-pixbuf",
-    "target": "JPEG XL-plugin för gdk-pixbuf",
+    "target": "JPEG Xl-insticksmodul för gdk-pixbuf",
     "flag": "terminology",
     "note": "Konfidensgrad: 100.0%"
   },
@@ -849727,7 +849727,7 @@
   },
   {
     "source": "LVM DBus plugin for libblockdev",
-    "target": "LVM DBus-plugin för libblockdev",
+    "target": "LVM Dbus-insticksmodul för libblockdev",
     "flag": "terminology",
     "note": "Konfidensgrad: 100.0%"
   },
@@ -849745,7 +849745,7 @@
   },
   {
     "source": "LVM plugin for libblockdev",
-    "target": "LVM-plugin för libblockdev",
+    "target": "Lvm-insticksmodul för libblockdev",
     "flag": "terminology",
     "note": "Konfidensgrad: 100.0%"
   },
@@ -865849,7 +865849,7 @@
   },
   {
     "source": "Lens Distortion Estimator Plug-in",
-    "target": "Plug-in för beräkning av linsdistorsion",
+    "target": "Insticksmodul för linsförvrängningsberäkning",
     "flag": "terminology",
     "note": "Konfidensgrad: 100.0%"
   },
@@ -884809,7 +884809,7 @@
   },
   {
     "source": "Load a plugin library",
-    "target": "Ladda ett plugin-bibliotek",
+    "target": "Ladda ett insticksmodulbibliotek",
     "flag": "terminology",
     "note": "Konfidensgrad: 100.0%, Domänvarianter: development"
   },
@@ -885577,7 +885577,7 @@
   },
   {
     "source": "Load plugins",
-    "target": "Läs in plugins",
+    "target": "Läs in insticksmoduler",
     "flag": "terminology",
     "note": "Konfidensgrad: 100.0%"
   },
@@ -885895,7 +885895,7 @@
   },
   {
     "source": "Load this plugin",
-    "target": "Ladda detta plugin",
+    "target": "Ladda den här insticksmodulen",
     "flag": "terminology",
     "note": "Konfidensgrad: 100.0%"
   },
@@ -886135,7 +886135,7 @@
   },
   {
     "source": "Loaded Plugins",
-    "target": "Laddade plugins",
+    "target": "Laddade insticksmoduler",
     "flag": "terminology",
     "note": "Konfidensgrad: 100.0%"
   },
@@ -886639,7 +886639,7 @@
   },
   {
     "source": "Loading Plugins",
-    "target": "Läser in Plugin",
+    "target": "Läser in Insticksmodul",
     "flag": "terminology",
     "note": "Konfidensgrad: 100.0%"
   },
@@ -897997,7 +897997,7 @@
   },
   {
     "source": "Loop device plugin for libblockdev",
-    "target": "Loop-enhetsplugin för libblockdev",
+    "target": "Loop-enhetsinsticksmodul för libblockdev",
     "flag": "terminology",
     "note": "Konfidensgrad: 100.0%"
   },
@@ -903163,7 +903163,7 @@
   },
   {
     "source": "MD RAID plugin for libblockdev",
-    "target": "MD RAID-plugin för libblockdev",
+    "target": "MD Raid-insticksmodul för libblockdev",
     "flag": "terminology",
     "note": "Konfidensgrad: 100.0%"
   },
@@ -905419,7 +905419,7 @@
   },
   {
     "source": "MS SQL Server Provider",
-    "target": "MS SQL Server-dataplugin",
+    "target": "MS SQL Server-datainsticksmodul",
     "flag": "terminology",
     "note": "Konfidensgrad: 100.0%"
   },
@@ -913687,13 +913687,13 @@
   },
   {
     "source": "Manage Plugins",
-    "target": "Hantera plugins",
+    "target": "Hantera insticksmoduler",
     "flag": "terminology",
     "note": "Konfidensgrad: 66.7%"
   },
   {
     "source": "Manage Plugins…",
-    "target": "Hantera plugins…",
+    "target": "Hantera insticksmoduler…",
     "flag": "terminology",
     "note": "Konfidensgrad: 100.0%"
   },
@@ -941017,13 +941017,13 @@
   },
   {
     "source": "MetaSearch plugin",
-    "target": "MetaSök-plugin",
+    "target": "MetaSök-insticksmodul",
     "flag": "terminology",
     "note": "Konfidensgrad: 100.0%"
   },
   {
     "source": "MetaSearch plugin help",
-    "target": "Hjälp för MetaSök-plugin",
+    "target": "Hjälp för MetaSök-insticksmodul",
     "flag": "terminology",
     "note": "Konfidensgrad: 100.0%"
   },
@@ -941647,7 +941647,7 @@
   },
   {
     "source": "Metapackage package for MythTV plugins",
-    "target": "Metapaket för MythTV-plugins",
+    "target": "Metapaket för Mythtv-insticksmoduler",
     "flag": "terminology",
     "note": "Konfidensgrad: 100.0%"
   },
@@ -950888,7 +950888,7 @@
   },
   {
     "source": "Missing filter plugin: %filter.",
-    "target": "Saknar plugin för filter: %ffilter.",
+    "target": "Saknar insticksmodul för filter: %ffilter.",
     "flag": "terminology",
     "note": "Konfidensgrad: 100.0%"
   },
@@ -951698,7 +951698,7 @@
   },
   {
     "source": "Missing row plugin",
-    "target": "Saknar plugin för rad",
+    "target": "Saknar insticksmodul för rad",
     "flag": "terminology",
     "note": "Konfidensgrad: 100.0%"
   },
@@ -951836,7 +951836,7 @@
   },
   {
     "source": "Missing style plugin",
-    "target": "Saknar plugin för stil",
+    "target": "Saknar insticksmodul för stil",
     "flag": "terminology",
     "note": "Konfidensgrad: 100.0%"
   },
@@ -960044,7 +960044,7 @@
   },
   {
     "source": "Morrowind Support Plugin",
-    "target": "Plugin för stöd för Morrowind",
+    "target": "Insticksmodul för stöd för Morrowind",
     "flag": "terminology",
     "note": "Konfidensgrad: 100.0%"
   },
@@ -960104,7 +960104,7 @@
   },
   {
     "source": "Mosaic Camera Plug-in",
-    "target": "Kameramosaik-plugin",
+    "target": "Kameramosaik-insticksmodul",
     "flag": "terminology",
     "note": "Konfidensgrad: 100.0%"
   },
@@ -971876,7 +971876,7 @@
   },
   {
     "source": "Multipath plugin for libblockdev",
-    "target": "Multipath-plugin för libblockdev",
+    "target": "Multipath-insticksmodul för libblockdev",
     "flag": "terminology",
     "note": "Konfidensgrad: 100.0%"
   },
@@ -972626,7 +972626,7 @@
   },
   {
     "source": "Multiple plugin updates are available",
-    "target": "Flera uppdateringar av plugin tillgängliga",
+    "target": "Flera uppdateringar av insticksmodul tillgängliga",
     "flag": "terminology",
     "note": "Konfidensgrad: 100.0%"
   },
@@ -976220,7 +976220,7 @@
   },
   {
     "source": "My first plugin action",
-    "target": "Min första pluginfunktion",
+    "target": "Min första insticksmodulfunktion",
     "flag": "terminology",
     "note": "Konfidensgrad: 50.0%, Domänvarianter: kde"
   },
@@ -980510,7 +980510,7 @@
   },
   {
     "source": "NVDIMM plugin for libblockdev",
-    "target": "NVDIMM-plugin för libblockdev",
+    "target": "Nvdimm-insticksmodul för libblockdev",
     "flag": "terminology",
     "note": "Konfidensgrad: 100.0%"
   },
@@ -980774,7 +980774,7 @@
   },
   {
     "source": "NVMe plugin for libblockdev",
-    "target": "NVMe-plugin för libblockdev",
+    "target": "Nvme-insticksmodul för libblockdev",
     "flag": "terminology",
     "note": "Konfidensgrad: 100.0%"
   },
@@ -983204,7 +983204,7 @@
   },
   {
     "source": "Name of the plugin",
-    "target": "Namn på plugin-programmet",
+    "target": "Namn på insticksprogrammet",
     "flag": "terminology",
     "note": "Konfidensgrad: 100.0%"
   },
@@ -986900,13 +986900,13 @@
   },
   {
     "source": "Nebula Textures Plug-in Configuration",
-    "target": "Konfigurera Nebulosatexturplugin",
+    "target": "Konfigurera Nebulosatexturinsticksmodul",
     "flag": "terminology",
     "note": "Konfidensgrad: 100.0%"
   },
   {
     "source": "Nebula Textures Plugin",
-    "target": "Nebulosatexturplugin",
+    "target": "Nebulosatexturinsticksmodul",
     "flag": "terminology",
     "note": "Konfidensgrad: 100.0%"
   },
@@ -987716,7 +987716,7 @@
   },
   {
     "source": "Nehrim Support Plugin",
-    "target": "Plugin för stöd för Nehrim",
+    "target": "Insticksmodul för stöd för Nehrim",
     "flag": "terminology",
     "note": "Konfidensgrad: 100.0%"
   },
@@ -997544,7 +997544,7 @@
   },
   {
     "source": "New plugin “%s” available",
-    "target": "Ny insticksmodul ”%s” tillgänglig",
+    "target": "En ny insticksmodul ”%s” är tillgänglig",
     "flag": "terminology",
     "note": "Konfidensgrad: 100.0%, Domänvarianter: desktop"
   },
@@ -1002698,7 +1002698,7 @@
   },
   {
     "source": "No '%S' protocol plugin.",
-    "target": "Inget plugin för protokollet '%S'.",
+    "target": "Inget insticksmodul för protokollet '%S'.",
     "flag": "terminology",
     "note": "Konfidensgrad: 100.0%"
   },
@@ -1006280,13 +1006280,13 @@
   },
   {
     "source": "No Plugins",
-    "target": "Inga Plugin",
+    "target": "Inga Insticksmodul",
     "flag": "terminology",
     "note": "Konfidensgrad: 100.0%"
   },
   {
     "source": "No Plugins Found",
-    "target": "Inga plugins hittades",
+    "target": "Inga insticksmoduler hittades",
     "flag": "terminology",
     "note": "Konfidensgrad: 66.7%"
   },
@@ -1009220,7 +1009220,7 @@
   },
   {
     "source": "No authentication method plugins found",
-    "target": "Inget plugin för autentiseringsmetod hittades",
+    "target": "Inget insticksmodul för autentiseringsmetod hittades",
     "flag": "terminology",
     "note": "Konfidensgrad: 100.0%"
   },
@@ -1018772,7 +1018772,7 @@
   },
   {
     "source": "No plugin found.",
-    "target": "Inget plugin hittades.",
+    "target": "Inget insticksmodul hittades.",
     "flag": "terminology",
     "note": "Konfidensgrad: 100.0%"
   },
@@ -1024724,7 +1024724,7 @@
   },
   {
     "source": "No, show Plugin Browser",
-    "target": "Nej, visa Plugin Browser",
+    "target": "Nej, visa insticksmodulen Browser",
     "flag": "terminology",
     "note": "Konfidensgrad: 100.0%"
   },
@@ -1048976,7 +1048976,7 @@
   },
   {
     "source": "Oblivion Support Plugin",
-    "target": "Plugin för stöd för Oblivion",
+    "target": "Insticksmodul för stöd för Oblivion",
     "flag": "terminology",
     "note": "Konfidensgrad: 100.0%"
   },
@@ -1049306,7 +1049306,7 @@
   },
   {
     "source": "Obsolete plugin:",
-    "target": "Föråldrat plugin:",
+    "target": "Föråldrat insticksmodul:",
     "flag": "terminology",
     "note": "Konfidensgrad: 100.0%"
   },
@@ -1050116,7 +1050116,7 @@
   },
   {
     "source": "Oculars Plug-in",
-    "target": "Okular plug-in",
+    "target": "Oculars-insticksmodul",
     "flag": "terminology",
     "note": "Konfidensgrad: 100.0%"
   },
@@ -1050986,7 +1050986,7 @@
   },
   {
     "source": "Offline Editing Plugin",
-    "target": "Plugin för offlineredigering",
+    "target": "Insticksmodul för offlineredigering",
     "flag": "terminology",
     "note": "Konfidensgrad: 50.0%"
   },
@@ -1061090,7 +1061090,7 @@
   },
   {
     "source": "Open MO2 Plugins folder",
-    "target": "Öppna MO2 Plugins-mappen",
+    "target": "Öppna MO2 Insticksmoduls-mappen",
     "flag": "terminology",
     "note": "Konfidensgrad: 100.0%"
   },
@@ -1061480,13 +1061480,13 @@
   },
   {
     "source": "Open Plugin Browser",
-    "target": "Öppna Plugin Browser",
+    "target": "Öppna Insticksmodul Browser",
     "flag": "terminology",
     "note": "Konfidensgrad: 100.0%"
   },
   {
     "source": "Open Plugin Folder",
-    "target": "Öppna plugin-mappen",
+    "target": "Öppna mappen för insticksmoduler",
     "flag": "terminology",
     "note": "Konfidensgrad: 100.0%"
   },
@@ -1065920,7 +1065920,7 @@
   },
   {
     "source": "Open the Plugin Browser",
-    "target": "Öppna Plugin-webbläsaren",
+    "target": "Öppna webbläsaren för insticksmoduler",
     "flag": "terminology",
     "note": "Konfidensgrad: 100.0%"
   },
@@ -1066880,7 +1066880,7 @@
   },
   {
     "source": "Open with Preview Plugin",
-    "target": "Öppna med Preview Plugin",
+    "target": "Öppna med Preview Insticksmodul",
     "flag": "terminology",
     "note": "Konfidensgrad: 100.0%"
   },
@@ -1071860,7 +1071860,7 @@
   },
   {
     "source": "Optional Plugins",
-    "target": "Valfria Plugin",
+    "target": "Valfria Insticksmodul",
     "flag": "terminology",
     "note": "Konfidensgrad: 50.0%"
   },
@@ -1073498,13 +1073498,13 @@
   },
   {
     "source": "Order After Next Plugin",
-    "target": "Plugin för beställning efter nästa",
+    "target": "Insticksmodul för beställning efter nästa",
     "flag": "terminology",
     "note": "Konfidensgrad: 66.7%"
   },
   {
     "source": "Order Before Previous Plugin",
-    "target": "Plugin för beställning före tidigare",
+    "target": "Insticksmodul för beställning före tidigare",
     "flag": "terminology",
     "note": "Konfidensgrad: 66.7%"
   },
@@ -1100780,7 +1100780,7 @@
   },
   {
     "source": "Parent plugin ID",
-    "target": "ID för överordnat plugin",
+    "target": "ID för överordnat insticksmodul",
     "flag": "terminology",
     "note": "Konfidensgrad: 100.0%"
   },
@@ -1102862,7 +1102862,7 @@
   },
   {
     "source": "Partitioning plugin for libblockdev",
-    "target": "Partitioneringsplugin för libblockdev",
+    "target": "Partitioneringsinsticksmodul för libblockdev",
     "flag": "terminology",
     "note": "Konfidensgrad: 100.0%"
   },
@@ -1128398,7 +1128398,7 @@
   },
   {
     "source": "Please open the \"Plugins\" tab...",
-    "target": "Vänligen öppna fliken \"Plugins\"...",
+    "target": "Vänligen öppna fliken \"Insticksmoduler\"...",
     "flag": "terminology",
     "note": "Konfidensgrad: 100.0%"
   },
@@ -1130186,7 +1130186,7 @@
   },
   {
     "source": "Plug-in object",
-    "target": "Plug-in-objekt",
+    "target": "insticksmodulobjekt",
     "flag": "terminology",
     "note": "Konfidensgrad: 100.0%"
   },
@@ -1130240,19 +1130240,19 @@
   },
   {
     "source": "Plugin \"%1\" failed",
-    "target": "Plugin \"%1\" misslyckades",
+    "target": "Insticksmodul \"%1\" misslyckades",
     "flag": "terminology",
     "note": "Konfidensgrad: 100.0%"
   },
   {
     "source": "Plugin \"%1\" failed: %2",
-    "target": "Plugin \"%1\" misslyckades: %2",
+    "target": "Insticksmodul \"%1\" misslyckades: %2",
     "flag": "terminology",
     "note": "Konfidensgrad: 100.0%"
   },
   {
     "source": "Plugin %1 crashed QGIS",
-    "target": "Plugin %1 kraschade QGIS",
+    "target": "Insticksmodul %1 kraschade QGIS",
     "flag": "terminology",
     "note": "Konfidensgrad: 100.0%"
   },
@@ -1130270,7 +1130270,7 @@
   },
   {
     "source": "Plugin %s is not registered.",
-    "target": "Plugin %s är inte registrerat.",
+    "target": "Insticksmodul %s är inte registrerat.",
     "flag": "terminology",
     "note": "Konfidensgrad: 100.0%"
   },
@@ -1130294,19 +1130294,19 @@
   },
   {
     "source": "Plugin Action Log",
-    "target": "Plugin-åtgärdslogg",
+    "target": "insticksmodulernas åtgärdslogg",
     "flag": "terminology",
     "note": "Konfidensgrad: 100.0%"
   },
   {
     "source": "Plugin Action Log Actions",
-    "target": "Plugin-åtgärdslogg Åtgärder",
+    "target": "insticksmodulernas åtgärdslogg Åtgärder",
     "flag": "terminology",
     "note": "Konfidensgrad: 100.0%"
   },
   {
     "source": "Plugin Administration",
-    "target": "Plugin-administration",
+    "target": "administration av insticksmoduler",
     "flag": "terminology",
     "note": "Konfidensgrad: 66.7%"
   },
@@ -1130318,67 +1130318,67 @@
   },
   {
     "source": "Plugin Browser",
-    "target": "Plugin-webbläsare",
+    "target": "webbläsare för insticksmoduler",
     "flag": "terminology",
     "note": "Konfidensgrad: 100.0%"
   },
   {
     "source": "Plugin Browser Actions",
-    "target": "Plugin-webbläsaråtgärder",
+    "target": "Insticksmodulwebbläsaråtgärder",
     "flag": "terminology",
     "note": "Konfidensgrad: 100.0%"
   },
   {
     "source": "Plugin Browser Edit Actions",
-    "target": "Plugin Browser Redigera åtgärder",
+    "target": "Insticksmodul Browser Redigera åtgärder",
     "flag": "terminology",
     "note": "Konfidensgrad: 100.0%"
   },
   {
     "source": "Plugin Browser Install Actions",
-    "target": "Åtgärder för installation av plugin-webbläsare",
+    "target": "Åtgärder för installation av webbläsare för insticksmoduler",
     "flag": "terminology",
     "note": "Konfidensgrad: 100.0%"
   },
   {
     "source": "Plugin Browser Navigation Actions",
-    "target": "Åtgärder för navigering i plugin-webbläsare",
+    "target": "Åtgärder för navigering i webbläsare för insticksmoduler",
     "flag": "terminology",
     "note": "Konfidensgrad: 100.0%"
   },
   {
     "source": "Plugin Browser Remove Actions",
-    "target": "Plugin Browser Ta bort åtgärder",
+    "target": "Insticksmodul Browser Ta bort åtgärder",
     "flag": "terminology",
     "note": "Konfidensgrad: 100.0%"
   },
   {
     "source": "Plugin Browser Select Actions",
-    "target": "Plugin-webbläsare Välj åtgärder",
+    "target": "webbläsare för insticksmoduler Välj åtgärder",
     "flag": "terminology",
     "note": "Konfidensgrad: 100.0%"
   },
   {
     "source": "Plugin Browser Settings",
-    "target": "Plugin webbläsarinställningar",
+    "target": "Insticksmodul webbläsarinställningar",
     "flag": "terminology",
     "note": "Konfidensgrad: 100.0%"
   },
   {
     "source": "Plugin Browser Update Actions",
-    "target": "Åtgärder för uppdatering av plugin-webbläsare",
+    "target": "Åtgärder för uppdatering av webbläsare för insticksmoduler",
     "flag": "terminology",
     "note": "Konfidensgrad: 100.0%"
   },
   {
     "source": "Plugin Browser layout",
-    "target": "Plugin Layout för webbläsare",
+    "target": "Insticksmodul Layout för webbläsare",
     "flag": "terminology",
     "note": "Konfidensgrad: 100.0%"
   },
   {
     "source": "Plugin ChangeLog File",
-    "target": "Plugin ChangeLog-fil",
+    "target": "Insticksmodul ChangeLog-fil",
     "flag": "terminology",
     "note": "Konfidensgrad: 100.0%"
   },
@@ -1130396,7 +1130396,7 @@
   },
   {
     "source": "Plugin Dependencies Manager",
-    "target": "Hanteraren för pluginberoenden",
+    "target": "Hanteraren för insticksmodulberoenden",
     "flag": "terminology",
     "note": "Konfidensgrad: 100.0%"
   },
@@ -1130432,7 +1130432,7 @@
   },
   {
     "source": "Plugin Hooks complete",
-    "target": "Plugin Hooks komplett",
+    "target": "Insticksmodul Hooks komplett",
     "flag": "terminology",
     "note": "Konfidensgrad: 100.0%"
   },
@@ -1130456,7 +1130456,7 @@
   },
   {
     "source": "Plugin Management",
-    "target": "Plugin-hantering",
+    "target": "hantering av insticksmoduler",
     "flag": "terminology",
     "note": "Konfidensgrad: 100.0%"
   },
@@ -1130486,7 +1130486,7 @@
   },
   {
     "source": "Plugin Packages",
-    "target": "Plugin-paket",
+    "target": "insticksmodulpaket",
     "flag": "terminology",
     "note": "Konfidensgrad: 100.0%"
   },
@@ -1130498,31 +1130498,31 @@
   },
   {
     "source": "Plugin Paths",
-    "target": "Sökvägar till plugin",
+    "target": "Sökvägar till insticksmodul",
     "flag": "terminology",
     "note": "Konfidensgrad: 100.0%"
   },
   {
     "source": "Plugin Permissions",
-    "target": "Plugin-behörigheter",
+    "target": "behörigheter för insticksmoduler",
     "flag": "terminology",
     "note": "Konfidensgrad: 66.7%"
   },
   {
     "source": "Plugin Reame File",
-    "target": "Plugin Reame-fil",
+    "target": "Insticksmodul Reame-fil",
     "flag": "terminology",
     "note": "Konfidensgrad: 100.0%"
   },
   {
     "source": "Plugin Repositories",
-    "target": "Centralkataloger med plugin",
+    "target": "Centralkataloger med insticksmodul",
     "flag": "terminology",
     "note": "Konfidensgrad: 100.0%"
   },
   {
     "source": "Plugin Requires",
-    "target": "Plugin kräver",
+    "target": "Insticksmodul kräver",
     "flag": "terminology",
     "note": "Konfidensgrad: 100.0%"
   },
@@ -1130546,7 +1130546,7 @@
   },
   {
     "source": "Plugin Skin Packages",
-    "target": "Plugin Skin-paket",
+    "target": "Insticksmodul Skin-paket",
     "flag": "terminology",
     "note": "Konfidensgrad: 100.0%"
   },
@@ -1130570,7 +1130570,7 @@
   },
   {
     "source": "Plugin cannot be installed.",
-    "target": "Plugin kan inte installeras.",
+    "target": "Insticksmodul kan inte installeras.",
     "flag": "terminology",
     "note": "Konfidensgrad: 100.0%"
   },
@@ -1130582,7 +1130582,7 @@
   },
   {
     "source": "Plugin dependencies for <b>%s</b>",
-    "target": "Pluginberoende för <b>%s</b>",
+    "target": "Insticksmodulberoende för <b>%s</b>",
     "flag": "terminology",
     "note": "Konfidensgrad: 100.0%"
   },
@@ -1130594,25 +1130594,25 @@
   },
   {
     "source": "Plugin dependency <b>%s</b> successfully installed",
-    "target": "Pluginberoende <b>%s</b> lyckades installeras",
+    "target": "Insticksmodulberoende <b>%s</b> lyckades installeras",
     "flag": "terminology",
     "note": "Konfidensgrad: 100.0%"
   },
   {
     "source": "Plugin dependency <b>%s</b> successfully upgraded",
-    "target": "Pluginberoende <b>%s</b> lyckades uppgraderas",
+    "target": "Insticksmodulberoende <b>%s</b> lyckades uppgraderas",
     "flag": "terminology",
     "note": "Konfidensgrad: 100.0%"
   },
   {
     "source": "Plugin designed for QGIS %1",
-    "target": "Plugin desginat för QGIS %1",
+    "target": "Insticksmodul desginat för QGIS %1",
     "flag": "terminology",
     "note": "Konfidensgrad: 100.0%"
   },
   {
     "source": "Plugin directory is missing!",
-    "target": "Plugin-katalogen saknas!",
+    "target": "katalogen för insticksmoduler saknas!",
     "flag": "terminology",
     "note": "Konfidensgrad: 66.7%"
   },
@@ -1130636,7 +1130636,7 @@
   },
   {
     "source": "Plugin exists",
-    "target": "Plugin finns",
+    "target": "Insticksmodul finns",
     "flag": "terminology",
     "note": "Konfidensgrad: 100.0%"
   },
@@ -1130648,7 +1130648,7 @@
   },
   {
     "source": "Plugin for @title",
-    "target": "Plugin för @title",
+    "target": "Insticksmodul för @title",
     "flag": "terminology",
     "note": "Konfidensgrad: 100.0%"
   },
@@ -1130660,7 +1130660,7 @@
   },
   {
     "source": "Plugin has disappeared",
-    "target": "Plugin har försvunnit",
+    "target": "Insticksmodul har försvunnit",
     "flag": "terminology",
     "note": "Konfidensgrad: 100.0%"
   },
@@ -1130672,7 +1130672,7 @@
   },
   {
     "source": "Plugin hooks complete",
-    "target": "Plugin-hooks kompletta",
+    "target": "insticksmodulernas krokar kompletta",
     "flag": "terminology",
     "note": "Konfidensgrad: 66.7%"
   },
@@ -1130696,7 +1130696,7 @@
   },
   {
     "source": "Plugin installer",
-    "target": "Installerare för plugin",
+    "target": "Installerare för insticksmodul",
     "flag": "terminology",
     "note": "Konfidensgrad: 100.0%"
   },
@@ -1130714,13 +1130714,13 @@
   },
   {
     "source": "Plugin is not compatible",
-    "target": "Plugin är inte kompatibelt",
+    "target": "Insticksmodul är inte kompatibelt",
     "flag": "terminology",
     "note": "Konfidensgrad: 66.7%"
   },
   {
     "source": "Plugin is not compatible (Pre-1.x)",
-    "target": "Plugin är inte kompatibelt (Pre-1.x)",
+    "target": "Insticksmodul är inte kompatibelt (Pre-1.x)",
     "flag": "terminology",
     "note": "Konfidensgrad: 66.7%"
   },
@@ -1130732,7 +1130732,7 @@
   },
   {
     "source": "Plugin layer",
-    "target": "Pluginlager",
+    "target": "Insticksmodullager",
     "flag": "terminology",
     "note": "Konfidensgrad: 100.0%"
   },
@@ -1130750,7 +1130750,7 @@
   },
   {
     "source": "Plugin manager",
-    "target": "Pluginhanterare",
+    "target": "Insticksmodulhanterare",
     "flag": "terminology",
     "note": "Konfidensgrad: 100.0%"
   },
@@ -1130762,37 +1130762,37 @@
   },
   {
     "source": "Plugin not found",
-    "target": "Tillägget hittades inte",
+    "target": "Insticksmodulen hittades inte",
     "flag": "terminology",
     "note": "Konfidensgrad: 100.0%"
   },
   {
     "source": "Plugin not found (%1)",
-    "target": "Insticksprogram hittades inte (%1)",
+    "target": "Insticksmodulen hittades inte (%1)",
     "flag": "terminology",
     "note": "Konfidensgrad: 100.0%, Domänvarianter: kde"
   },
   {
     "source": "Plugin not found.",
-    "target": "Tillägget hittades inte.",
+    "target": "Insticksmodulen hittades inte.",
     "flag": "terminology",
     "note": "Konfidensgrad: 100.0%"
   },
   {
     "source": "Plugin not found: %1",
-    "target": "Hittade inte plugin: %1",
+    "target": "Insticksmodulen hittades inte: %1",
     "flag": "terminology",
     "note": "Konfidensgrad: 100.0%"
   },
   {
     "source": "Plugin not found: “%s”",
-    "target": "Insticksmodul hittades inte: ”%s”",
+    "target": "Insticksmodulen ”%s” hittades inte",
     "flag": "terminology",
     "note": "Konfidensgrad: 100.0%, Domänvarianter: desktop"
   },
   {
     "source": "Plugin packages (*.zip *.ZIP)",
-    "target": "Pluginpaket (*.zip *.ZIP)",
+    "target": "Insticksmodulpaket (*.zip *.ZIP)",
     "flag": "terminology",
     "note": "Konfidensgrad: 100.0%"
   },
@@ -1130906,7 +1130906,7 @@
   },
   {
     "source": "Plugins (ESP/ESM/ESL)",
-    "target": "Plugin (ESP/ESM/ESL)",
+    "target": "Insticksmodul (ESP/ESM/ESL)",
     "flag": "terminology",
     "note": "Konfidensgrad: 100.0%"
   },
@@ -1130930,25 +1130930,25 @@
   },
   {
     "source": "Plugins Preferences",
-    "target": "Plugins-inställningar",
+    "target": "Insticksmoduls-inställningar",
     "flag": "terminology",
     "note": "Konfidensgrad: 100.0%, Domänvarianter: desktop"
   },
   {
     "source": "Plugins Reloaded",
-    "target": "Plugins omladdade",
+    "target": "Insticksmoduler omladdade",
     "flag": "terminology",
     "note": "Konfidensgrad: 100.0%"
   },
   {
     "source": "Plugins Selected",
-    "target": "Plugins valda",
+    "target": "Insticksmoduler valda",
     "flag": "terminology",
     "note": "Konfidensgrad: 100.0%"
   },
   {
     "source": "Plugins Toolbar",
-    "target": "Pluginverktyg",
+    "target": "Insticksmodulverktyg",
     "flag": "terminology",
     "note": "Konfidensgrad: 100.0%"
   },
@@ -1130960,7 +1130960,7 @@
   },
   {
     "source": "Plugins are loaded from: {}",
-    "target": "Plugins laddas från: {}",
+    "target": "Insticksmoduler laddas från: {}",
     "flag": "terminology",
     "note": "Konfidensgrad: 100.0%"
   },
@@ -1161356,7 +1161356,7 @@
   },
   {
     "source": "Protect plugin browser",
-    "target": "Skydda plugin-webbläsare",
+    "target": "Skydda webbläsare för insticksmoduler",
     "flag": "terminology",
     "note": "Konfidensgrad: 100.0%"
   },
@@ -1162202,7 +1162202,7 @@
   },
   {
     "source": "Provided information about plugins.",
-    "target": "Tillhandahåller information om plugins.",
+    "target": "Tillhandahåller information om insticksmoduler.",
     "flag": "terminology",
     "note": "Konfidensgrad: 100.0%, Domänvarianter: desktop"
   },
@@ -1162286,7 +1162286,7 @@
   },
   {
     "source": "Provider does not support deletion",
-    "target": "Datapluginet stödjer inte radering",
+    "target": "Datainsticksmodulet stödjer inte radering",
     "flag": "terminology",
     "note": "Konfidensgrad: 100.0%"
   },
@@ -1162316,7 +1162316,7 @@
   },
   {
     "source": "Provider of this block plugin",
-    "target": "Leverantör av detta block plugin",
+    "target": "Leverantör av detta block insticksmodul",
     "flag": "terminology",
     "note": "Konfidensgrad: 100.0%"
   },
@@ -1162340,7 +1162340,7 @@
   },
   {
     "source": "Provider: %1",
-    "target": "Dataplugin: %1",
+    "target": "Datainsticksmodul: %1",
     "flag": "terminology",
     "note": "Konfidensgrad: 100.0%"
   },
@@ -1167050,7 +1167050,7 @@
   },
   {
     "source": "Python Console Plugin",
-    "target": "Plugin för Python-konsol",
+    "target": "Insticksmodul för Python-konsol",
     "flag": "terminology",
     "note": "Konfidensgrad: 100.0%, Domänvarianter: desktop"
   },
@@ -1168526,7 +1168526,7 @@
   },
   {
     "source": "QGIS Official Plugin Repository",
-    "target": "QGIS officiella centralkatalog för plugin",
+    "target": "QGIS officiella centralkatalog för insticksmodul",
     "flag": "terminology",
     "note": "Konfidensgrad: 100.0%"
   },
@@ -1168598,7 +1168598,7 @@
   },
   {
     "source": "QGIS Python Plugin Installer",
-    "target": "QGIS Installerare för Python-plugin",
+    "target": "QGIS Installerare för Python-insticksmodul",
     "flag": "terminology",
     "note": "Konfidensgrad: 100.0%"
   },
@@ -1175204,7 +1175204,7 @@
   },
   {
     "source": "RAR plugin for 7-Zip",
-    "target": "RAR-plugin för 7-Zip",
+    "target": "Rar-insticksmodul för 7-Zip",
     "flag": "terminology",
     "note": "Konfidensgrad: 100.0%"
   },
@@ -1175642,7 +1175642,7 @@
   },
   {
     "source": "RDP plugin for Remmina",
-    "target": "RDP-plugin för Remmina",
+    "target": "Rdp-insticksmodul för Remmina",
     "flag": "terminology",
     "note": "Konfidensgrad: 100.0%"
   },
@@ -1176614,7 +1176614,7 @@
   },
   {
     "source": "REST resource plugin id",
-    "target": "ID för plugin för REST-resurs",
+    "target": "ID för insticksmodul för REST-resurs",
     "flag": "terminology",
     "note": "Konfidensgrad: 100.0%"
   },
@@ -1189490,7 +1189490,7 @@
   },
   {
     "source": "Reading plugins",
-    "target": "Läsning av plugins",
+    "target": "Läsning av insticksmoduler",
     "flag": "terminology",
     "note": "Konfidensgrad: 100.0%"
   },
@@ -1190600,13 +1190600,13 @@
   },
   {
     "source": "Really disable all plugins?",
-    "target": "Inaktivera verkligen alla plugins?",
+    "target": "Inaktivera verkligen alla insticksmoduler?",
     "flag": "terminology",
     "note": "Konfidensgrad: 100.0%"
   },
   {
     "source": "Really disable plugin?",
-    "target": "Verkligen inaktivera plugin?",
+    "target": "Verkligen inaktivera insticksmodulen?",
     "flag": "terminology",
     "note": "Konfidensgrad: 100.0%"
   },
@@ -1190624,7 +1190624,7 @@
   },
   {
     "source": "Really enable all plugins?",
-    "target": "Aktivera verkligen alla plugins?",
+    "target": "Aktivera verkligen alla insticksmoduler?",
     "flag": "terminology",
     "note": "Konfidensgrad: 100.0%"
   },
@@ -1203314,7 +1203314,7 @@
   },
   {
     "source": "Reinstall Experimental Plugin",
-    "target": "Ominstallera experimentell plugin",
+    "target": "Ominstallera experimentell insticksmodul",
     "flag": "terminology",
     "note": "Konfidensgrad: 100.0%"
   },
@@ -1203332,7 +1203332,7 @@
   },
   {
     "source": "Reinstall Plugin",
-    "target": "Ominstallera plugin",
+    "target": "Ominstallera insticksmodul",
     "flag": "terminology",
     "note": "Konfidensgrad: 100.0%"
   },
@@ -1206038,7 +1206038,7 @@
   },
   {
     "source": "Reload Plugins",
-    "target": "Ladda om plugins",
+    "target": "Ladda om insticksmoduler",
     "flag": "terminology",
     "note": "Konfidensgrad: 100.0%"
   },
@@ -1207478,13 +1207478,13 @@
   },
   {
     "source": "Remmina VNC Plugin",
-    "target": "Remmina VNC-plugin",
+    "target": "Remmina VNC-insticksmodul",
     "flag": "terminology",
     "note": "Konfidensgrad: 100.0%"
   },
   {
     "source": "Remmina VNC listener Plugin",
-    "target": "Remmina VNC-lyssnarplugin",
+    "target": "Remmina Vnc-lyssnarinsticksmodul",
     "flag": "terminology",
     "note": "Konfidensgrad: 100.0%"
   },
@@ -1207520,7 +1207520,7 @@
   },
   {
     "source": "Remmina web-browser plugin",
-    "target": "Remmina webbläsarplugin",
+    "target": "Remmina webbläsarinsticksmodul",
     "flag": "terminology",
     "note": "Konfidensgrad: 100.0%"
   },
@@ -1208162,13 +1208162,13 @@
   },
   {
     "source": "Remote Sync Plug-in",
-    "target": "Plug-in för fjärrsynkronisering",
+    "target": "Remote Sync-insticksmodul",
     "flag": "terminology",
     "note": "Konfidensgrad: 100.0%"
   },
   {
     "source": "Remote Sync Plug-in Configuration",
-    "target": "Konfiguration av plug-in för fjärrsynkronisering",
+    "target": "Konfiguration av Remote Sync-insticksmodulen",
     "flag": "terminology",
     "note": "Konfidensgrad: 100.0%"
   },
@@ -1210592,7 +1210592,7 @@
   },
   {
     "source": "Remove Indent (with plugin).",
-    "target": "Ta bort indrag (med plugin).",
+    "target": "Ta bort indrag (med insticksmodul).",
     "flag": "terminology",
     "note": "Konfidensgrad: 100.0%, Domänvarianter: desktop"
   },
@@ -1211198,13 +1211198,13 @@
   },
   {
     "source": "Remove Plugin",
-    "target": "Ta bort plugin",
+    "target": "Ta bort insticksmodul",
     "flag": "terminology",
     "note": "Konfidensgrad: 100.0%"
   },
   {
     "source": "Remove Plugin Data",
-    "target": "Ta bort Plugin-data",
+    "target": "Ta bort insticksmoduldata",
     "flag": "terminology",
     "note": "Konfidensgrad: 100.0%"
   },
@@ -1232408,13 +1232408,13 @@
   },
   {
     "source": "Reset plugin executables",
-    "target": "Återställ plugin-körbara filer",
+    "target": "Återställ insticksmodulernas körbara filer filer",
     "flag": "terminology",
     "note": "Konfidensgrad: 100.0%"
   },
   {
     "source": "Reset plugin widget",
-    "target": "Återställ plugin widget",
+    "target": "Återställ insticksmodul widget",
     "flag": "terminology",
     "note": "Konfidensgrad: 100.0%"
   },
@@ -1236992,13 +1236992,13 @@
   },
   {
     "source": "Restore Plugin from the archive",
-    "target": "Återställ Plugin från arkivet",
+    "target": "Återställ Insticksmodul från arkivet",
     "flag": "terminology",
     "note": "Konfidensgrad: 100.0%"
   },
   {
     "source": "Restore Plugins",
-    "target": "Återställa plugins",
+    "target": "Återställa insticksmoduler",
     "flag": "terminology",
     "note": "Konfidensgrad: 100.0%"
   },
@@ -1237766,7 +1237766,7 @@
   },
   {
     "source": "Restoring loaded plugins",
-    "target": "Återställer laddade plugin",
+    "target": "Återställer laddade insticksmodul",
     "flag": "terminology",
     "note": "Konfidensgrad: 100.0%"
   },
@@ -1262774,13 +1262774,13 @@
   },
   {
     "source": "SLURM NVML plugin development files",
-    "target": "SLURM NVML-plugin-utvecklingsfiler",
+    "target": "SLURM Nvml-insticksmodul-utvecklingsfiler",
     "flag": "terminology",
     "note": "Konfidensgrad: 100.0%"
   },
   {
     "source": "SLURM NVML plugins",
-    "target": "SLURM NVML-plugins",
+    "target": "SLURM Nvml-insticksmoduler",
     "flag": "terminology",
     "note": "Konfidensgrad: 100.0%"
   },
@@ -1262900,7 +1262900,7 @@
   },
   {
     "source": "SMART plugin for libblockdev",
-    "target": "SMART-plugin för libblockdev",
+    "target": "Smart-insticksmodul för libblockdev",
     "flag": "terminology",
     "note": "Konfidensgrad: 100.0%"
   },
@@ -1270190,7 +1270190,7 @@
   },
   {
     "source": "Samba nameservice integration plugins",
-    "target": "Plugins för integration av Samba-namntjänst",
+    "target": "Insticksmoduler för integration av Samba-namntjänst",
     "flag": "terminology",
     "note": "Konfidensgrad: 100.0%"
   },
@@ -1276514,7 +1276514,7 @@
   },
   {
     "source": "Save Without Trailing Spaces Plugin",
-    "target": "Spara utan efterföljande mellanslag Plugin",
+    "target": "Spara utan efterföljande mellanslag Insticksmodul",
     "flag": "terminology",
     "note": "Konfidensgrad: 100.0%, Domänvarianter: desktop"
   },
@@ -1298432,7 +1298432,7 @@
   },
   {
     "source": "Secret plugin for Remmina",
-    "target": "Hemlig plugin för Remmina",
+    "target": "Hemlig insticksmodul för Remmina",
     "flag": "terminology",
     "note": "Konfidensgrad: 100.0%"
   },
@@ -1306478,7 +1306478,7 @@
   },
   {
     "source": "Select Plugin(s)",
-    "target": "Välj Plugin(s)",
+    "target": "Välj Insticksmodul(s)",
     "flag": "terminology",
     "note": "Konfidensgrad: 66.7%"
   },
@@ -1314758,7 +1314758,7 @@
   },
   {
     "source": "Select the <guilabel>Plugins</guilabel> tab.",
-    "target": "Välj fliken <guilabel>Plugins</guilabel>.",
+    "target": "Välj fliken <guilabel>Insticksmoduler</guilabel>.",
     "flag": "terminology",
     "note": "Konfidensgrad: 100.0%, Domänvarianter: desktop"
   },
@@ -1319600,7 +1319600,7 @@
   },
   {
     "source": "Selective Plugin Debug",
-    "target": "Felsökning av selektivt plugin",
+    "target": "Felsökning av selektivt insticksmodul",
     "flag": "terminology",
     "note": "Konfidensgrad: 66.7%"
   },
@@ -1337330,7 +1337330,7 @@
   },
   {
     "source": "Set plug-in thumb",
-    "target": "Välj plug-in miniatyrbild",
+    "target": "Ange miniatyrbild för insticksmodulen",
     "flag": "terminology",
     "note": "Konfidensgrad: 100.0%"
   },
@@ -1341944,13 +1341944,13 @@
   },
   {
     "source": "Setup Plugin Browser",
-    "target": "Konfigurera plugin-webbläsare",
+    "target": "Konfigurera webbläsare för insticksmoduler",
     "flag": "terminology",
     "note": "Konfidensgrad: 100.0%"
   },
   {
     "source": "Setup Plugins",
-    "target": "Konfigurera plugins",
+    "target": "Konfigurera insticksmoduler",
     "flag": "terminology",
     "note": "Konfidensgrad: 100.0%"
   },
@@ -1342250,7 +1342250,7 @@
   },
   {
     "source": "Setup plugin layer registry",
-    "target": "Starta upp register för pluginlager",
+    "target": "Starta upp register för insticksmodullager",
     "flag": "terminology",
     "note": "Konfidensgrad: 100.0%"
   },
@@ -1356272,7 +1356272,7 @@
   },
   {
     "source": "Show Plugin Skin packages",
-    "target": "Visa Plugin Skin-paket",
+    "target": "Visa insticksmodulen Skin-paket",
     "flag": "terminology",
     "note": "Konfidensgrad: 100.0%"
   },
@@ -1357604,7 +1357604,7 @@
   },
   {
     "source": "Show System Plugin packages",
-    "target": "Visa System Plugin-paket",
+    "target": "Visa System insticksmodulpaket",
     "flag": "terminology",
     "note": "Konfidensgrad: 100.0%"
   },
@@ -1360004,13 +1360004,13 @@
   },
   {
     "source": "Show also Deprecated Plugins",
-    "target": "Visa även föråldrade plugin",
+    "target": "Visa även föråldrade insticksmodul",
     "flag": "terminology",
     "note": "Konfidensgrad: 100.0%"
   },
   {
     "source": "Show also Experimental Plugins",
-    "target": "Visa även experimentella plugin",
+    "target": "Visa även experimentella insticksmodul",
     "flag": "terminology",
     "note": "Konfidensgrad: 100.0%"
   },
@@ -1361318,7 +1361318,7 @@
   },
   {
     "source": "Show conflicts and plugins",
-    "target": "Visa konflikter och plugins",
+    "target": "Visa konflikter och insticksmoduler",
     "flag": "terminology",
     "note": "Konfidensgrad: 100.0%"
   },
@@ -1362434,7 +1362434,7 @@
   },
   {
     "source": "Show eventinfo plugins",
-    "target": "Visa plugins för händelseinformation",
+    "target": "Visa insticksmoduler för händelseinformation",
     "flag": "terminology",
     "note": "Konfidensgrad: 100.0%"
   },
@@ -1363916,7 +1363916,7 @@
   },
   {
     "source": "Show in Plugin Browser",
-    "target": "Visa i Plugin Browser",
+    "target": "Visa i Insticksmodul Browser",
     "flag": "terminology",
     "note": "Konfidensgrad: 100.0%"
   },
@@ -1383266,7 +1383266,7 @@
   },
   {
     "source": "Skip this plugin",
-    "target": "Hoppa över detta plugin",
+    "target": "Hoppa över den här insticksmodulen",
     "flag": "terminology",
     "note": "Konfidensgrad: 100.0%"
   },
@@ -1384010,7 +1384010,7 @@
   },
   {
     "source": "Skyrim Support Plugin",
-    "target": "Plugin för stöd för Skyrim",
+    "target": "Insticksmodul för stöd för Skyrim",
     "flag": "terminology",
     "note": "Konfidensgrad: 100.0%"
   },
@@ -1396046,19 +1396046,19 @@
   },
   {
     "source": "Sort Plugin",
-    "target": "Plugin för sortering",
+    "target": "Insticksmodul för sortering",
     "flag": "terminology",
     "note": "Konfidensgrad: 100.0%, Domänvarianter: desktop"
   },
   {
     "source": "Sort Plugin Browser",
-    "target": "Sortera plugin-webbläsare",
+    "target": "Sortera webbläsare för insticksmoduler",
     "flag": "terminology",
     "note": "Konfidensgrad: 100.0%"
   },
   {
     "source": "Sort Plugin Browser entries",
-    "target": "Sortera Plugin Browser-poster",
+    "target": "Sortera Insticksmodul Browser-poster",
     "flag": "terminology",
     "note": "Konfidensgrad: 100.0%"
   },
@@ -1397642,7 +1397642,7 @@
   },
   {
     "source": "Sorting plugins",
-    "target": "Sortering av plugins",
+    "target": "Sortering av insticksmoduler",
     "flag": "terminology",
     "note": "Konfidensgrad: 100.0%"
   },
@@ -1405784,7 +1405784,7 @@
   },
   {
     "source": "Speech Dispatcher: Audio output plugins",
-    "target": "Speech Dispatcher: Plugins för ljudutgång",
+    "target": "Speech Dispatcher: Insticksmoduler för ljudutgång",
     "flag": "terminology",
     "note": "Konfidensgrad: 100.0%"
   },
@@ -1406684,7 +1406684,7 @@
   },
   {
     "source": "Spell Checker Plugin",
-    "target": "Plugin för stavningskontroll",
+    "target": "Insticksmodul för stavningskontroll",
     "flag": "terminology",
     "note": "Konfidensgrad: 100.0%, Domänvarianter: desktop"
   },
@@ -1421666,7 +1421666,7 @@
   },
   {
     "source": "Stellarium remote control plugin",
-    "target": "Stellarium fjärrkontrollsplugin",
+    "target": "Stellarium fjärrkontrollsinsticksmodul",
     "flag": "terminology",
     "note": "Konfidensgrad: 50.0%"
   },
@@ -1443038,7 +1443038,7 @@
   },
   {
     "source": "Swap plugin for libblockdev",
-    "target": "Byt plugin mot libblockdev",
+    "target": "Byt insticksmodul mot libblockdev",
     "flag": "terminology",
     "note": "Konfidensgrad: 100.0%"
   },
@@ -1450598,7 +1450598,7 @@
   },
   {
     "source": "System Plugin Packages",
-    "target": "Plugin-paket för system",
+    "target": "insticksmodulpaket för system",
     "flag": "terminology",
     "note": "Konfidensgrad: 100.0%"
   },
@@ -1459454,7 +1459454,7 @@
   },
   {
     "source": "Tag List Plugin",
-    "target": "Plugin för tagglista",
+    "target": "Insticksmodul för tagglista",
     "flag": "terminology",
     "note": "Konfidensgrad: 100.0%, Domänvarianter: desktop"
   },
@@ -1483370,7 +1483370,7 @@
   },
   {
     "source": "The author of this Plugin.",
-    "target": "Författaren till detta Plugin.",
+    "target": "Författaren till den här insticksmodulen.",
     "flag": "terminology",
     "note": "Konfidensgrad: 66.7%"
   },
@@ -1491020,7 +1491020,7 @@
   },
   {
     "source": "The plugin ID",
-    "target": "Plugin-ID",
+    "target": "insticksmodulens ID",
     "flag": "terminology",
     "note": "Konfidensgrad: 100.0%"
   },
@@ -1493426,7 +1493426,7 @@
   },
   {
     "source": "The status of this Plugin.",
-    "target": "Status för detta plugin.",
+    "target": "Status för den här insticksmodulen.",
     "flag": "terminology",
     "note": "Konfidensgrad: 100.0%"
   },
@@ -1494920,7 +1494920,7 @@
   },
   {
     "source": "The version of this Plugin.",
-    "target": "Versionen av detta Plugin.",
+    "target": "Versionen av den här insticksmodulen.",
     "flag": "terminology",
     "note": "Konfidensgrad: 100.0%"
   },
@@ -1499318,7 +1499318,7 @@
   },
   {
     "source": "This is a new plugin",
-    "target": "Detta är ett nytt plugin",
+    "target": "Det här är en ny insticksmodul",
     "flag": "terminology",
     "note": "Konfidensgrad: 100.0%"
   },
@@ -1500704,13 +1500704,13 @@
   },
   {
     "source": "This plugin is broken",
-    "target": "Detta plugin är trasigt",
+    "target": "Den här insticksmodulen är trasig",
     "flag": "terminology",
     "note": "Konfidensgrad: 100.0%"
   },
   {
     "source": "This plugin is deprecated",
-    "target": "Detta plugin är föråldrat",
+    "target": "Den här insticksmodulen är föråldrad",
     "flag": "terminology",
     "note": "Konfidensgrad: 100.0%"
   },
@@ -1505504,7 +1505504,7 @@
   },
   {
     "source": "Time Navigator Plug-in",
-    "target": "Plugin för Tidsnavigatör",
+    "target": "Insticksmodul för tidsnavigering",
     "flag": "terminology",
     "note": "Konfidensgrad: 100.0%"
   },
@@ -1522046,7 +1522046,7 @@
   },
   {
     "source": "Topology plugin",
-    "target": "Topologi-plugin",
+    "target": "Topologi-insticksmodul",
     "flag": "terminology",
     "note": "Konfidensgrad: 100.0%"
   },
@@ -1536896,7 +1536896,7 @@
   },
   {
     "source": "Trusted composer plugin",
-    "target": "Pålitligt plugin för kompositör",
+    "target": "Betrodd Composer-insticksmodul",
     "flag": "terminology",
     "note": "Konfidensgrad: 100.0%"
   },
@@ -1537346,7 +1537346,7 @@
   },
   {
     "source": "Try the QGIS plugin OGR-Layer-Konverter.",
-    "target": "Prova QGIS-plugin-programmet OGR-Layer-Konverter.",
+    "target": "Prova insticksmodulen OGR-Layer-Konverter i QGIS.",
     "flag": "terminology",
     "note": "Konfidensgrad: 100.0%"
   },
@@ -1539494,7 +1539494,7 @@
   },
   {
     "source": "Turn on plugin support",
-    "target": "Aktivera plugin-stöd",
+    "target": "Aktivera stöd för insticksmoduler",
     "flag": "terminology",
     "note": "Konfidensgrad: 100.0%"
   },
@@ -1550882,7 +1550882,7 @@
   },
   {
     "source": "Unable to get driver %1",
-    "target": "Kan inte hämta dataplugin %1",
+    "target": "Kan inte hämta drivrutinen %1",
     "flag": "terminology",
     "note": "Konfidensgrad: 100.0%"
   },
@@ -1551278,7 +1551278,7 @@
   },
   {
     "source": "Unable to load %1 provider",
-    "target": "Kan inte ladda %1 dataplugin",
+    "target": "Kan inte läsa in dataleverantören %1",
     "flag": "terminology",
     "note": "Konfidensgrad: 100.0%"
   },
@@ -1558532,7 +1558532,7 @@
   },
   {
     "source": "Uninstall Plugin",
-    "target": "Avinstallera plugin",
+    "target": "Avinstallera insticksmodulen",
     "flag": "terminology",
     "note": "Konfidensgrad: 66.7%"
   },
@@ -1558628,7 +1558628,7 @@
   },
   {
     "source": "Uninstall the selected plugin",
-    "target": "Avinstallera valt plugin",
+    "target": "Avinstallera den valda insticksmodulen",
     "flag": "terminology",
     "note": "Konfidensgrad: 100.0%"
   },
@@ -1577762,7 +1577762,7 @@
   },
   {
     "source": "Upgrade Experimental Plugin",
-    "target": "Uppgradera experimentell plugin",
+    "target": "Uppgradera den experimentella insticksmodulen",
     "flag": "terminology",
     "note": "Konfidensgrad: 100.0%"
   },
@@ -1577804,13 +1577804,13 @@
   },
   {
     "source": "Upgrade Plugin",
-    "target": "Uppgradera plugin",
+    "target": "Uppgradera insticksmodulen",
     "flag": "terminology",
     "note": "Konfidensgrad: 100.0%"
   },
   {
     "source": "Upgrade Plugin from the archive",
-    "target": "Uppgradera plugin från arkivet",
+    "target": "Uppgradera insticksmodulen från arkivet",
     "flag": "terminology",
     "note": "Konfidensgrad: 100.0%"
   },
@@ -1577846,7 +1577846,7 @@
   },
   {
     "source": "Upgrade all upgradeable plugins",
-    "target": "Uppgradera alla uppgraderingsbara plugin",
+    "target": "Uppgradera alla uppgraderingsbara insticksmoduler",
     "flag": "terminology",
     "note": "Konfidensgrad: 100.0%"
   },
@@ -1601138,7 +1601138,7 @@
   },
   {
     "source": "VFS plugins and scripts:",
-    "target": "VFS-plugin och skript:",
+    "target": "VFS-insticksmoduler och skript:",
     "flag": "terminology",
     "note": "Konfidensgrad: 100.0%"
   },
@@ -1602002,7 +1602002,7 @@
   },
   {
     "source": "VNC plugin for Remmina",
-    "target": "VNC-plugin för Remmina",
+    "target": "VNC-insticksmodul för Remmina",
     "flag": "terminology",
     "note": "Konfidensgrad: 100.0%"
   },
@@ -1602422,7 +1602422,7 @@
   },
   {
     "source": "VPS-Plugin Information",
-    "target": "Information om VPS-plugin",
+    "target": "Information om VPS-insticksmodulen",
     "flag": "terminology",
     "note": "Konfidensgrad: 100.0%"
   },
@@ -1609772,7 +1609772,7 @@
   },
   {
     "source": "Versions plugin is not enabled",
-    "target": "Versions-plugin är inte aktiverat",
+    "target": "Insticksmodulen Versions är inte aktiverad",
     "flag": "terminology",
     "note": "Konfidensgrad: 100.0%"
   },
@@ -1618790,19 +1618790,19 @@
   },
   {
     "source": "View the Plugins ChangeLog",
-    "target": "Visa Plugins ChangeLog",
+    "target": "Visa ändringsloggen för insticksmoduler",
     "flag": "terminology",
     "note": "Konfidensgrad: 100.0%"
   },
   {
     "source": "View the Plugins ChangeLog File",
-    "target": "Visa Plugins ChangeLog-filen",
+    "target": "Visa filen med ändringsloggen för insticksmoduler",
     "flag": "terminology",
     "note": "Konfidensgrad: 100.0%"
   },
   {
     "source": "View the Plugins Readme File",
-    "target": "Visa Plugins Readme-filen",
+    "target": "Visa README-filen för insticksmoduler",
     "flag": "terminology",
     "note": "Konfidensgrad: 100.0%"
   },
@@ -1621424,7 +1621424,7 @@
   },
   {
     "source": "Virtualization daemon lockd plugin",
-    "target": "Virtualiseringsdemon lockd-plugin",
+    "target": "Virtualiseringsdemon lockd-insticksmodul",
     "flag": "terminology",
     "note": "Konfidensgrad: 100.0%"
   },
@@ -1623584,7 +1623584,7 @@
   },
   {
     "source": "Voikko spell-checker libenchant plugin",
-    "target": "Voikko stavningskontroll libenchant-plugin",
+    "target": "Voikko stavningskontroll libenchant-insticksmodul",
     "flag": "terminology",
     "note": "Konfidensgrad: 100.0%"
   },
@@ -1633856,7 +1633856,7 @@
   },
   {
     "source": "Web browser plugin for MythTV",
-    "target": "Webbläsarplugin för MythTV",
+    "target": "Webbläsarinsticksmodul för MythTV",
     "flag": "terminology",
     "note": "Konfidensgrad: 100.0%"
   },
@@ -1648346,7 +1648346,7 @@
   },
   {
     "source": "Windows domain authentication integration plugin",
-    "target": "Plugin för integrering av Windows-domänautentisering",
+    "target": "Insticksmodul för integrering av Windows-domänautentisering",
     "flag": "terminology",
     "note": "Konfidensgrad: 100.0%"
   },
@@ -1652606,7 +1652606,7 @@
   },
   {
     "source": "Working with Plugins",
-    "target": "Arbeta med plugins",
+    "target": "Arbeta med insticksmoduler",
     "flag": "terminology",
     "note": "Konfidensgrad: 100.0%, Domänvarianter: desktop"
   },
@@ -1658930,7 +1658930,7 @@
   },
   {
     "source": "X2Go plugin loaded.",
-    "target": "X2Go-plugin laddad.",
+    "target": "Insticksmodulen för X2Go har lästs in.",
     "flag": "terminology",
     "note": "Konfidensgrad: 100.0%"
   },
@@ -1673918,7 +1673918,7 @@
   },
   {
     "source": "[Plugin] group not found",
-    "target": "Gruppen [Plugin] hittades inte",
+    "target": "Gruppen [Insticksmodul] hittades inte",
     "flag": "terminology",
     "note": "Konfidensgrad: 100.0%, Domänvarianter: desktop"
   },
@@ -1681382,7 +1681382,7 @@
   },
   {
     "source": "_Configure Spell Checker plugin...",
-    "target": "_Konfigurera Stavningskontroll plugin",
+    "target": "_Konfigurera stavningskontrollens insticksmodul…",
     "flag": "terminology",
     "note": "Konfidensgrad: 50.0%, Domänvarianter: desktop"
   },
@@ -1774490,7 +1774490,7 @@
   },
   {
     "source": "execute cuts (requires MovieCut plugin)",
-    "target": "köra klipp (kräver MovieCut plugin)",
+    "target": "kör klipp (kräver insticksmodulen MovieCut)",
     "flag": "terminology",
     "note": "Konfidensgrad: 100.0%"
   },
@@ -1777340,7 +1777340,7 @@
   },
   {
     "source": "extensible profile plugin architecture",
-    "target": "utdragbar arkitektur för profilplugin",
+    "target": "utbyggbar arkitektur för profilinsticksmoduler",
     "flag": "terminology",
     "note": "Konfidensgrad: 100.0%"
   },
@@ -1781948,7 +1781948,7 @@
   },
   {
     "source": "file system plugin for libblockdev",
-    "target": "filsystemplugin för libblockdev",
+    "target": "filsystemsinsticksmodul för libblockdev",
     "flag": "terminology",
     "note": "Konfidensgrad: 100.0%"
   },
@@ -1808594,7 +1808594,7 @@
   },
   {
     "source": "invalid plugin state %1",
-    "target": "ogiltigt plugintillstånd %1",
+    "target": "ogiltigt tillstånd för insticksmodulen %1",
     "flag": "terminology",
     "note": "Konfidensgrad: 100.0%"
   },
@@ -1817072,7 +1817072,7 @@
   },
   {
     "source": "libdecor decoration plugin using GTK",
-    "target": "libdecor dekorationsplugin som använder GTK",
+    "target": "libdecor dekorationsinsticksmodul som använder GTK",
     "flag": "terminology",
     "note": "Konfidensgrad: 100.0%"
   },
@@ -1830572,7 +1830572,7 @@
   },
   {
     "source": "missing \"plugin\" setting",
-    "target": "saknar ”plugin”-inställning",
+    "target": "saknar ”insticksmodul”-inställning",
     "flag": "terminology",
     "note": "Konfidensgrad: 100.0%, Domänvarianter: network"
   },
@@ -1856198,7 +1856198,7 @@
   },
   {
     "source": "plugin not initialized",
-    "target": "plugin ej initialiserat",
+    "target": "Insticksmodulen har inte initierats",
     "flag": "terminology",
     "note": "Konfidensgrad: 100.0%"
   },
@@ -1856210,7 +1856210,7 @@
   },
   {
     "source": "plugins api documentation",
-    "target": "plugins Api-dokumentation",
+    "target": "API-dokumentation för insticksmoduler",
     "flag": "terminology",
     "note": "Konfidensgrad: 100.0%, Domänvarianter: development"
   },
@@ -1856222,7 +1856222,7 @@
   },
   {
     "source": "plugins for rhythmbox music player",
-    "target": "plugins för musikspelaren Rhythmbox",
+    "target": "insticksmoduler för musikspelaren Rhythmbox",
     "flag": "terminology",
     "note": "Konfidensgrad: 100.0%"
   },
@@ -1892390,7 +1892390,7 @@
   },
   {
     "source": "the georeferencer plugin",
-    "target": "plugin för georeferenser",
+    "target": "georefereringsinsticksmodulen",
     "flag": "terminology",
     "note": "Konfidensgrad: 100.0%"
   },
