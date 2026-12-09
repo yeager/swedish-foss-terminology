@@ -40947,7 +40947,7 @@ Banded Rows,Olikfärgade rader,1.0
 Banded columns...,Olikfärgade kolumner...,1.0
 Banded rows...,Olikfärgade rader...,1.0
 Banding removal,Bandborttagning,1.0
-Bandlimited Moog saw wave,Bandbegränsad Moog sågtandsvåg,1.0
+Bandlimited Moog saw wave,Bandbegränsad Moog-sågtandsvåg,1.0
 Bandlimited Ramp wave,Bandbegränsad rampvåg,1.0
 Bandlimited Saw wave,Bandbegränsad sågtandsvåg,1.0
 Bandlimited Square wave,Bandbegränsad fyrkantsvåg,1.0
@@ -81279,7 +81279,7 @@ Digital TV Standard,Standard för digital-TV,1.0
 Digital Television,Digital-tv,1.0
 Digital Television and Radio,Digital-TV och radio,1.0
 Digital Terrain Model raster layer,Rasterlager för digital terrängmodell,1.0
-Digital Triangle wave,Digital Triangelvåg,1.0
+Digital Triangle wave,Digital triangelvåg,1.0
 Digital Video (Firewire/ieee1394) input,Inmatning för digital video (Firewire/ieee1394),1.0
 Digital Voice for HF,Digital röst för HF,1.0
 Digital Zoom,Digitalzoom,1.0
@@ -95950,20 +95950,20 @@ Enumeration types,Uppräkningstyper,1.0
 Enumerations for model field choices,Uppräkningar för val av modellfält,1.0
 Enumerator,Uppräkningsvärde,1.0
 Enumerator is closed,Numreraren är stängd,1.0
-Env 1 attack,Knt 1 stegring,1.0
-Env 1 decay,Knt 1 sänkning,1.0
-Env 1 hold,Knt 1 håll,1.0
-Env 1 pre-delay,Knt 1 förfördröjning,1.0
-Env 1 release,Knt 1 avklingning,1.0
-Env 1 slope,Knt 1 sluttning,1.0
-Env 1 sustain,Knt 1  hållnivå,1.0
-Env 2 attack,Knt 2 stegring,1.0
-Env 2 decay,Knt 2 sänkning,1.0
-Env 2 hold,Knt 2 håll,1.0
-Env 2 pre-delay,Knt 2 förfördröjning,1.0
-Env 2 release,Knt 2 avklingning,1.0
-Env 2 slope,Knt 2 sluttning,1.0
-Env 2 sustain,Knt 2 hållnivå,1.0
+Env 1 attack,Attacktid för envelop 1,1.0
+Env 1 decay,Avklingningstid för envelop 1,1.0
+Env 1 hold,Hålltid för envelop 1,1.0
+Env 1 pre-delay,"Fördröjning före attack, envelop 1",1.0
+Env 1 release,Utklingningstid för envelop 1,1.0
+Env 1 slope,Kurvform för envelop 1,1.0
+Env 1 sustain,Hållnivå för envelop 1,1.0
+Env 2 attack,Attacktid för envelop 2,1.0
+Env 2 decay,Avklingningstid för envelop 2,1.0
+Env 2 hold,Hålltid för envelop 2,1.0
+Env 2 pre-delay,"Fördröjning före attack, envelop 2",1.0
+Env 2 release,Utklingningstid för envelop 2,1.0
+Env 2 slope,Kurvform för envelop 2,1.0
+Env 2 sustain,Hållnivå för envelop 2,1.0
 Env Mod:,Knt.-mod.:,1.0
 Env attack,Knt stegring,1.0
 Env decay,Knt sänkning,1.0
@@ -99795,7 +99795,7 @@ Exponential regression,Exponentiell regression,1.0
 Exponential regression curve,Exponentiell regressionskurva,1.0
 Exponential regression curve engine,Motor för exponentiella regressionskurvor,1.0
 Exponential smoothing...,Exponentiell utjämning…,1.0
-Exponential wave,Exponentiell våg,1.0
+Exponential wave,Exponentiell vågform,1.0
 Exponential weighting function,Exponentiell viktningsfunktion,1.0
 Exponentially smoothed curve,Exponentiellt utjämnad kurva,1.0
 Exponentiation,Exponent,0.5
@@ -140217,14 +140217,14 @@ LEVEL %d,NIVÅ %d,1.0
 LF end,LF-avslut,1.0
 LFE,Bashögtalare,1.0
 LFE Speaker,LFE-högtalare,1.0
-LFO 1 attack,LFO 1. stegring,1.0
-LFO 1 phase,LFO 1 fas,1.0
-LFO 1 rate,LFO 1 hastighet,1.0
-LFO 1 waveform,LFO 1 vågform,1.0
-LFO 2 attack,LFO 2 stegring,1.0
-LFO 2 phase,LFO 2 fas,1.0
-LFO 2 rate,LFO 2 hastighet,1.0
-LFO 2 waveform,LFO 2 vågform,1.0
+LFO 1 attack,Attacktid för LFO 1,1.0
+LFO 1 phase,Fas för LFO 1,1.0
+LFO 1 rate,Period för LFO 1,1.0
+LFO 1 waveform,Vågform för LFO 1,1.0
+LFO 2 attack,Attacktid för LFO 2,1.0
+LFO 2 phase,Fas för LFO 2,1.0
+LFO 2 rate,Period för LFO 2,1.0
+LFO 2 waveform,Vågform för LFO 2,1.0
 LFO Controller,LFO-kontroller,1.0
 LFO amount,LFO-mängd,1.0
 LFO attack,LFO-attack,1.0
@@ -178651,9 +178651,9 @@ Osc 2 sync hard,"Hård synkronisering, osc. 2",1.0
 Osc 2 sync reverse,"Omvänd synkronisering, osc. 2",1.0
 Osc 2 volume,Osc. 2 volym,1.0
 Osc 2 waveform,Osc. 2 vågform,1.0
-Osc 2+3 modulation,Osc. 2+3-modulering,1.0
+Osc 2+3 modulation,Moduleringsläge för osc. 2 och 3,1.0
 Osc 3 Stereo phase offset,Osc. 3 stereofasförskjutning,1.0
-Osc 3 Sync reverse,Osc. 3 synk omvänd,1.0
+Osc 3 Sync reverse,"Omvänd synkronisering, osc. 3",1.0
 Osc 3 coarse detune,Osc. 3 grov tonhöjdsförskjutning,1.0
 Osc 3 panning,Osc 3 panorering,1.0
 Osc 3 sub-oscillator mix,Osc. 3 suboscillatorblandning,1.0
@@ -231756,7 +231756,7 @@ Soft music,Soft musik,1.0
 Soft pastel ridge,Mjuk pastellfärgad kulle,1.0
 Soft read error rate,Felfrekvens för mjuk läsning,1.0
 Soft rock,Mjuk rock,1.0
-Soft square wave,Jämn fyrkantvåg,1.0
+Soft square wave,Mjuk fyrkantsvåg,1.0
 Soft token init was successful.,Programvarutokeninitiering lyckades.,1.0
 Soft token string is invalid,Programvarutokensträng är ogiltig,1.0
 Soft wrapping of overlong lines,Mjuk radbrytning av långa rader,1.0

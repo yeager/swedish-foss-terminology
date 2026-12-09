@@ -199,6 +199,174 @@
       "previous": "(see previous canonical value)",
       "canonical": "Hård synkronisering, osc. 3",
       "reason": "Korrigerat efter radgranskning av LMMS MIDI-/ljudsyntes-kontext."
+    },
+    {
+      "source": "Env 1 pre-delay",
+      "previous": "Knt 1 förfördröjning",
+      "canonical": "Fördröjning före attack, envelop 1",
+      "reason": "Korrigerat efter radgranskning av LMMS Monstro-kontroller."
+    },
+    {
+      "source": "Env 1 attack",
+      "previous": "Knt 1 stegring",
+      "canonical": "Attacktid för envelop 1",
+      "reason": "Korrigerat efter radgranskning av LMMS Monstro-kontroller."
+    },
+    {
+      "source": "Env 1 hold",
+      "previous": "Knt 1 håll",
+      "canonical": "Hålltid för envelop 1",
+      "reason": "Korrigerat efter radgranskning av LMMS Monstro-kontroller."
+    },
+    {
+      "source": "Env 1 decay",
+      "previous": "Knt 1 sänkning",
+      "canonical": "Avklingningstid för envelop 1",
+      "reason": "Korrigerat efter radgranskning av LMMS Monstro-kontroller."
+    },
+    {
+      "source": "Env 1 sustain",
+      "previous": "Knt 1  hållnivå",
+      "canonical": "Hållnivå för envelop 1",
+      "reason": "Korrigerat efter radgranskning av LMMS Monstro-kontroller."
+    },
+    {
+      "source": "Env 1 release",
+      "previous": "Knt 1 avklingning",
+      "canonical": "Utklingningstid för envelop 1",
+      "reason": "Korrigerat efter radgranskning av LMMS Monstro-kontroller."
+    },
+    {
+      "source": "Env 1 slope",
+      "previous": "Knt 1 sluttning",
+      "canonical": "Kurvform för envelop 1",
+      "reason": "Korrigerat efter radgranskning av LMMS Monstro-kontroller."
+    },
+    {
+      "source": "Env 2 pre-delay",
+      "previous": "Knt 2 förfördröjning",
+      "canonical": "Fördröjning före attack, envelop 2",
+      "reason": "Korrigerat efter radgranskning av LMMS Monstro-kontroller."
+    },
+    {
+      "source": "Env 2 attack",
+      "previous": "Knt 2 stegring",
+      "canonical": "Attacktid för envelop 2",
+      "reason": "Korrigerat efter radgranskning av LMMS Monstro-kontroller."
+    },
+    {
+      "source": "Env 2 hold",
+      "previous": "Knt 2 håll",
+      "canonical": "Hålltid för envelop 2",
+      "reason": "Korrigerat efter radgranskning av LMMS Monstro-kontroller."
+    },
+    {
+      "source": "Env 2 decay",
+      "previous": "Knt 2 sänkning",
+      "canonical": "Avklingningstid för envelop 2",
+      "reason": "Korrigerat efter radgranskning av LMMS Monstro-kontroller."
+    },
+    {
+      "source": "Env 2 sustain",
+      "previous": "Knt 2 hållnivå",
+      "canonical": "Hållnivå för envelop 2",
+      "reason": "Korrigerat efter radgranskning av LMMS Monstro-kontroller."
+    },
+    {
+      "source": "Env 2 release",
+      "previous": "Knt 2 avklingning",
+      "canonical": "Utklingningstid för envelop 2",
+      "reason": "Korrigerat efter radgranskning av LMMS Monstro-kontroller."
+    },
+    {
+      "source": "Env 2 slope",
+      "previous": "Knt 2 sluttning",
+      "canonical": "Kurvform för envelop 2",
+      "reason": "Korrigerat efter radgranskning av LMMS Monstro-kontroller."
+    },
+    {
+      "source": "LFO 1 attack",
+      "previous": "LFO 1. stegring",
+      "canonical": "Attacktid för LFO 1",
+      "reason": "Korrigerat efter radgranskning av LMMS Monstro-kontroller."
+    },
+    {
+      "source": "LFO 1 rate",
+      "previous": "LFO 1 hastighet",
+      "canonical": "Period för LFO 1",
+      "reason": "Korrigerat efter radgranskning av LMMS Monstro-kontroller."
+    },
+    {
+      "source": "LFO 1 phase",
+      "previous": "LFO 1 fas",
+      "canonical": "Fas för LFO 1",
+      "reason": "Korrigerat efter radgranskning av LMMS Monstro-kontroller."
+    },
+    {
+      "source": "LFO 1 waveform",
+      "previous": "LFO 1 vågform",
+      "canonical": "Vågform för LFO 1",
+      "reason": "Korrigerat efter radgranskning av LMMS Monstro-kontroller."
+    },
+    {
+      "source": "LFO 2 attack",
+      "previous": "LFO 2 stegring",
+      "canonical": "Attacktid för LFO 2",
+      "reason": "Korrigerat efter radgranskning av LMMS Monstro-kontroller."
+    },
+    {
+      "source": "LFO 2 rate",
+      "previous": "LFO 2 hastighet",
+      "canonical": "Period för LFO 2",
+      "reason": "Korrigerat efter radgranskning av LMMS Monstro-kontroller."
+    },
+    {
+      "source": "LFO 2 phase",
+      "previous": "LFO 2 fas",
+      "canonical": "Fas för LFO 2",
+      "reason": "Korrigerat efter radgranskning av LMMS Monstro-kontroller."
+    },
+    {
+      "source": "LFO 2 waveform",
+      "previous": "LFO 2 vågform",
+      "canonical": "Vågform för LFO 2",
+      "reason": "Korrigerat efter radgranskning av LMMS Monstro-kontroller."
+    },
+    {
+      "source": "Bandlimited Moog saw wave",
+      "previous": "Bandbegränsad Moog sågtandsvåg",
+      "canonical": "Bandbegränsad Moog-sågtandsvåg",
+      "reason": "Korrigerat efter radgranskning av LMMS Monstro-kontroller."
+    },
+    {
+      "source": "Digital Triangle wave",
+      "previous": "Digital Triangelvåg",
+      "canonical": "Digital triangelvåg",
+      "reason": "Korrigerat efter radgranskning av LMMS Monstro-kontroller."
+    },
+    {
+      "source": "Exponential wave",
+      "previous": "Exponentiell våg",
+      "canonical": "Exponentiell vågform",
+      "reason": "Korrigerat efter radgranskning av LMMS Monstro-kontroller."
+    },
+    {
+      "source": "Soft square wave",
+      "previous": "Jämn fyrkantvåg",
+      "canonical": "Mjuk fyrkantsvåg",
+      "reason": "Korrigerat efter radgranskning av LMMS Monstro-kontroller."
+    },
+    {
+      "source": "Osc 2+3 modulation",
+      "previous": "Osc. 2+3-modulering",
+      "canonical": "Moduleringsläge för osc. 2 och 3",
+      "reason": "Korrigerat efter radgranskning av LMMS Monstro-kontroller."
+    },
+    {
+      "source": "Osc 3 Sync reverse",
+      "previous": "Osc. 3 synk omvänd",
+      "canonical": "Omvänd synkronisering, osc. 3",
+      "reason": "Korrigerat efter radgranskning av LMMS Monstro-kontroller."
     }
   ],
   "contextual_overrides": [
@@ -285,6 +453,30 @@
     {
       "source": "Osc 2 sync reverse",
       "note": "LMMS Monstro: omvänd oscillatorsynkronisering."
+    },
+    {
+      "source": "LFO 1 rate / LFO 2 rate",
+      "note": "Monstro anger LFO-perioden i millisekunder per cykel; översätt med period, inte hastighet eller frekvens."
+    },
+    {
+      "source": "Env 1 / Env 2",
+      "note": "Monstro använder envelopgeneratorer med pre-delay, attack, hold, decay, sustain, release och en exponentformad kurva."
+    },
+    {
+      "source": "Osc 2+3 modulation",
+      "note": "Monstro-gruppen väljer moduleringsläge för oscillator 2 och 3: mix, AM, FM eller PM."
+    },
+    {
+      "source": "Osc 3 - Sub env / Osc 3 - Sub LFO",
+      "note": "Monstro-kontrollerna styr hur envelop eller LFO modulerar suboscillatorns blandningsnivå."
+    },
+    {
+      "source": "Bandlimited Moog saw wave",
+      "note": "Monstro-vågformen är Moogs sågtandsvåg; behåll produktnamnet Moog och skriv sammansättningen med bindestreck."
+    },
+    {
+      "source": "Osc 3 Sync reverse",
+      "note": "Monstro reverse sync inverterar fasen vid synkhändelser; etiketten avser omvänd synkronisering."
     }
   ],
   "batch_401_480": {

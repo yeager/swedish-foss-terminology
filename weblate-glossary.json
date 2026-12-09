@@ -243922,7 +243922,7 @@
   },
   {
     "source": "Bandlimited Moog saw wave",
-    "target": "Bandbegränsad Moog sågtandsvåg",
+    "target": "Bandbegränsad Moog-sågtandsvåg",
     "flag": "terminology",
     "note": "Konfidensgrad: 100.0%"
   },
@@ -485094,7 +485094,7 @@
   },
   {
     "source": "Digital Triangle wave",
-    "target": "Digital Triangelvåg",
+    "target": "Digital triangelvåg",
     "flag": "terminology",
     "note": "Konfidensgrad: 100.0%"
   },
@@ -573025,85 +573025,85 @@
   },
   {
     "source": "Env 1 attack",
-    "target": "Knt 1 stegring",
+    "target": "Attacktid för envelop 1",
     "flag": "terminology",
     "note": "Konfidensgrad: 100.0%"
   },
   {
     "source": "Env 1 decay",
-    "target": "Knt 1 sänkning",
+    "target": "Avklingningstid för envelop 1",
     "flag": "terminology",
     "note": "Konfidensgrad: 100.0%"
   },
   {
     "source": "Env 1 hold",
-    "target": "Knt 1 håll",
+    "target": "Hålltid för envelop 1",
     "flag": "terminology",
     "note": "Konfidensgrad: 100.0%"
   },
   {
     "source": "Env 1 pre-delay",
-    "target": "Knt 1 förfördröjning",
+    "target": "Fördröjning före attack, envelop 1",
     "flag": "terminology",
     "note": "Konfidensgrad: 100.0%"
   },
   {
     "source": "Env 1 release",
-    "target": "Knt 1 avklingning",
+    "target": "Utklingningstid för envelop 1",
     "flag": "terminology",
     "note": "Konfidensgrad: 100.0%"
   },
   {
     "source": "Env 1 slope",
-    "target": "Knt 1 sluttning",
+    "target": "Kurvform för envelop 1",
     "flag": "terminology",
     "note": "Konfidensgrad: 100.0%"
   },
   {
     "source": "Env 1 sustain",
-    "target": "Knt 1  hållnivå",
+    "target": "Hållnivå för envelop 1",
     "flag": "terminology",
     "note": "Konfidensgrad: 100.0%"
   },
   {
     "source": "Env 2 attack",
-    "target": "Knt 2 stegring",
+    "target": "Attacktid för envelop 2",
     "flag": "terminology",
     "note": "Konfidensgrad: 100.0%"
   },
   {
     "source": "Env 2 decay",
-    "target": "Knt 2 sänkning",
+    "target": "Avklingningstid för envelop 2",
     "flag": "terminology",
     "note": "Konfidensgrad: 100.0%"
   },
   {
     "source": "Env 2 hold",
-    "target": "Knt 2 håll",
+    "target": "Hålltid för envelop 2",
     "flag": "terminology",
     "note": "Konfidensgrad: 100.0%"
   },
   {
     "source": "Env 2 pre-delay",
-    "target": "Knt 2 förfördröjning",
+    "target": "Fördröjning före attack, envelop 2",
     "flag": "terminology",
     "note": "Konfidensgrad: 100.0%"
   },
   {
     "source": "Env 2 release",
-    "target": "Knt 2 avklingning",
+    "target": "Utklingningstid för envelop 2",
     "flag": "terminology",
     "note": "Konfidensgrad: 100.0%"
   },
   {
     "source": "Env 2 slope",
-    "target": "Knt 2 sluttning",
+    "target": "Kurvform för envelop 2",
     "flag": "terminology",
     "note": "Konfidensgrad: 100.0%"
   },
   {
     "source": "Env 2 sustain",
-    "target": "Knt 2 hållnivå",
+    "target": "Hållnivå för envelop 2",
     "flag": "terminology",
     "note": "Konfidensgrad: 100.0%"
   },
@@ -595843,7 +595843,7 @@
   },
   {
     "source": "Exponential wave",
-    "target": "Exponentiell våg",
+    "target": "Exponentiell vågform",
     "flag": "terminology",
     "note": "Konfidensgrad: 100.0%"
   },
@@ -837670,49 +837670,49 @@
   },
   {
     "source": "LFO 1 attack",
-    "target": "LFO 1. stegring",
+    "target": "Attacktid för LFO 1",
     "flag": "terminology",
     "note": "Konfidensgrad: 100.0%"
   },
   {
     "source": "LFO 1 phase",
-    "target": "LFO 1 fas",
+    "target": "Fas för LFO 1",
     "flag": "terminology",
     "note": "Konfidensgrad: 100.0%"
   },
   {
     "source": "LFO 1 rate",
-    "target": "LFO 1 hastighet",
+    "target": "Period för LFO 1",
     "flag": "terminology",
     "note": "Konfidensgrad: 100.0%"
   },
   {
     "source": "LFO 1 waveform",
-    "target": "LFO 1 vågform",
+    "target": "Vågform för LFO 1",
     "flag": "terminology",
     "note": "Konfidensgrad: 100.0%"
   },
   {
     "source": "LFO 2 attack",
-    "target": "LFO 2 stegring",
+    "target": "Attacktid för LFO 2",
     "flag": "terminology",
     "note": "Konfidensgrad: 100.0%"
   },
   {
     "source": "LFO 2 phase",
-    "target": "LFO 2 fas",
+    "target": "Fas för LFO 2",
     "flag": "terminology",
     "note": "Konfidensgrad: 100.0%"
   },
   {
     "source": "LFO 2 rate",
-    "target": "LFO 2 hastighet",
+    "target": "Period för LFO 2",
     "flag": "terminology",
     "note": "Konfidensgrad: 100.0%"
   },
   {
     "source": "LFO 2 waveform",
-    "target": "LFO 2 vågform",
+    "target": "Vågform för LFO 2",
     "flag": "terminology",
     "note": "Konfidensgrad: 100.0%"
   },
@@ -1067411,7 +1067411,7 @@
   },
   {
     "source": "Osc 2+3 modulation",
-    "target": "Osc. 2+3-modulering",
+    "target": "Moduleringsläge för osc. 2 och 3",
     "flag": "terminology",
     "note": "Konfidensgrad: 100.0%"
   },
@@ -1067423,7 +1067423,7 @@
   },
   {
     "source": "Osc 3 Sync reverse",
-    "target": "Osc. 3 synk omvänd",
+    "target": "Omvänd synkronisering, osc. 3",
     "flag": "terminology",
     "note": "Konfidensgrad: 100.0%"
   },
@@ -1385165,7 +1385165,7 @@
   },
   {
     "source": "Soft square wave",
-    "target": "Jämn fyrkantvåg",
+    "target": "Mjuk fyrkantsvåg",
     "flag": "terminology",
     "note": "Konfidensgrad: 100.0%"
   },
