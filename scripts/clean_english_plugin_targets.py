@@ -22,6 +22,7 @@ PROTECTED = re.compile(
 )
 FORMS = re.compile(r'(?i)\b[\w-]*plug(?:-?in)[\w-]*\b')
 EXACT = {
+    'Preparing plugin browser': 'Förbereder bläddraren för insticksmoduler',
     '&Plugins': '&Insticksmoduler',
     'Available new pluginviews': 'Tillgängliga nya vyer för insticksmoduler',
     'Install new Plugins...': 'Installera nya insticksmoduler…',
