@@ -206734,9 +206734,10 @@
   },
   {
     "source": "Arpeggio gate",
-    "target": "Arpeggiogrind",
+    "target": "Notlängd för arpeggio",
     "flag": "terminology",
-    "note": "Konfidensgrad: 100.0%"
+    "note": "Konfidensgrad: 100.0%",
+    "review_note": "LMMS InstrumentFunctionArpeggio: gateprocenten bestämmer hur länge varje arpeggionot ljuder. Översätt som notlängd, inte grind."
   },
   {
     "source": "Arpeggio gate:",
@@ -206764,9 +206765,10 @@
   },
   {
     "source": "Arpeggio time",
-    "target": "Arpeggio-tid",
+    "target": "Tid mellan arpeggionoter",
     "flag": "terminology",
-    "note": "Konfidensgrad: 100.0%"
+    "note": "Konfidensgrad: 100.0%",
+    "review_note": "LMMS InstrumentFunctionArpeggio: tidsintervallet per arpeggionot."
   },
   {
     "source": "Arpeggio time:",

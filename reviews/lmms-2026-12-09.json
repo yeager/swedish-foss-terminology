@@ -108,5 +108,33 @@
         "reason": "The shared control is the volume-sweep step length."
       }
     ]
+  },
+  "batch_481_560": {
+    "global_corrections": [
+      {
+        "source": "Arpeggio gate",
+        "previous": "Arpeggiogrind",
+        "canonical": "Notlängd för arpeggio"
+      },
+      {
+        "source": "Arpeggio time",
+        "previous": "Arpeggio-tid",
+        "canonical": "Tid mellan arpeggionoter"
+      }
+    ],
+    "contextual_overrides": [
+      {
+        "source": "Arpeggio gate",
+        "context": "lmms::InstrumentFunctionArpeggio",
+        "target": "Notlängd för arpeggio",
+        "reason": "LMMS InstrumentFunctionArpeggio: gateprocenten bestämmer hur länge varje arpeggionot ljuder. Översätt som notlängd, inte grind."
+      },
+      {
+        "source": "Arpeggio time",
+        "context": "lmms::InstrumentFunctionArpeggio",
+        "target": "Tid mellan arpeggionoter",
+        "reason": "LMMS InstrumentFunctionArpeggio: tidsintervallet per arpeggionot."
+      }
+    ]
   }
 }
