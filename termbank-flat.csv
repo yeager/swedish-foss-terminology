@@ -1433,7 +1433,7 @@ etikett='%3'",1.0
 %1 or %2,%1 eller %2,1.0
 "%1 packets, %2:%3:%4","%1 paket, %2:%3:%4",1.0
 %1 photos,%1 bilder,1.0
-%1 photos found,%1 bilder hittade,1.0
+%1 photos found,%1 bilder hittades,1.0
 %1 pixels,%1 pixlar,1.0
 %1 points,%1 poäng,1.0
 "%1 protocols, %2 fields.","%1 protokoll, %2 fält.",1.0
@@ -1471,7 +1471,7 @@ etikett='%3'",1.0
 %1 updated their post,%1 uppdaterade sitt inlägg,1.0
 %1 used (%2 in view),%1 använda(%2 i vyn),1.0
 %1 users boosted your post,%1 användare förstärkte ditt inlägg,1.0
-%1 videos found,%1 videor hittade,1.0
+%1 videos found,%1 videor hittades,1.0
 %1 views,%1 visningar,1.0
 %1 was discovered in %2,%1 upptäcktes %2,1.0
 %1 was muted by %2,%1 tystades av %2,1.0

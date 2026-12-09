@@ -1405,7 +1405,7 @@
 <termEntry id="term_1401"><langSet xml:lang="en"><tig><term>%1 or %2</term></tig></langSet><langSet xml:lang="sv"><tig><term>%1 eller %2</term><note>Konfidensgrad: 100.0%</note></tig></langSet></termEntry>
 <termEntry id="term_1402"><langSet xml:lang="en"><tig><term>%1 packets, %2:%3:%4</term></tig></langSet><langSet xml:lang="sv"><tig><term>%1 paket, %2:%3:%4</term><note>Konfidensgrad: 100.0%</note></tig></langSet></termEntry>
 <termEntry id="term_1403"><langSet xml:lang="en"><tig><term>%1 photos</term></tig></langSet><langSet xml:lang="sv"><tig><term>%1 bilder</term><note>Konfidensgrad: 100.0%</note></tig></langSet></termEntry>
-<termEntry id="term_1404"><langSet xml:lang="en"><tig><term>%1 photos found</term></tig></langSet><langSet xml:lang="sv"><tig><term>%1 bilder hittade</term><note>Konfidensgrad: 100.0%</note></tig></langSet></termEntry>
+<termEntry id="term_1404"><langSet xml:lang="en"><tig><term>%1 photos found</term></tig></langSet><langSet xml:lang="sv"><tig><term>%1 bilder hittades</term><note>Konfidensgrad: 100.0%</note></tig></langSet></termEntry>
 <termEntry id="term_1405"><langSet xml:lang="en"><tig><term>%1 pixels</term></tig></langSet><langSet xml:lang="sv"><tig><term>%1 pixlar</term><note>Konfidensgrad: 100.0%</note></tig></langSet></termEntry>
 <termEntry id="term_1406"><langSet xml:lang="en"><tig><term>%1 points</term></tig></langSet><langSet xml:lang="sv"><tig><term>%1 poäng</term><note>Konfidensgrad: 100.0%</note></tig></langSet></termEntry>
 <termEntry id="term_1407"><langSet xml:lang="en"><tig><term>%1 protocols, %2 fields.</term></tig></langSet><langSet xml:lang="sv"><tig><term>%1 protokoll, %2 fält.</term><note>Konfidensgrad: 100.0%</note></tig></langSet></termEntry>
@@ -1443,7 +1443,7 @@
 <termEntry id="term_1439"><langSet xml:lang="en"><tig><term>%1 updated their post</term></tig></langSet><langSet xml:lang="sv"><tig><term>%1 uppdaterade sitt inlägg</term><note>Konfidensgrad: 100.0%</note></tig></langSet></termEntry>
 <termEntry id="term_1440"><langSet xml:lang="en"><tig><term>%1 used (%2 in view)</term></tig></langSet><langSet xml:lang="sv"><tig><term>%1 använda(%2 i vyn)</term><note>Konfidensgrad: 100.0%</note></tig></langSet></termEntry>
 <termEntry id="term_1441"><langSet xml:lang="en"><tig><term>%1 users boosted your post</term></tig></langSet><langSet xml:lang="sv"><tig><term>%1 användare förstärkte ditt inlägg</term><note>Konfidensgrad: 100.0%</note></tig></langSet></termEntry>
-<termEntry id="term_1442"><langSet xml:lang="en"><tig><term>%1 videos found</term></tig></langSet><langSet xml:lang="sv"><tig><term>%1 videor hittade</term><note>Konfidensgrad: 100.0%</note></tig></langSet></termEntry>
+<termEntry id="term_1442"><langSet xml:lang="en"><tig><term>%1 videos found</term></tig></langSet><langSet xml:lang="sv"><tig><term>%1 videor hittades</term><note>Konfidensgrad: 100.0%</note></tig></langSet></termEntry>
 <termEntry id="term_1443"><langSet xml:lang="en"><tig><term>%1 views</term></tig></langSet><langSet xml:lang="sv"><tig><term>%1 visningar</term><note>Konfidensgrad: 100.0%</note></tig></langSet></termEntry>
 <termEntry id="term_1444"><langSet xml:lang="en"><tig><term>%1 was discovered in %2</term></tig></langSet><langSet xml:lang="sv"><tig><term>%1 upptäcktes %2</term><note>Konfidensgrad: 100.0%</note></tig></langSet></termEntry>
 <termEntry id="term_1445"><langSet xml:lang="en"><tig><term>%1 was muted by %2</term></tig></langSet><langSet xml:lang="sv"><tig><term>%1 tystades av %2</term><note>Konfidensgrad: 100.0%</note></tig></langSet></termEntry>

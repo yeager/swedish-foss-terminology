@@ -8419,7 +8419,7 @@
   },
   {
     "source": "%1 photos found",
-    "target": "%1 bilder hittade",
+    "target": "%1 bilder hittades",
     "flag": "terminology",
     "note": "Konfidensgrad: 100.0%"
   },
@@ -8647,7 +8647,7 @@
   },
   {
     "source": "%1 videos found",
-    "target": "%1 videor hittade",
+    "target": "%1 videor hittades",
     "flag": "terminology",
     "note": "Konfidensgrad: 100.0%"
   },
