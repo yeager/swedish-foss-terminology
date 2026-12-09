@@ -224296,7 +224296,7 @@ Shift Left,Flytta åt vänster,0.6
 Shift Left Mouse,Skift vänster mus,1.0
 Shift Left [<<],Shift Vänster [<<],1.0
 Shift Pitch,Skifta tonhöjd,1.0
-Shift Register width,Skiftregisterbredd,1.0
+Shift Register width,Skiftregistrets bredd,1.0
 Shift Right,Flytta åt höger,0.6
 Shift Right [>>],Shift Höger [>>],1.0
 Shift S_tart,Skifta s_tart,1.0
@@ -240364,7 +240364,7 @@ Sweep Sound Editor,Sweep ljudredigerare,1.0
 Sweep amount,Svepmängd,1.0
 Sweep direction,Svepriktning,1.0
 Sweep rate,Svephastighet,1.0
-Sweep rate shift amount,Svephastighets skiftmängd,1.0
+Sweep rate shift amount,Skiftmängd för svephastigheten,1.0
 Sweep rate shift amount:,Svephastighet skiftmängd:,1.0
 Sweep the floor,Sopa golvet,1.0
 Sweep time,Sveptid,1.0

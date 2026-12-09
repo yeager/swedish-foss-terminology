@@ -68,5 +68,45 @@
       "target": "Envelopåterhämtning",
       "note": "LMMS EnvelopeAndLfoParameters: återhämtningsfas."
     }
-  ]
+  ],
+  "batch_401_480": {
+    "global_corrections": [
+      {
+        "source": "Sweep rate shift amount",
+        "previous": "Svephastighets skiftmängd",
+        "canonical": "Skiftmängd för svephastigheten"
+      },
+      {
+        "source": "Shift Register width",
+        "previous": "Skiftregisterbredd",
+        "canonical": "Skiftregistrets bredd"
+      }
+    ],
+    "contextual_overrides": [
+      {
+        "source": "Analyse IN",
+        "context": "lmms::EqControls",
+        "target": "Analysera insignalen",
+        "reason": "EQ toggle for input signal."
+      },
+      {
+        "source": "Analyse OUT",
+        "context": "lmms::EqControls",
+        "target": "Analysera utsignalen",
+        "reason": "EQ toggle for output signal."
+      },
+      {
+        "source": "Amount",
+        "context": "lmms::FlangerControls",
+        "target": "LFO-djup",
+        "reason": "Flanger modulation depth controlled by the LFO amount."
+      },
+      {
+        "source": "Length of each step in sweep",
+        "context": "lmms::FreeBoyInstrument",
+        "target": "Längd på varje steg i volymsvepet",
+        "reason": "The shared control is the volume-sweep step length."
+      }
+    ]
+  }
 }

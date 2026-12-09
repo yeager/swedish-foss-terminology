@@ -188793,7 +188793,8 @@
     "source": "Amount",
     "target": "Mängd",
     "flag": "terminology",
-    "note": "Konfidensgrad: 90.9%, Domänvarianter: desktop, multimedia"
+    "note": "Konfidensgrad: 90.9%, Domänvarianter: desktop, multimedia",
+    "review_note": "LMMS FlangerControls: mängden LFO-styrd fördröjningsmodulering; svensk etikett ”LFO-djup”."
   },
   {
     "source": "Amount (EUR)",
@@ -190821,7 +190822,8 @@
     "source": "Analyse IN",
     "target": "Analysera IN",
     "flag": "terminology",
-    "note": "Konfidensgrad: 100.0%"
+    "note": "Konfidensgrad: 100.0%",
+    "review_note": "LMMS EqControls: visar/analyserar insignalen; i LMMS används ”Analysera insignalen”."
   },
   {
     "source": "Analyse MIDI messages through ALSA",
@@ -190839,7 +190841,8 @@
     "source": "Analyse OUT",
     "target": "Analysera UT",
     "flag": "terminology",
-    "note": "Konfidensgrad: 100.0%"
+    "note": "Konfidensgrad: 100.0%",
+    "review_note": "LMMS EqControls: visar/analyserar utsignalen; i LMMS används ”Analysera utsignalen”."
   },
   {
     "source": "Analyse X-ray Fluorescence data",
@@ -1340492,7 +1340495,7 @@
   },
   {
     "source": "Shift Register width",
-    "target": "Skiftregisterbredd",
+    "target": "Skiftregistrets bredd",
     "flag": "terminology",
     "note": "Konfidensgrad: 100.0%"
   },
@@ -1436654,7 +1436657,7 @@
   },
   {
     "source": "Sweep rate shift amount",
-    "target": "Svephastighets skiftmängd",
+    "target": "Skiftmängd för svephastigheten",
     "flag": "terminology",
     "note": "Konfidensgrad: 100.0%"
   },
