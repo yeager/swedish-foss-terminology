@@ -19,7 +19,7 @@ fullständiga källan; TBX-exporten innehåller 325 966 XML-kompatibla poster.
 Två poster med XML-förbjudna kontrolltecken redovisas separat i
 `swedish-foss.excluded.json`, så att data aldrig tyst ändras för att passa ett
 format. Kontrollskript och CI jämför exporternas text, översättning och
-konfidens innan ändringar publiceras. Senaste verifierade korrigering: [LMMS-termen för pluginbläddraren](RELEASE_NOTES_2026.12.09.md). Tidigare: [rättade plugin-termer](RELEASE_NOTES_2026.12.08.md), [kalkylatortermer och synkroniserade exporter](RELEASE_NOTES_2026.12.07.md) och [`Dominica` skiljs från Dominikanska republiken](RELEASE_NOTES_2026.11.28.md).
+konfidens innan ändringar publiceras. Senaste verifierade korrigering: [LMMS-termen för bläddraren för insticksmoduler](RELEASE_NOTES_2026.12.09.md). Tidigare: [rättade plugin-termer](RELEASE_NOTES_2026.12.08.md), [kalkylatortermer och synkroniserade exporter](RELEASE_NOTES_2026.12.07.md) och [`Dominica` skiljs från Dominikanska republiken](RELEASE_NOTES_2026.11.28.md).
 
 ### Kärnfunktioner
 
