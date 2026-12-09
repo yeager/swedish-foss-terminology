@@ -320538,7 +320538,7 @@
   },
   {
     "source": "Channel 1 coarse detune",
-    "target": "Kanal 1 grovurstämning",
+    "target": "Grov tonhöjdsförskjutning för kanal 1",
     "flag": "terminology",
     "note": "Konfidensgrad: 100.0%"
   },
@@ -320562,21 +320562,22 @@
   },
   {
     "source": "Channel 1 envelope length",
-    "target": "Kanal 1 konturlängd",
+    "target": "Enveloplängd för kanal 1",
     "flag": "terminology",
     "note": "Konfidensgrad: 100.0%"
   },
   {
     "source": "Channel 1 envelope loop",
-    "target": "Kanal 1 kontur slinga",
+    "target": "Upprepa envelop för kanal 1",
     "flag": "terminology",
     "note": "Konfidensgrad: 100.0%"
   },
   {
     "source": "Channel 1 sweep amount",
-    "target": "Kanal 1 svepmängd",
+    "target": "Svepintensitet för kanal 1",
     "flag": "terminology",
-    "note": "Konfidensgrad: 100.0%"
+    "note": "Konfidensgrad: 100.0%",
+    "review_note": "LMMS NES-synt: mängden frekvensförskjutning vid svep på kanal 1."
   },
   {
     "source": "Channel 1 sweep enable",
@@ -320670,7 +320671,7 @@
   },
   {
     "source": "Channel 2 coarse detune",
-    "target": "Kanal 2 grov urstämning",
+    "target": "Grov tonhöjdsförskjutning för kanal 2",
     "flag": "terminology",
     "note": "Konfidensgrad: 100.0%"
   },
@@ -320694,21 +320695,22 @@
   },
   {
     "source": "Channel 2 envelope length",
-    "target": "Kanal 2 konturlängd",
+    "target": "Enveloplängd för kanal 2",
     "flag": "terminology",
     "note": "Konfidensgrad: 100.0%"
   },
   {
     "source": "Channel 2 envelope loop",
-    "target": "Kanal 2 kontur slinga",
+    "target": "Upprepa envelop för kanal 2",
     "flag": "terminology",
     "note": "Konfidensgrad: 100.0%"
   },
   {
     "source": "Channel 2 sweep amount",
-    "target": "Kanal 2 svepmängd",
+    "target": "Svepintensitet för kanal 2",
     "flag": "terminology",
-    "note": "Konfidensgrad: 100.0%"
+    "note": "Konfidensgrad: 100.0%",
+    "review_note": "LMMS NES-synt: mängden frekvensförskjutning vid svep på kanal 2."
   },
   {
     "source": "Channel 2 sweep enable",
@@ -320748,7 +320750,7 @@
   },
   {
     "source": "Channel 3 coarse detune",
-    "target": "Kanal 3 grov urstämning",
+    "target": "Grov tonhöjdsförskjutning för kanal 3",
     "flag": "terminology",
     "note": "Konfidensgrad: 100.0%"
   },
@@ -320796,13 +320798,13 @@
   },
   {
     "source": "Channel 4 envelope length",
-    "target": "Kanal 4 konturlängd",
+    "target": "Enveloplängd för kanal 4",
     "flag": "terminology",
     "note": "Konfidensgrad: 100.0%"
   },
   {
     "source": "Channel 4 envelope loop",
-    "target": "Kanal 4 kontur slinga",
+    "target": "Upprepa envelop för kanal 4",
     "flag": "terminology",
     "note": "Konfidensgrad: 100.0%"
   },
@@ -320820,7 +320822,7 @@
   },
   {
     "source": "Channel 4 noise frequency sweep",
-    "target": "Kanal 4 brusfrekvenssvep",
+    "target": "Brusfrekvenssvep för kanal 4",
     "flag": "terminology",
     "note": "Konfidensgrad: 100.0%"
   },
@@ -350748,7 +350750,7 @@
   },
   {
     "source": "Coarse detune",
-    "target": "Grovurstämning",
+    "target": "Grov tonhöjdsförskjutning",
     "flag": "terminology",
     "note": "Konfidensgrad: 100.0%"
   },
@@ -484968,7 +484970,7 @@
   },
   {
     "source": "Digital Moog saw wave",
-    "target": "Digital Moogsågtandsvåg",
+    "target": "Digital Moog-sågtandsvåg",
     "flag": "terminology",
     "note": "Konfidensgrad: 100.0%"
   },
@@ -501780,9 +501782,10 @@
   },
   {
     "source": "Distortion",
-    "target": "Förvrängning",
+    "target": "Distorsion",
     "flag": "terminology",
-    "note": "Konfidensgrad: 100.0%, Domänvarianter: multimedia"
+    "note": "Konfidensgrad: 100.0%, Domänvarianter: multimedia",
+    "review_note": "LMMS Organic-additivsynt: ljudeffekt som ger distorsion."
   },
   {
     "source": "Distortion Amount",
@@ -573157,7 +573160,7 @@
   },
   {
     "source": "Envelope",
-    "target": "Kuvert",
+    "target": "Envelop",
     "flag": "terminology",
     "note": "Konfidensgrad: 100.0%, Domänvarianter: kde, multimedia"
   },
@@ -573583,7 +573586,7 @@
   },
   {
     "source": "Envelope length",
-    "target": "Konturlängd",
+    "target": "Enveloplängd",
     "flag": "terminology",
     "note": "Konfidensgrad: 100.0%"
   },
@@ -948725,7 +948728,7 @@
   },
   {
     "source": "Moog saw wave",
-    "target": "Moog sågtandsvåg",
+    "target": "Moog-sågtandsvåg",
     "flag": "terminology",
     "note": "Konfidensgrad: 100.0%"
   },
@@ -1403435,7 +1403438,7 @@
   },
   {
     "source": "Square wave",
-    "target": "Fyrkantvåg",
+    "target": "Fyrkantsvåg",
     "flag": "terminology",
     "note": "Konfidensgrad: 100.0%"
   },
@@ -1436639,9 +1436642,10 @@
   },
   {
     "source": "Sweep amount",
-    "target": "Svepmängd",
+    "target": "Svepintensitet",
     "flag": "terminology",
-    "note": "Konfidensgrad: 100.0%"
+    "note": "Konfidensgrad: 100.0%",
+    "review_note": "LMMS NES-kanalens justering av frekvenssvepets omfattning. Svensk kontrollterm: svepintensitet."
   },
   {
     "source": "Sweep direction",
@@ -1767899,7 +1767903,7 @@
   },
   {
     "source": "envelope",
-    "target": "kuvert",
+    "target": "envelop",
     "flag": "terminology",
     "note": "Konfidensgrad: 100.0%"
   },

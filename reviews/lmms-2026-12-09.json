@@ -367,6 +367,132 @@
       "previous": "Osc. 3 synk omvänd",
       "canonical": "Omvänd synkronisering, osc. 3",
       "reason": "Korrigerat efter radgranskning av LMMS Monstro-kontroller."
+    },
+    {
+      "source": "Coarse detune",
+      "previous": "Grovurstämning",
+      "canonical": "Grov tonhöjdsförskjutning",
+      "reason": "Korrigerat efter radgranskning av LMMS NES-/ljudsyntes-kontext."
+    },
+    {
+      "source": "Channel 1 coarse detune",
+      "previous": "Kanal 1 grovurstämning",
+      "canonical": "Grov tonhöjdsförskjutning för kanal 1",
+      "reason": "Korrigerat efter radgranskning av LMMS NES-/ljudsyntes-kontext."
+    },
+    {
+      "source": "Channel 2 coarse detune",
+      "previous": "Kanal 2 grov urstämning",
+      "canonical": "Grov tonhöjdsförskjutning för kanal 2",
+      "reason": "Korrigerat efter radgranskning av LMMS NES-/ljudsyntes-kontext."
+    },
+    {
+      "source": "Channel 3 coarse detune",
+      "previous": "Kanal 3 grov urstämning",
+      "canonical": "Grov tonhöjdsförskjutning för kanal 3",
+      "reason": "Korrigerat efter radgranskning av LMMS NES-/ljudsyntes-kontext."
+    },
+    {
+      "source": "Envelope",
+      "previous": "Kuvert",
+      "canonical": "Envelop",
+      "reason": "Korrigerat efter radgranskning av LMMS NES-/ljudsyntes-kontext."
+    },
+    {
+      "source": "envelope",
+      "previous": "kuvert",
+      "canonical": "envelop",
+      "reason": "Korrigerat efter radgranskning av LMMS NES-/ljudsyntes-kontext."
+    },
+    {
+      "source": "Envelope length",
+      "previous": "Konturlängd",
+      "canonical": "Enveloplängd",
+      "reason": "Korrigerat efter radgranskning av LMMS NES-/ljudsyntes-kontext."
+    },
+    {
+      "source": "Channel 1 envelope length",
+      "previous": "Kanal 1 konturlängd",
+      "canonical": "Enveloplängd för kanal 1",
+      "reason": "Korrigerat efter radgranskning av LMMS NES-/ljudsyntes-kontext."
+    },
+    {
+      "source": "Channel 2 envelope length",
+      "previous": "Kanal 2 konturlängd",
+      "canonical": "Enveloplängd för kanal 2",
+      "reason": "Korrigerat efter radgranskning av LMMS NES-/ljudsyntes-kontext."
+    },
+    {
+      "source": "Channel 4 envelope length",
+      "previous": "Kanal 4 konturlängd",
+      "canonical": "Enveloplängd för kanal 4",
+      "reason": "Korrigerat efter radgranskning av LMMS NES-/ljudsyntes-kontext."
+    },
+    {
+      "source": "Channel 1 envelope loop",
+      "previous": "Kanal 1 kontur slinga",
+      "canonical": "Upprepa envelop för kanal 1",
+      "reason": "Korrigerat efter radgranskning av LMMS NES-/ljudsyntes-kontext."
+    },
+    {
+      "source": "Channel 2 envelope loop",
+      "previous": "Kanal 2 kontur slinga",
+      "canonical": "Upprepa envelop för kanal 2",
+      "reason": "Korrigerat efter radgranskning av LMMS NES-/ljudsyntes-kontext."
+    },
+    {
+      "source": "Channel 4 envelope loop",
+      "previous": "Kanal 4 kontur slinga",
+      "canonical": "Upprepa envelop för kanal 4",
+      "reason": "Korrigerat efter radgranskning av LMMS NES-/ljudsyntes-kontext."
+    },
+    {
+      "source": "Sweep amount",
+      "previous": "Svepmängd",
+      "canonical": "Svepintensitet",
+      "reason": "Korrigerat efter radgranskning av LMMS NES-/ljudsyntes-kontext."
+    },
+    {
+      "source": "Channel 1 sweep amount",
+      "previous": "Kanal 1 svepmängd",
+      "canonical": "Svepintensitet för kanal 1",
+      "reason": "Korrigerat efter radgranskning av LMMS NES-/ljudsyntes-kontext."
+    },
+    {
+      "source": "Channel 2 sweep amount",
+      "previous": "Kanal 2 svepmängd",
+      "canonical": "Svepintensitet för kanal 2",
+      "reason": "Korrigerat efter radgranskning av LMMS NES-/ljudsyntes-kontext."
+    },
+    {
+      "source": "Square wave",
+      "previous": "Fyrkantvåg",
+      "canonical": "Fyrkantsvåg",
+      "reason": "Korrigerat efter radgranskning av LMMS NES-/ljudsyntes-kontext."
+    },
+    {
+      "source": "Moog saw wave",
+      "previous": "Moog sågtandsvåg",
+      "canonical": "Moog-sågtandsvåg",
+      "reason": "Korrigerat efter radgranskning av LMMS NES-/ljudsyntes-kontext."
+    },
+    {
+      "source": "Digital Moog saw wave",
+      "previous": "Digital Moogsågtandsvåg",
+      "canonical": "Digital Moog-sågtandsvåg",
+      "reason": "Korrigerat efter radgranskning av LMMS NES-/ljudsyntes-kontext."
+    },
+    {
+      "source": "Distortion",
+      "previous": "Förvrängning",
+      "canonical": "Distorsion",
+      "reason": "Korrigerat efter radgranskning av LMMS NES-/ljudsyntes-kontext."
+    },
+    {
+      "source": "Channel 4 noise frequency sweep",
+      "previous": "Kanal 4 brusfrekvenssvep",
+      "canonical": "Brusfrekvenssvep för kanal 4",
+      "reason": "Korrigerat efter radgranskning av LMMS NES-/ljudsyntes-kontext."
     }
   ],
   "contextual_overrides": [
@@ -477,6 +603,22 @@
     {
       "source": "Osc 3 Sync reverse",
       "note": "Monstro reverse sync inverterar fasen vid synkhändelser; etiketten avser omvänd synkronisering."
+    },
+    {
+      "source": "Sweep amount",
+      "note": "LMMS NES-kanalens justering av frekvenssvepets omfattning. Svensk kontrollterm: svepintensitet."
+    },
+    {
+      "source": "Channel 1 sweep amount",
+      "note": "LMMS NES-synt: mängden frekvensförskjutning vid svep på kanal 1."
+    },
+    {
+      "source": "Channel 2 sweep amount",
+      "note": "LMMS NES-synt: mängden frekvensförskjutning vid svep på kanal 2."
+    },
+    {
+      "source": "Distortion",
+      "note": "LMMS Organic-additivsynt: ljudeffekt som ger distorsion."
     }
   ],
   "batch_401_480": {

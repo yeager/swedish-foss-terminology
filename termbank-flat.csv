@@ -53780,13 +53780,13 @@ Channel / Service,Kanal / tjänst,1.0
 Channel / Zone Assignment,Kanal / Zontilldelning,1.0
 Channel 0: summary,Kanal 0: sammandrag,1.0
 Channel 1,Kanal 1,1.0
-Channel 1 coarse detune,Kanal 1 grovurstämning,1.0
+Channel 1 coarse detune,Grov tonhöjdsförskjutning för kanal 1,1.0
 Channel 1 duty cycle,Kanal 1 arbetscykel,1.0
 Channel 1 enable,Kanal 1 aktiv,1.0
 Channel 1 envelope enable,Kanal 1 kontur aktiv,1.0
-Channel 1 envelope length,Kanal 1 konturlängd,1.0
-Channel 1 envelope loop,Kanal 1 kontur slinga,1.0
-Channel 1 sweep amount,Kanal 1 svepmängd,1.0
+Channel 1 envelope length,Enveloplängd för kanal 1,1.0
+Channel 1 envelope loop,Upprepa envelop för kanal 1,1.0
+Channel 1 sweep amount,Svepintensitet för kanal 1,1.0
 Channel 1 sweep enable,Kanal 1 svep aktiv,1.0
 Channel 1 sweep rate,Kanal 1 svephastighet,1.0
 Channel 1 to SO1 (Right),Kanal 1 till SO1 (Höger),1.0
@@ -53802,20 +53802,20 @@ Channel 15,Kanal 15,1.0
 Channel 16,Kanal 16,1.0
 Channel 1:,Kanal 1:,1.0
 Channel 1: left,Kanal 1: vänster,1.0
-Channel 2 coarse detune,Kanal 2 grov urstämning,1.0
+Channel 2 coarse detune,Grov tonhöjdsförskjutning för kanal 2,1.0
 Channel 2 duty cycle,Kanal 2 arbetscykel,1.0
 Channel 2 enable,Kanal 2 aktiv,1.0
 Channel 2 envelope enable,Kanal 2 kontur aktiv,1.0
-Channel 2 envelope length,Kanal 2 konturlängd,1.0
-Channel 2 envelope loop,Kanal 2 kontur slinga,1.0
-Channel 2 sweep amount,Kanal 2 svepmängd,1.0
+Channel 2 envelope length,Enveloplängd för kanal 2,1.0
+Channel 2 envelope loop,Upprepa envelop för kanal 2,1.0
+Channel 2 sweep amount,Svepintensitet för kanal 2,1.0
 Channel 2 sweep enable,Kanal 2 svep aktiv,1.0
 Channel 2 sweep rate,Kanal 2 svephastighet,1.0
 Channel 2 to SO1 (Right),Kanal 2 till SO1 (höger),1.0
 Channel 2 to SO2 (Left),Kanal 2 till SO2 (vänster),1.0
 Channel 2 volume,Kanal 2 volym,1.0
 Channel 2: right,Kanal 2: höger,1.0
-Channel 3 coarse detune,Kanal 3 grov urstämning,1.0
+Channel 3 coarse detune,Grov tonhöjdsförskjutning för kanal 3,1.0
 Channel 3 enable,Kanal 3 aktiv,1.0
 Channel 3 to SO1 (Right),Kanal 3 till SO1 (höger),1.0
 Channel 3 to SO2 (Left),Kanal 3 till SO2 (vänster),1.0
@@ -53823,11 +53823,11 @@ Channel 3 volume,Kanal 3 volym,1.0
 Channel 3: top,Kanal 3: övre,1.0
 Channel 4 enable,Kanal 4 aktiv,1.0
 Channel 4 envelope enable,Kanal 4 kontur aktiv,1.0
-Channel 4 envelope length,Kanal 4 konturlängd,1.0
-Channel 4 envelope loop,Kanal 4 kontur slinga,1.0
+Channel 4 envelope length,Enveloplängd för kanal 4,1.0
+Channel 4 envelope loop,Upprepa envelop för kanal 4,1.0
 Channel 4 frequency mode,Kanal 4 frekvensläge,1.0
 Channel 4 noise frequency,Kanal 4 brusfrekvens,1.0
-Channel 4 noise frequency sweep,Kanal 4 brusfrekvenssvep,1.0
+Channel 4 noise frequency sweep,Brusfrekvenssvep för kanal 4,1.0
 Channel 4 noise mode,Kanal 4 brusläge,1.0
 Channel 4 quantize,Kanal 4 kvantisering,1.0
 Channel 4 to SO1 (Right),Kanal 4 till SO1 (höger),1.0
@@ -58821,7 +58821,7 @@ Coalsack Nebula,Kolsäcken,0.5
 Coarray declaration at %C,Co-vektordeklaration vid %C,1.0
 Coarrays are not interoperable,Co-vektorer är inte interoperabla,1.0
 Coarse,Grov,1.0
-Coarse detune,Grovurstämning,1.0
+Coarse detune,Grov tonhöjdsförskjutning,1.0
 Coarse mode:,Grovt läge:,1.0
 Coarse resolution,Grov upplösning,1.0
 Coarse:,Grov:,1.0
@@ -81258,7 +81258,7 @@ Digital Input Source,Källa för digital inmatning,1.0
 Digital Microphone,Digital mikrofon,1.0
 Digital Microphone 1,Digital mikrofon 1,1.0
 Digital Microphone 2,Digital mikrofon 2,1.0
-Digital Moog saw wave,Digital Moogsågtandsvåg,1.0
+Digital Moog saw wave,Digital Moog-sågtandsvåg,1.0
 Digital Object Identifier,Digital objektidentifierare,1.0
 Digital Painting,Digital målning,1.0
 Digital Playback Source,Källa för digital uppspelning,1.0
@@ -84064,7 +84064,7 @@ Distort mode,Förvrängningsläge,1.0
 Distorted Faces.,Förvrängda ansikten.,1.0
 Distorted Noise,Förvrängt brus,1.0
 Distorted Noise Texture panels.,Distorted Noise Texture-paneler.,1.0
-Distortion,Förvrängning,1.0
+Distortion,Distorsion,1.0
 Distortion Amount,Förvrängning mängd,1.0
 Distortion Guitar,Distad elgitarr,0.5
 Distortion Method,Distorsionsmetod,1.0
@@ -95972,7 +95972,7 @@ Env mod amount,Knt mod-mängd,1.0
 Env pre-delay,Knt förfördröjning,1.0
 Env release,Knt avklingning,1.0
 Env sustain,Knt håll,1.0
-Envelope,Kuvert,1.0
+Envelope,Envelop,1.0
 Envelope #10,Kuvert #10,1.0
 Envelope #11,Kuvert #11,1.0
 Envelope #12,Kuvert #12,1.0
@@ -96043,7 +96043,7 @@ Envelope You4,Kuvert You4,1.0
 Envelope You4 Long Edge,Kuvert You4 Lång kant,1.0
 Envelope bone display.,Display för kuvertben.,1.0
 Envelope deformation,Konvolutdeformation,1.0
-Envelope length,Konturlängd,1.0
+Envelope length,Enveloplängd,1.0
 Envelope length:,Konturlängd:,1.0
 Envelope res.,Konturuppl.,1.0
 Envelope scaling example.,Exempel på skalning av kuvert.,1.0
@@ -158818,7 +158818,7 @@ Moodle integration,Moodle-integrering,1.0
 Moodle login,Moodle-inloggning,1.0
 Moodle password,Moodle-lösenord,1.0
 Moods,Humör,0.5
-Moog saw wave,Moog sågtandsvåg,1.0
+Moog saw wave,Moog-sågtandsvåg,1.0
 Moog wave,Moog-våg,1.0
 Moog-like saw wave,Moogliknande sågtandsvåg,1.0
 Moog-saw wave,Moog-sågtandsvåg,1.0
@@ -234807,7 +234807,7 @@ Square root of x,Kvadratroten av x,1.0
 Square size (px):,Kvadratstorlek (px):,1.0
 Square thumbnails,Kvadratiska miniatyrer,1.0
 Square unfilled,Ej fylld kvadrat,1.0
-Square wave,Fyrkantvåg,1.0
+Square wave,Fyrkantsvåg,1.0
 Square with inner dot,Fyrkant med prick inuti,1.0
 Square yellow/white,Kvadratisk gult/vitt,1.0
 "Square, Rounded","Kvadrat, rundad",1.0
@@ -240361,7 +240361,7 @@ Sweep Depth,Svepdjup,1.0
 Sweep Panorama,Panoramasvep,1.0
 Sweep Rate,Svepfrekvens,1.0
 Sweep Sound Editor,Sweep ljudredigerare,1.0
-Sweep amount,Svepmängd,1.0
+Sweep amount,Svepintensitet,1.0
 Sweep direction,Svepriktning,1.0
 Sweep rate,Svephastighet,1.0
 Sweep rate shift amount,Skiftmängd för svephastigheten,1.0
@@ -295757,7 +295757,7 @@ enumeration,uppräkning,1.0
 enumeration list is empty,uppräkningslistan är tom,1.0
 enumeration range differs,uppräkningsintervallen skiljer,1.0
 enumerator,uppräknare,1.0
-envelope,kuvert,1.0
+envelope,envelop,1.0
 envelope-from address is missing,kuvert-från-adress saknas,1.0
 envelope2,kuvert2,1.0
 envelope3,kuvert3,1.0
