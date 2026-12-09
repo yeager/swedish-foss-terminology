@@ -1,28 +1,72 @@
 {
+  "project": "LMMS",
   "date": "2026-12-09",
-  "source": "4-oscillator modulatable wavetable synth",
-  "old_canonical": "4-oscillators modulerbar vågtabellssynth",
-  "new_canonical": "Modulerbar vågtabellssynt med fyra oscillatorer",
-  "confidence": 1.0,
-  "reason": "Line-by-line Transifex review of LMMS resource row 177 found the existing termbank entry grammatically awkward and less natural than the context-reviewed target. The target retains the established Swedish technical term vågtabellssynt.",
-  "evidence": {
-    "transifex_id": "o:lmms:p:lmms:r:lmms:s:82ad9b87f676baf3f2dfa4e4502573d9:l:sv",
-    "source_context": "PluginBrowser",
-    "manual_review": "2026-12-09"
-  },
+  "global_corrections": [
+    {
+      "source": "DC Offset Removal",
+      "previous": "DC-kompensering",
+      "canonical": "Ta bort DC-förskjutning",
+      "reason": "Åtgärdsetiketten uttrycker att en DC-förskjutning tas bort."
+    },
+    {
+      "source": "Filter 1 type",
+      "previous": "Filter 1 typ",
+      "canonical": "Filtertyp 1",
+      "reason": "Svensk ordföljd: huvudordet filtertyp följs av numret."
+    },
+    {
+      "source": "Filter 2 type",
+      "previous": "Filter 2 typ",
+      "canonical": "Filtertyp 2",
+      "reason": "Svensk ordföljd: huvudordet filtertyp följs av numret."
+    },
+    {
+      "source": "Band-pass czpg",
+      "previous": "Banspass czpg",
+      "canonical": "Bandpass czpg",
+      "reason": "Rättar stavfelet Banspass; algoritmbeteckningen czpg bevaras."
+    }
+  ],
   "contextual_overrides": [
     {
-      "source": "Sample length",
-      "target": "Vågformens längd",
-      "context": "lmms::BitInvader",
-      "reason": "The LMMS BitInvader control sets the number of points in the generated waveform; the general canonical “Ljudfilens längd” applies to audio-file duration and is not appropriate in this context.",
-      "evidence": {
-        "transifex_id": "o:lmms:p:lmms:r:lmms:s:bcc63f799f07096907708ab69c4bcee3:l:sv",
-        "source_occurrence": "../../plugins/BitInvader/BitInvader.cpp:137",
-        "manual": "https://docs.lmms.io/user-manual/instruments/bitinvader",
-        "manual_excerpt": "The Length knob sets the sample length of the waveform in a range from 8 to 128.",
-        "review_date": "2026-12-09"
-      }
+      "source": "Mix",
+      "target": "Mix",
+      "note": "LMMS DualFilter-ratt: substantiv för blandningsbalans, inte uppmaningen Mixa."
+    },
+    {
+      "source": "Notch",
+      "target": "Bandspärr",
+      "note": "LMMS filtertyp som dämpar ett smalt frekvensband."
+    },
+    {
+      "source": "Vocal Formant",
+      "target": "Vokalformant",
+      "note": "LMMS DualFilter-typ."
+    },
+    {
+      "source": "Tripole",
+      "target": "Tripole",
+      "note": "LMMS DualFilter-typens etikett; behåll egennamnet."
+    },
+    {
+      "source": "Wet/Dry mix",
+      "target": "Effekt-/direktsignalmix",
+      "note": "LMMS-effekt: blandning av bearbetad och direkt signal."
+    },
+    {
+      "source": "Env attack",
+      "target": "Envelopattack",
+      "note": "LMMS EnvelopeAndLfoParameters: attackfas."
+    },
+    {
+      "source": "Env decay",
+      "target": "Envelopavklingning",
+      "note": "LMMS EnvelopeAndLfoParameters: avklingningsfas."
+    },
+    {
+      "source": "Env release",
+      "target": "Envelopåterhämtning",
+      "note": "LMMS EnvelopeAndLfoParameters: återhämtningsfas."
     }
   ]
 }

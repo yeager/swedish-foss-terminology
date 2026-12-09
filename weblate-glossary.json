@@ -243847,7 +243847,7 @@
   },
   {
     "source": "Band-pass czpg",
-    "target": "Banspass czpg",
+    "target": "Bandpass czpg",
     "flag": "terminology",
     "note": "Konfidensgrad: 100.0%"
   },
@@ -434499,7 +434499,7 @@
   },
   {
     "source": "DC Offset Removal",
-    "target": "DC-kompensering",
+    "target": "Ta bort DC-förskjutning",
     "flag": "terminology",
     "note": "Konfidensgrad: 100.0%"
   },
@@ -635111,7 +635111,7 @@
   },
   {
     "source": "Filter 1 type",
-    "target": "Filter 1 typ",
+    "target": "Filtertyp 1",
     "flag": "terminology",
     "note": "Konfidensgrad: 100.0%"
   },
@@ -635123,7 +635123,7 @@
   },
   {
     "source": "Filter 2 type",
-    "target": "Filter 2 typ",
+    "target": "Filtertyp 2",
     "flag": "terminology",
     "note": "Konfidensgrad: 100.0%"
   },

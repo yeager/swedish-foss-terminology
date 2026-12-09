@@ -40935,7 +40935,7 @@ Band name,Bandnamn,1.0
 Band number,Band nummer,1.0
 Band rendering,Rendering av band,1.0
 Band-pass csg,Bandpass csg,1.0
-Band-pass czpg,Banspass czpg,1.0
+Band-pass czpg,Bandpass czpg,1.0
 Band-pass filter,Bandpassfilter,1.0
 Band-stop filter,Bandstoppfilter,1.0
 Band/Artist logotype,Band-/artistlogotyp,1.0
@@ -72838,7 +72838,7 @@ DBus error: %s,DBus-fel: %s,1.0
 DBus name lost,DBus-namn förlorat,1.0
 DBus service name,DBus-tjänstenamn,1.0
 DBus unavailable,DBus ej tillgängligt,1.0
-DC Offset Removal,DC-kompensering,1.0
+DC Offset Removal,Ta bort DC-förskjutning,1.0
 DC Offset Remover,Ta bort DC-förskjutning,1.0
 DCAY,SÄNK,1.0
 DCB or FCoE setup failed,DCB eller FCoE-inställning misslyckades,1.0
@@ -106370,9 +106370,9 @@ Filter ... (%1),Filtrera... (%1),1.0
 Filter .blend files,Filtrera .blend-filer,1.0
 Filter / Search,Filtrera / sök,1.0
 Filter 1 enabled,Filter 1 aktiverat,1.0
-Filter 1 type,Filter 1 typ,1.0
+Filter 1 type,Filtertyp 1,1.0
 Filter 2 enabled,Filter 2 aktiverat,1.0
-Filter 2 type,Filter 2 typ,1.0
+Filter 2 type,Filtertyp 2,1.0
 Filter 3D symbols…,Filtrera 3D-symboler…,1.0
 Filter 3rd party cookies,Filtrera 3:e-partskakor,1.0
 Filter <%s> not found,Filter <%s> hittades inte,1.0
