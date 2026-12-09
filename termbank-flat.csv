@@ -34713,12 +34713,12 @@ Arp's Galaxy,Arps galax,1.0
 ArpWatch Database Path,ArpWatch databasväg,1.0
 Arpeggio (Off/On),Arpeggio (av/på),1.0
 Arpeggio direction,Arpeggio-riktning,1.0
-Arpeggio gate,Notlängd för arpeggio,1.0
+Arpeggio gate,Arpeggiogrind,1.0
 Arpeggio gate:,Arpeggiogate:,1.0
 Arpeggio mode,Arpeggio-typ,1.0
 Arpeggio range,Arpeggio-omfång,1.0
 Arpeggio range:,Arpeggio-omfång:,1.0
-Arpeggio time,Tid mellan arpeggionoter,1.0
+Arpeggio time,Arpeggio-tid,1.0
 Arpeggio time:,Arpeggio-tid:,1.0
 Arpeggio type,Arpeggio-typ,1.0
 Arpeggios will cross staffs,Arpeggios kommer att korsa notsystem,1.0
@@ -41306,7 +41306,7 @@ Base type to define modifiers,Bastyp för att definiera modifierare,1.0
 Base unit:,Basenhet:,1.0
 Base url,Grundadress,1.0
 Base value,Basvärde,1.0
-Base velocity,Bas-velocitet,1.0
+Base velocity,Grundanslagsstyrka,1.0
 Base views,Utsikt över basen,1.0
 Base volume,Basvolym,1.0
 Base vs Generic views,Bas vs generiska vyer,1.0
@@ -108182,7 +108182,7 @@ Fixed geometries,Lagade geometrier,1.0
 Fixed height,Fast höjd,1.0
 Fixed height:,Fast höjd:,1.0
 Fixed icon _size (pixels):,Låst ikon_storlek,1.0
-Fixed input velocity,Fast ingångsvelocitet,1.0
+Fixed input velocity,Fast anslagsstyrka för inkommande noter,1.0
 Fixed legend angle,Fixerad förklaringsvinkel,1.0
 Fixed length segment,Segment med fast längd,1.0
 Fixed limit exceeded,Fast gräns överstigen,1.0
@@ -108194,8 +108194,8 @@ Fixed moving categories between projects.,Fasta flyttkategorier mellan projekt.,
 Fixed notifications rendering in Gmail.,Fixade aviseringar i Gmail.,1.0
 Fixed number of rows,Låst antal rader,1.0
 Fixed occasional crash in :ref:`rss`.,Fixat sporadiska krascher i :ref:`rss`.,1.0
-Fixed output note,Fast utgångsnot,1.0
-Fixed output velocity,Fast utgångsvelocitet,1.0
+Fixed output note,Fast utgående MIDI-ton,1.0
+Fixed output velocity,Fast anslagsstyrka för utgående noter,1.0
 Fixed plurals,Fixade pluralformer,1.0
 Fixed potential crash in reports.,Fixat potentiellt krasch i rapporter.,1.0
 Fixed publishing package to PyPI.,Fixat publiceringspaket till PyPI.,1.0
@@ -130601,7 +130601,7 @@ Input channel name.,Namn på ingångskanal.,1.0
 Input color is invalid,Färgen är ogiltig som indata,1.0
 Input color space settings,Inställningar för färgrymd för inmatning,1.0
 "Input configuration, including keymaps","Konfiguration av inmatning, inklusive keymaps",1.0
-Input controller,Ingångsregulator,1.0
+Input controller,Ingångskontroll,1.0
 Input coordinate system is NULL,Inmatat koordinatsystem är NULL,1.0
 Input coordinates,Koordinater för inmatning,1.0
 Input coordinates to reproject,Inmatningskoordinater för att omprojektera,1.0
@@ -136672,7 +136672,7 @@ JACK audio output,JACK-ljudutmatning,1.0
 JACK client name,JACK klientnamn,1.0
 JACK client restarted,JACK-klienten omstartad,1.0
 JACK diagnostic tool,Diagnostikverktyg för JACK,1.0
-JACK server down,JACK-server nerstängd,1.0
+JACK server down,JACK-servern körs inte,1.0
 JAD document,JAD-dokument,1.0
 JAMMA SETTINGS,JAMMA-INSTÄLLNINGAR,1.0
 JASC or RIFF Palette (*.pal),JASC- eller RIFF-palett (*.pal),1.0
@@ -149556,8 +149556,8 @@ MIDI Instrument Name,MIDI-instrumentets namn,1.0
 MIDI Instrument:,MIDI-instrument:,1.0
 MIDI OUTPUT,MIDI-UTGÅNG,1.0
 MIDI Sequencer,MIDI-sekvenserare,1.0
-MIDI Time Signature Denominator,MIDI-taktartsangivelse nämnare,1.0
-MIDI Time Signature Numerator,MIDI-taktartsangivelse täljare,1.0
+MIDI Time Signature Denominator,MIDI-taktartens nämnare,1.0
+MIDI Time Signature Numerator,MIDI-taktartens täljare,1.0
 MIDI Track Selection,Val av MIDI-spår,1.0
 MIDI VELOCITY,MIDI-VELOCITET,1.0
 MIDI Virtual Keyboard,Virtuell MIDI-keyboard,1.0
@@ -178635,29 +178635,29 @@ Osc %1 volume:,Osc %1 volym:,1.0
 Osc %1 wave shape,Osc %1 vågform,1.0
 Osc %1 waveform,Osc. %1 vågform,1.0
 Osc %1 waveform:,Osc. %1 vågform:,1.0
-Osc 1 coarse detune,Osc. 1 grovurstämning,1.0
-Osc 1 fine detune left,Osc. 1 finurstämning vänster,1.0
-Osc 1 fine detune right,Osc. 1 finurstämning höger,1.0
+Osc 1 coarse detune,Osc. 1 grov tonhöjdsförskjutning,1.0
+Osc 1 fine detune left,"Osc. 1 fin tonhöjdsförskjutning, vänster",1.0
+Osc 1 fine detune right,"Osc. 1 fin tonhöjdsförskjutning, höger",1.0
 Osc 1 panning,Osc 1 panorering,1.0
 Osc 1 pulse width,Osc. 1 pulsbredd,1.0
-Osc 1 stereo phase offset,Osc. 1 stereofasposition,1.0
+Osc 1 stereo phase offset,Osc. 1 stereofasförskjutning,1.0
 Osc 1 volume,Osc. 1 volym,1.0
-Osc 2 coarse detune,Osc. 2 grovurstämning,1.0
-Osc 2 fine detune left,Osc. 2 finurstämning vänster,1.0
-Osc 2 fine detune right,Osc. 2 finurstämning höger,1.0
+Osc 2 coarse detune,Osc. 2 grov tonhöjdsförskjutning,1.0
+Osc 2 fine detune left,"Osc. 2 fin tonhöjdsförskjutning, vänster",1.0
+Osc 2 fine detune right,"Osc. 2 fin tonhöjdsförskjutning, höger",1.0
 Osc 2 panning,Osc 2 panorering,1.0
-Osc 2 stereo phase offset,Osc. 2 stereofasposition,1.0
-Osc 2 sync hard,Osc. 2 synk hård,1.0
-Osc 2 sync reverse,Osc. 2 synk omvänd,1.0
+Osc 2 stereo phase offset,Osc. 2 stereofasförskjutning,1.0
+Osc 2 sync hard,"Hård synkronisering, osc. 2",1.0
+Osc 2 sync reverse,"Omvänd synkronisering, osc. 2",1.0
 Osc 2 volume,Osc. 2 volym,1.0
 Osc 2 waveform,Osc. 2 vågform,1.0
 Osc 2+3 modulation,Osc. 2+3-modulering,1.0
-Osc 3 Stereo phase offset,Osc. 3 stereofastposition,1.0
+Osc 3 Stereo phase offset,Osc. 3 stereofasförskjutning,1.0
 Osc 3 Sync reverse,Osc. 3 synk omvänd,1.0
-Osc 3 coarse detune,Osc. 3 grovurstämning,1.0
+Osc 3 coarse detune,Osc. 3 grov tonhöjdsförskjutning,1.0
 Osc 3 panning,Osc 3 panorering,1.0
-Osc 3 sub-oscillator mix,Osc. 3 underoscillatormix,1.0
-Osc 3 sync hard,Osc. 3 synk hård,1.0
+Osc 3 sub-oscillator mix,Osc. 3 suboscillatorblandning,1.0
+Osc 3 sync hard,"Hård synkronisering, osc. 3",1.0
 Osc 3 volume,Osc. 3 volym,1.0
 Osc 3 waveform 1,Osc. 3 vågform 1,1.0
 Osc 3 waveform 2,Osc. 3 vågform 2,1.0
@@ -179333,7 +179333,7 @@ Output Items,Menyval,1.0
 Output Layer Attribute,Attribut för utdatalager,1.0
 Output Level Adjustment,Utmatningsnivåjustering,1.0
 Output Levels,Utmatningsnivåer,1.0
-Output MIDI program,Utgång MIDI-program,1.0
+Output MIDI program,Utgående MIDI-program,1.0
 Output Mode,Utmatningsläge,1.0
 Output Modify,Ändra utdata,1.0
 Output Name,Namn på utdata,0.75
@@ -179416,7 +179416,7 @@ Output comments.,Mata ut kommentarer.,1.0
 Output configuration,Konfiguration av utmatning,1.0
 Output content selection:,Val av utdata:,1.0
 Output control:,Utmatningskontroll:,0.333
-Output controller,Utgångskontroller,1.0
+Output controller,Utgångskontroll,1.0
 Output coordinate system,Koordinatsystem i utdata,1.0
 Output cross reference table,Skapa korsreferenstabell,1.0
 Output csv file,Utmatning csv-fil,1.0
@@ -219280,7 +219280,7 @@ Selected item: {},Valt objekt: {},1.0
 Selected items,Markerade objekt,1.0
 Selected items have been proceeded:,Valda artiklar har fortsatt:,1.0
 Selected items only,Endast utvalda artiklar,1.0
-Selected keyboard mapping,Vald keyboardskartläggning,1.0
+Selected keyboard mapping,Vald tangentbordslayout,1.0
 Selected keymap slot,Vald tangentbindning,1.0
 Selected keys only,Endast valda tangenter,1.0
 Selected language,Valda språk,1.0
@@ -223351,7 +223351,7 @@ Setup for Hair Particles,Uppställning för hårpartiklar,1.0
 Setup for georectification,Inställning för georektifiering,1.0
 Setup for r.li modules,Inställning för r.li-moduler,1.0
 Setup image cache,Starta upp bild-cache,1.0
-Setup incomplete,Installation ofullständig,1.0
+Setup incomplete,Ofullständig konfiguration,1.0
 Setup interface,Inställningsgränssnitt,1.0
 Setup is possible.,Konfiguration är möjlig.,1.0
 Setup is required,Konfiguration krävs,1.0
@@ -256179,7 +256179,7 @@ Tubas,Tubas provins,1.0
 Tube,Tub,0.6
 Tube projection,Rörprojektion,1.0
 Tubular Bells,Rörklockor,1.0
-Tubular bells,Tubklockor,1.0
+Tubular bells,Rörklockor,1.0
 Tucana,Tukanen,1.0
 Tucana Dwarf Galaxy,Dvärggalaxen i Tukanen,1.0
 Tue,Tis,0.688
@@ -256218,7 +256218,7 @@ Tune mode,Tune-läge,1.0
 Tune musical instruments,Stäm musikinstrument,1.0
 Tune your Guitar,Stäm din gitarr,1.0
 Tune:,Justera:,1.0
-Tuned bar,Stämt stycke,1.0
+Tuned bar,Stämd stav,1.0
 Tuned for recording,Avstämd för inspelning,1.0
 Tuned is not available,Tuned är inte tillgänglig,1.0
 Tuned is not running,Tuned kör inte,1.0
@@ -259655,7 +259655,7 @@ Uniform Scale,Enhetlig skala,1.0
 Uniform Scale (Random mode),Enhetlig skala (slumpmässigt läge),1.0
 Uniform Thickness,Enhetlig tjocklek,1.0
 Uniform Width,Enhetlig bredd,0.667
-Uniform bar,Enhetlig takt,1.0
+Uniform bar,Enhetlig stav,1.0
 Uniform bspline,Enhetlig bspline,1.0
 Uniform rotation,Enhetlig rotation,1.0
 Uniform scale,Enhetlig skala,1.0

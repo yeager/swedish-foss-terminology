@@ -25,6 +25,180 @@
       "previous": "Banspass czpg",
       "canonical": "Bandpass czpg",
       "reason": "Rättar stavfelet Banspass; algoritmbeteckningen czpg bevaras."
+    },
+    {
+      "source": "Input controller",
+      "previous": "(see previous canonical value)",
+      "canonical": "Ingångskontroll",
+      "reason": "Korrigerat efter radgranskning av LMMS MIDI-/ljudsyntes-kontext."
+    },
+    {
+      "source": "Output controller",
+      "previous": "(see previous canonical value)",
+      "canonical": "Utgångskontroll",
+      "reason": "Korrigerat efter radgranskning av LMMS MIDI-/ljudsyntes-kontext."
+    },
+    {
+      "source": "Base velocity",
+      "previous": "(see previous canonical value)",
+      "canonical": "Grundanslagsstyrka",
+      "reason": "Korrigerat efter radgranskning av LMMS MIDI-/ljudsyntes-kontext."
+    },
+    {
+      "source": "Fixed input velocity",
+      "previous": "(see previous canonical value)",
+      "canonical": "Fast anslagsstyrka för inkommande noter",
+      "reason": "Korrigerat efter radgranskning av LMMS MIDI-/ljudsyntes-kontext."
+    },
+    {
+      "source": "Fixed output velocity",
+      "previous": "(see previous canonical value)",
+      "canonical": "Fast anslagsstyrka för utgående noter",
+      "reason": "Korrigerat efter radgranskning av LMMS MIDI-/ljudsyntes-kontext."
+    },
+    {
+      "source": "Fixed output note",
+      "previous": "(see previous canonical value)",
+      "canonical": "Fast utgående MIDI-ton",
+      "reason": "Korrigerat efter radgranskning av LMMS MIDI-/ljudsyntes-kontext."
+    },
+    {
+      "source": "Output MIDI program",
+      "previous": "(see previous canonical value)",
+      "canonical": "Utgående MIDI-program",
+      "reason": "Korrigerat efter radgranskning av LMMS MIDI-/ljudsyntes-kontext."
+    },
+    {
+      "source": "MIDI Time Signature Numerator",
+      "previous": "(see previous canonical value)",
+      "canonical": "MIDI-taktartens täljare",
+      "reason": "Korrigerat efter radgranskning av LMMS MIDI-/ljudsyntes-kontext."
+    },
+    {
+      "source": "MIDI Time Signature Denominator",
+      "previous": "(see previous canonical value)",
+      "canonical": "MIDI-taktartens nämnare",
+      "reason": "Korrigerat efter radgranskning av LMMS MIDI-/ljudsyntes-kontext."
+    },
+    {
+      "source": "JACK server down",
+      "previous": "(see previous canonical value)",
+      "canonical": "JACK-servern körs inte",
+      "reason": "Korrigerat efter radgranskning av LMMS MIDI-/ljudsyntes-kontext."
+    },
+    {
+      "source": "Setup incomplete",
+      "previous": "(see previous canonical value)",
+      "canonical": "Ofullständig konfiguration",
+      "reason": "Korrigerat efter radgranskning av LMMS MIDI-/ljudsyntes-kontext."
+    },
+    {
+      "source": "Selected keyboard mapping",
+      "previous": "(see previous canonical value)",
+      "canonical": "Vald tangentbordslayout",
+      "reason": "Korrigerat efter radgranskning av LMMS MIDI-/ljudsyntes-kontext."
+    },
+    {
+      "source": "Tubular bells",
+      "previous": "(see previous canonical value)",
+      "canonical": "Rörklockor",
+      "reason": "Korrigerat efter radgranskning av LMMS MIDI-/ljudsyntes-kontext."
+    },
+    {
+      "source": "Uniform bar",
+      "previous": "(see previous canonical value)",
+      "canonical": "Enhetlig stav",
+      "reason": "Korrigerat efter radgranskning av LMMS MIDI-/ljudsyntes-kontext."
+    },
+    {
+      "source": "Tuned bar",
+      "previous": "(see previous canonical value)",
+      "canonical": "Stämd stav",
+      "reason": "Korrigerat efter radgranskning av LMMS MIDI-/ljudsyntes-kontext."
+    },
+    {
+      "source": "Osc 1 coarse detune",
+      "previous": "(see previous canonical value)",
+      "canonical": "Osc. 1 grov tonhöjdsförskjutning",
+      "reason": "Korrigerat efter radgranskning av LMMS MIDI-/ljudsyntes-kontext."
+    },
+    {
+      "source": "Osc 1 fine detune left",
+      "previous": "(see previous canonical value)",
+      "canonical": "Osc. 1 fin tonhöjdsförskjutning, vänster",
+      "reason": "Korrigerat efter radgranskning av LMMS MIDI-/ljudsyntes-kontext."
+    },
+    {
+      "source": "Osc 1 fine detune right",
+      "previous": "(see previous canonical value)",
+      "canonical": "Osc. 1 fin tonhöjdsförskjutning, höger",
+      "reason": "Korrigerat efter radgranskning av LMMS MIDI-/ljudsyntes-kontext."
+    },
+    {
+      "source": "Osc 1 stereo phase offset",
+      "previous": "(see previous canonical value)",
+      "canonical": "Osc. 1 stereofasförskjutning",
+      "reason": "Korrigerat efter radgranskning av LMMS MIDI-/ljudsyntes-kontext."
+    },
+    {
+      "source": "Osc 2 coarse detune",
+      "previous": "(see previous canonical value)",
+      "canonical": "Osc. 2 grov tonhöjdsförskjutning",
+      "reason": "Korrigerat efter radgranskning av LMMS MIDI-/ljudsyntes-kontext."
+    },
+    {
+      "source": "Osc 2 fine detune left",
+      "previous": "(see previous canonical value)",
+      "canonical": "Osc. 2 fin tonhöjdsförskjutning, vänster",
+      "reason": "Korrigerat efter radgranskning av LMMS MIDI-/ljudsyntes-kontext."
+    },
+    {
+      "source": "Osc 2 fine detune right",
+      "previous": "(see previous canonical value)",
+      "canonical": "Osc. 2 fin tonhöjdsförskjutning, höger",
+      "reason": "Korrigerat efter radgranskning av LMMS MIDI-/ljudsyntes-kontext."
+    },
+    {
+      "source": "Osc 2 stereo phase offset",
+      "previous": "(see previous canonical value)",
+      "canonical": "Osc. 2 stereofasförskjutning",
+      "reason": "Korrigerat efter radgranskning av LMMS MIDI-/ljudsyntes-kontext."
+    },
+    {
+      "source": "Osc 2 sync hard",
+      "previous": "(see previous canonical value)",
+      "canonical": "Hård synkronisering, osc. 2",
+      "reason": "Korrigerat efter radgranskning av LMMS MIDI-/ljudsyntes-kontext."
+    },
+    {
+      "source": "Osc 2 sync reverse",
+      "previous": "(see previous canonical value)",
+      "canonical": "Omvänd synkronisering, osc. 2",
+      "reason": "Korrigerat efter radgranskning av LMMS MIDI-/ljudsyntes-kontext."
+    },
+    {
+      "source": "Osc 3 coarse detune",
+      "previous": "(see previous canonical value)",
+      "canonical": "Osc. 3 grov tonhöjdsförskjutning",
+      "reason": "Korrigerat efter radgranskning av LMMS MIDI-/ljudsyntes-kontext."
+    },
+    {
+      "source": "Osc 3 Stereo phase offset",
+      "previous": "(see previous canonical value)",
+      "canonical": "Osc. 3 stereofasförskjutning",
+      "reason": "Korrigerat efter radgranskning av LMMS MIDI-/ljudsyntes-kontext."
+    },
+    {
+      "source": "Osc 3 sub-oscillator mix",
+      "previous": "(see previous canonical value)",
+      "canonical": "Osc. 3 suboscillatorblandning",
+      "reason": "Korrigerat efter radgranskning av LMMS MIDI-/ljudsyntes-kontext."
+    },
+    {
+      "source": "Osc 3 sync hard",
+      "previous": "(see previous canonical value)",
+      "canonical": "Hård synkronisering, osc. 3",
+      "reason": "Korrigerat efter radgranskning av LMMS MIDI-/ljudsyntes-kontext."
     }
   ],
   "contextual_overrides": [
@@ -67,6 +241,50 @@
       "source": "Env release",
       "target": "Envelopåterhämtning",
       "note": "LMMS EnvelopeAndLfoParameters: återhämtningsfas."
+    },
+    {
+      "source": "Master",
+      "note": "LMMS Mixer-kanal 0: välj Huvudkanal; betydelsen är ljudmixerns huvudkanal, inte en mästare eller säkerhetsansvarig."
+    },
+    {
+      "source": "Reso",
+      "note": "LMMS STK ModalBar-preset: Resonans; termbankförslaget Uppl. är en felaktig avkortning."
+    },
+    {
+      "source": "Agogo",
+      "note": "LMMS ModalBar-presetens instrumentnamn: behåll Agogo; Bjällra är en felaktig generell översättning."
+    },
+    {
+      "source": "Beats",
+      "note": "LMMS ModalBar-preset: Svävningar, akustiskt fenomen; inte takter eller slag."
+    },
+    {
+      "source": "Clump",
+      "note": "LMMS ModalBar-preset: Frekvenskluster; inte den bokstavliga Klump."
+    },
+    {
+      "source": "Tibetan bowl",
+      "note": "LMMS BandedWG-preset: Tibetansk klangskål."
+    },
+    {
+      "source": "Glass",
+      "note": "LMMS BandedWG-preset: Glasharmonika i denna instrumentmodell."
+    },
+    {
+      "source": "Microtuner on / off",
+      "note": "LMMS växelreglage: Mikrostämmare på/av; ta bort typografiskt onödiga mellanrum runt snedstrecket."
+    },
+    {
+      "source": "Osc 1 sync send on rise / Osc 1 sync send on fall",
+      "note": "LMMS oscillatorns synkimpuls skickas vid stigande respektive fallande flank."
+    },
+    {
+      "source": "Osc 2 sync hard / Osc 3 sync hard",
+      "note": "LMMS Monstro: hård oscillatorsynkronisering."
+    },
+    {
+      "source": "Osc 2 sync reverse",
+      "note": "LMMS Monstro: omvänd oscillatorsynkronisering."
     }
   ],
   "batch_401_480": {
@@ -106,34 +324,6 @@
         "context": "lmms::FreeBoyInstrument",
         "target": "Längd på varje steg i volymsvepet",
         "reason": "The shared control is the volume-sweep step length."
-      }
-    ]
-  },
-  "batch_481_560": {
-    "global_corrections": [
-      {
-        "source": "Arpeggio gate",
-        "previous": "Arpeggiogrind",
-        "canonical": "Notlängd för arpeggio"
-      },
-      {
-        "source": "Arpeggio time",
-        "previous": "Arpeggio-tid",
-        "canonical": "Tid mellan arpeggionoter"
-      }
-    ],
-    "contextual_overrides": [
-      {
-        "source": "Arpeggio gate",
-        "context": "lmms::InstrumentFunctionArpeggio",
-        "target": "Notlängd för arpeggio",
-        "reason": "LMMS InstrumentFunctionArpeggio: gateprocenten bestämmer hur länge varje arpeggionot ljuder. Översätt som notlängd, inte grind."
-      },
-      {
-        "source": "Arpeggio time",
-        "context": "lmms::InstrumentFunctionArpeggio",
-        "target": "Tid mellan arpeggionoter",
-        "reason": "LMMS InstrumentFunctionArpeggio: tidsintervallet per arpeggionot."
       }
     ]
   }

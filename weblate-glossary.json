@@ -206734,10 +206734,9 @@
   },
   {
     "source": "Arpeggio gate",
-    "target": "Notlängd för arpeggio",
+    "target": "Arpeggiogrind",
     "flag": "terminology",
-    "note": "Konfidensgrad: 100.0%",
-    "review_note": "LMMS InstrumentFunctionArpeggio: gateprocenten bestämmer hur länge varje arpeggionot ljuder. Översätt som notlängd, inte grind."
+    "note": "Konfidensgrad: 100.0%"
   },
   {
     "source": "Arpeggio gate:",
@@ -206765,10 +206764,9 @@
   },
   {
     "source": "Arpeggio time",
-    "target": "Tid mellan arpeggionoter",
+    "target": "Arpeggio-tid",
     "flag": "terminology",
-    "note": "Konfidensgrad: 100.0%",
-    "review_note": "LMMS InstrumentFunctionArpeggio: tidsintervallet per arpeggionot."
+    "note": "Konfidensgrad: 100.0%"
   },
   {
     "source": "Arpeggio time:",
@@ -246078,7 +246076,7 @@
   },
   {
     "source": "Base velocity",
-    "target": "Bas-velocitet",
+    "target": "Grundanslagsstyrka",
     "flag": "terminology",
     "note": "Konfidensgrad: 100.0%"
   },
@@ -645982,7 +645980,7 @@
   },
   {
     "source": "Fixed input velocity",
-    "target": "Fast ingångsvelocitet",
+    "target": "Fast anslagsstyrka för inkommande noter",
     "flag": "terminology",
     "note": "Konfidensgrad: 100.0%"
   },
@@ -646054,13 +646052,13 @@
   },
   {
     "source": "Fixed output note",
-    "target": "Fast utgångsnot",
+    "target": "Fast utgående MIDI-ton",
     "flag": "terminology",
     "note": "Konfidensgrad: 100.0%"
   },
   {
     "source": "Fixed output velocity",
-    "target": "Fast utgångsvelocitet",
+    "target": "Fast anslagsstyrka för utgående noter",
     "flag": "terminology",
     "note": "Konfidensgrad: 100.0%"
   },
@@ -780210,7 +780208,7 @@
   },
   {
     "source": "Input controller",
-    "target": "Ingångsregulator",
+    "target": "Ingångskontroll",
     "flag": "terminology",
     "note": "Konfidensgrad: 100.0%"
   },
@@ -816462,7 +816460,7 @@
   },
   {
     "source": "JACK server down",
-    "target": "JACK-server nerstängd",
+    "target": "JACK-servern körs inte",
     "flag": "terminology",
     "note": "Konfidensgrad: 100.0%"
   },
@@ -893526,13 +893524,13 @@
   },
   {
     "source": "MIDI Time Signature Denominator",
-    "target": "MIDI-taktartsangivelse nämnare",
+    "target": "MIDI-taktartens nämnare",
     "flag": "terminology",
     "note": "Konfidensgrad: 100.0%"
   },
   {
     "source": "MIDI Time Signature Numerator",
-    "target": "MIDI-taktartsangivelse täljare",
+    "target": "MIDI-taktartens täljare",
     "flag": "terminology",
     "note": "Konfidensgrad: 100.0%"
   },
@@ -1067317,19 +1067315,19 @@
   },
   {
     "source": "Osc 1 coarse detune",
-    "target": "Osc. 1 grovurstämning",
+    "target": "Osc. 1 grov tonhöjdsförskjutning",
     "flag": "terminology",
     "note": "Konfidensgrad: 100.0%"
   },
   {
     "source": "Osc 1 fine detune left",
-    "target": "Osc. 1 finurstämning vänster",
+    "target": "Osc. 1 fin tonhöjdsförskjutning, vänster",
     "flag": "terminology",
     "note": "Konfidensgrad: 100.0%"
   },
   {
     "source": "Osc 1 fine detune right",
-    "target": "Osc. 1 finurstämning höger",
+    "target": "Osc. 1 fin tonhöjdsförskjutning, höger",
     "flag": "terminology",
     "note": "Konfidensgrad: 100.0%"
   },
@@ -1067347,7 +1067345,7 @@
   },
   {
     "source": "Osc 1 stereo phase offset",
-    "target": "Osc. 1 stereofasposition",
+    "target": "Osc. 1 stereofasförskjutning",
     "flag": "terminology",
     "note": "Konfidensgrad: 100.0%"
   },
@@ -1067359,19 +1067357,19 @@
   },
   {
     "source": "Osc 2 coarse detune",
-    "target": "Osc. 2 grovurstämning",
+    "target": "Osc. 2 grov tonhöjdsförskjutning",
     "flag": "terminology",
     "note": "Konfidensgrad: 100.0%"
   },
   {
     "source": "Osc 2 fine detune left",
-    "target": "Osc. 2 finurstämning vänster",
+    "target": "Osc. 2 fin tonhöjdsförskjutning, vänster",
     "flag": "terminology",
     "note": "Konfidensgrad: 100.0%"
   },
   {
     "source": "Osc 2 fine detune right",
-    "target": "Osc. 2 finurstämning höger",
+    "target": "Osc. 2 fin tonhöjdsförskjutning, höger",
     "flag": "terminology",
     "note": "Konfidensgrad: 100.0%"
   },
@@ -1067383,19 +1067381,19 @@
   },
   {
     "source": "Osc 2 stereo phase offset",
-    "target": "Osc. 2 stereofasposition",
+    "target": "Osc. 2 stereofasförskjutning",
     "flag": "terminology",
     "note": "Konfidensgrad: 100.0%"
   },
   {
     "source": "Osc 2 sync hard",
-    "target": "Osc. 2 synk hård",
+    "target": "Hård synkronisering, osc. 2",
     "flag": "terminology",
     "note": "Konfidensgrad: 100.0%"
   },
   {
     "source": "Osc 2 sync reverse",
-    "target": "Osc. 2 synk omvänd",
+    "target": "Omvänd synkronisering, osc. 2",
     "flag": "terminology",
     "note": "Konfidensgrad: 100.0%"
   },
@@ -1067419,7 +1067417,7 @@
   },
   {
     "source": "Osc 3 Stereo phase offset",
-    "target": "Osc. 3 stereofastposition",
+    "target": "Osc. 3 stereofasförskjutning",
     "flag": "terminology",
     "note": "Konfidensgrad: 100.0%"
   },
@@ -1067431,7 +1067429,7 @@
   },
   {
     "source": "Osc 3 coarse detune",
-    "target": "Osc. 3 grovurstämning",
+    "target": "Osc. 3 grov tonhöjdsförskjutning",
     "flag": "terminology",
     "note": "Konfidensgrad: 100.0%"
   },
@@ -1067443,13 +1067441,13 @@
   },
   {
     "source": "Osc 3 sub-oscillator mix",
-    "target": "Osc. 3 underoscillatormix",
+    "target": "Osc. 3 suboscillatorblandning",
     "flag": "terminology",
     "note": "Konfidensgrad: 100.0%"
   },
   {
     "source": "Osc 3 sync hard",
-    "target": "Osc. 3 synk hård",
+    "target": "Hård synkronisering, osc. 3",
     "flag": "terminology",
     "note": "Konfidensgrad: 100.0%"
   },
@@ -1071505,7 +1071503,7 @@
   },
   {
     "source": "Output MIDI program",
-    "target": "Utgång MIDI-program",
+    "target": "Utgående MIDI-program",
     "flag": "terminology",
     "note": "Konfidensgrad: 100.0%"
   },
@@ -1072003,7 +1072001,7 @@
   },
   {
     "source": "Output controller",
-    "target": "Utgångskontroller",
+    "target": "Utgångskontroll",
     "flag": "terminology",
     "note": "Konfidensgrad: 100.0%"
   },
@@ -1310443,7 +1310441,7 @@
   },
   {
     "source": "Selected keyboard mapping",
-    "target": "Vald keyboardskartläggning",
+    "target": "Vald tangentbordslayout",
     "flag": "terminology",
     "note": "Konfidensgrad: 100.0%"
   },
@@ -1334857,7 +1334855,7 @@
   },
   {
     "source": "Setup incomplete",
-    "target": "Installation ofullständig",
+    "target": "Ofullständig konfiguration",
     "flag": "terminology",
     "note": "Konfidensgrad: 100.0%"
   },
@@ -1531303,7 +1531301,7 @@
   },
   {
     "source": "Tubular bells",
-    "target": "Tubklockor",
+    "target": "Rörklockor",
     "flag": "terminology",
     "note": "Konfidensgrad: 100.0%"
   },
@@ -1531537,7 +1531535,7 @@
   },
   {
     "source": "Tuned bar",
-    "target": "Stämt stycke",
+    "target": "Stämd stav",
     "flag": "terminology",
     "note": "Konfidensgrad: 100.0%"
   },
@@ -1552003,7 +1552001,7 @@
   },
   {
     "source": "Uniform bar",
-    "target": "Enhetlig takt",
+    "target": "Enhetlig stav",
     "flag": "terminology",
     "note": "Konfidensgrad: 100.0%"
   },
