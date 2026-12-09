@@ -31730,7 +31730,7 @@ Amount End,Mängd,1.0
 Amount Front,Belopp Front,1.0
 Amount Start,Belopp Start,1.0
 "Amount Start, End","Belopp Start, Slut",1.0
-Amount multiplicator,Mängdmultiplikator,1.0
+Amount multiplicator,Multiplikator för moduleringsmängd,1.0
 Amount multiplicator:,Mängdmultiplikator:,1.0
 Amount of Adjacent Faces,Antal intilliggande ytor,0.6
 Amount of Connecting Edges,Antal anslutna kanter,0.6
@@ -36128,7 +36128,7 @@ Attachments folder successfully saved.,Mapp för bilagor har sparats,1.0
 Attachments from &source files:,Bilagor från &källfiler:,1.0
 Attachments saved to Files.,Bilagorna har sparats till filer.,1.0
 Attachments:,Bilagor:,1.0
-Attack,Attackera,0.875
+Attack,Attacktid,0.875
 Attack 1,Anfall 1,1.0
 Attack 2,Anfall 2,1.0
 Attack 3,Anfall 3,1.0
@@ -161579,7 +161579,7 @@ Mute for %1$s,Ljud av för %1$s,1.0
 Mute logs,Dämpa loggning,1.0
 Mute metronome,Tysta metronom,1.0
 Mute music,Ingen musik,1.0
-Mute output,Tysta utgångs-ljud,1.0
+Mute output,Tysta utsignalen,1.0
 Mute selected streams,Tysta de valda strömmarna,1.0
 Mute someone in the room,Tysta någon i rummet,1.0
 Mute sound,Inget ljud,1.0
@@ -178615,20 +178615,20 @@ Or’land,Or'land,1.0
 Os,Operativsystem,1.0
 Os up since seconds,Os upp sedan sekunder,1.0
 Osborne; British physicist (1842-1912).,Osborne; brittisk fysiker (1842-1912).,1.0
-Osc %1 coarse detuning,Osc. %1 grovurstämning,1.0
+Osc %1 coarse detuning,Grov tonhöjdsförskjutning för oscillator %1,1.0
 Osc %1 coarse detuning:,Osc %1 grov urstämning:,1.0
-Osc %1 fine detuning left,Osc. %1 finurstämning vänster,1.0
+Osc %1 fine detuning left,"Fin tonhöjdsförskjutning för vänster kanal, oscillator %1",1.0
 Osc %1 fine detuning left:,Osc %1 fin urstämning vänster:,1.0
-Osc %1 fine detuning right,Osc. %1 finurstämning höger,1.0
+Osc %1 fine detuning right,"Fin tonhöjdsförskjutning för höger kanal, oscillator %1",1.0
 Osc %1 fine detuning right:,Osc %1 fin urstämning höger:,1.0
 Osc %1 harmonic,Osc. %1 harmoni,1.0
 Osc %1 harmonic:,Osc %1 harmonisk:,1.0
-Osc %1 panning,Osc %1 panorering,1.0
+Osc %1 panning,Panorering för oscillator %1,1.0
 Osc %1 panning:,Osc %1 panorering:,1.0
-Osc %1 phase-offset,Osc. %1 fasposition,1.0
+Osc %1 phase-offset,Fasförskjutning för oscillator %1,1.0
 Osc %1 phase-offset:,Osc %1 fasposition:,1.0
-Osc %1 stereo detuning,Osc. %1 stereourstämning,1.0
-Osc %1 stereo phase-detuning,Osc %1 stereofasurstämning,1.0
+Osc %1 stereo detuning,Stereotonhöjdsförskjutning för oscillator %1,1.0
+Osc %1 stereo phase-detuning,Stereofasförskjutning för oscillator %1,1.0
 Osc %1 stereo phase-detuning:,Osc %1 stereo fasurstämning:,1.0
 Osc %1 volume,Osc %1 volym,1.0
 Osc %1 volume:,Osc %1 volym:,1.0
@@ -184387,8 +184387,8 @@ Peak 4 BW,Topp 4 BW,1.0
 Peak 4 active,Topp 4 aktiv,1.0
 Peak 4 freq,Topp 4 frekv.,1.0
 Peak 4 gain,Topp 4-förstärkning,1.0
-Peak Controller,Toppkontroller,1.0
-Peak Controller Bug,Toppkontrollerbugg,1.0
+Peak Controller,Toppnivåstyrenhet,1.0
+Peak Controller Bug,Fel i toppnivåstyrenheten,1.0
 Peak Framerate (VFR),Toppad bildfrekvens (VFR),1.0
 Peak Meter,Ljudtoppsmätare,1.0
 Peak Mode,Toppläge,1.0
@@ -184396,15 +184396,15 @@ Peak Power,Högsta effekt,1.0
 Peak allocation,Mesta allokering,1.0
 Peak attack time:,Toppattacktid:,1.0
 Peak cost value: %g,Värde för högsta kostnad: %g,1.0
-Peak decay multiplier,Toppavklingingsmultiplikator,1.0
+Peak decay multiplier,Multiplikator för toppens avklingning,1.0
 Peak detect,Toppdetektering,1.0
-Peak envelope resolution,Toppkonturupplösning,1.0
+Peak envelope resolution,Upplösning för toppens envelop,1.0
 Peak extra width,Topp extra bredd,1.0
 Peak fitting and data analysis,Peak montering och dataanalys,1.0
 Peak gain adjustment of album.,Albumets högsta förstärkningsjustering.,1.0
 Peak gain adjustment of track.,Ljudspårets maximala förstärkningsjustering.,1.0
 Peak height,Peakhöjd,1.0
-Peak hold,Topphållning,1.0
+Peak hold,Håll kvar toppvärdet,1.0
 Peak memory,Max minne,1.0
 Peak memory usage: %1$s,Högsta minnesanvändning: %1$s,1.0
 Peak power,Högsta effekt,1.0
@@ -200310,7 +200310,7 @@ Relay port,Reläport,1.0
 Relay service,Vidarebefodringstjänst,1.0
 Relay url,Vidarebefodringsadress,1.0
 Relaying,Reläer,1.0
-Release,Släpp,0.476
+Release,Utklingningstid,0.476
 Release %s,Utgåva %s,1.0
 Release %s %s,Utgåva %s %s,1.0
 Release + Focus,Utlös + fokus,1.0
@@ -233975,7 +233975,7 @@ Spectrum,Spektrum,1.0
 Spectrum Color,Spektrum färg,0.5
 Spectrum Tool,Spektrumverktyg,1.0
 Spectrum analyser,Spektrumanalysator,1.0
-Spectrum display resolution,Spektrumvisningsupplösning,1.0
+Spectrum display resolution,Spektrumvisningens upplösning,1.0
 Spectrum inversion,Spektruminvertering,1.0
 Spectrum res.,Spektrum uppl.,1.0
 Spectrum to use,Spektrum att använda,1.0
@@ -272024,12 +272024,12 @@ Waterbug Galaxy,Vattenbaggegalaxen,1.0
 Watercolor,Vattenfärg,0.6
 Watercolor Paper - Radiant White,Vattenfärgspapper – strålande vitt,1.0
 Watercycle,Vattnets kretslopp,1.0
-Waterfall,Vattenfall,1.0
+Waterfall,Vattenfallsvisning,1.0
 Waterfall Valley,Vattenfallens dal,1.0
 Waterfall gamma,Vattenfallsgamma,1.0
-Waterfall gamma correction,Gammakorrigering för vattenfall,1.0
+Waterfall gamma correction,Vattenfallsvisningens gammakorrigering,1.0
 Waterfall height,Vattenfallshöjd,1.0
-Waterfall history size,Historikstorlek för vattenfall,1.0
+Waterfall history size,Vattenfallshistorikens längd,1.0
 Watering Holes (4 players),Vattenhål (4 spelare),1.0
 Waterman,Vattenman,1.0
 Watermark,Vattenmärke,0.667

@@ -188846,7 +188846,7 @@
   },
   {
     "source": "Amount multiplicator",
-    "target": "Mängdmultiplikator",
+    "target": "Multiplikator för moduleringsmängd",
     "flag": "terminology",
     "note": "Konfidensgrad: 100.0%"
   },
@@ -215200,9 +215200,10 @@
   },
   {
     "source": "Attack",
-    "target": "Attackera",
+    "target": "Attacktid",
     "flag": "terminology",
-    "note": "Konfidensgrad: 87.5%, Domänvarianter: gaming"
+    "note": "Konfidensgrad: 87.5%, Domänvarianter: gaming",
+    "review_note": "LMMS Peak Controller: reglaget ställer attacktid för utjämningen av toppnivån."
   },
   {
     "source": "Attack 1",
@@ -965258,7 +965259,7 @@
   },
   {
     "source": "Mute output",
-    "target": "Tysta utgångs-ljud",
+    "target": "Tysta utsignalen",
     "flag": "terminology",
     "note": "Konfidensgrad: 100.0%"
   },
@@ -1067198,7 +1067199,7 @@
   },
   {
     "source": "Osc %1 coarse detuning",
-    "target": "Osc. %1 grovurstämning",
+    "target": "Grov tonhöjdsförskjutning för oscillator %1",
     "flag": "terminology",
     "note": "Konfidensgrad: 100.0%"
   },
@@ -1067210,7 +1067211,7 @@
   },
   {
     "source": "Osc %1 fine detuning left",
-    "target": "Osc. %1 finurstämning vänster",
+    "target": "Fin tonhöjdsförskjutning för vänster kanal, oscillator %1",
     "flag": "terminology",
     "note": "Konfidensgrad: 100.0%"
   },
@@ -1067222,7 +1067223,7 @@
   },
   {
     "source": "Osc %1 fine detuning right",
-    "target": "Osc. %1 finurstämning höger",
+    "target": "Fin tonhöjdsförskjutning för höger kanal, oscillator %1",
     "flag": "terminology",
     "note": "Konfidensgrad: 100.0%"
   },
@@ -1067246,7 +1067247,7 @@
   },
   {
     "source": "Osc %1 panning",
-    "target": "Osc %1 panorering",
+    "target": "Panorering för oscillator %1",
     "flag": "terminology",
     "note": "Konfidensgrad: 100.0%"
   },
@@ -1067258,7 +1067259,7 @@
   },
   {
     "source": "Osc %1 phase-offset",
-    "target": "Osc. %1 fasposition",
+    "target": "Fasförskjutning för oscillator %1",
     "flag": "terminology",
     "note": "Konfidensgrad: 100.0%"
   },
@@ -1067270,15 +1067271,17 @@
   },
   {
     "source": "Osc %1 stereo detuning",
-    "target": "Osc. %1 stereourstämning",
+    "target": "Stereotonhöjdsförskjutning för oscillator %1",
     "flag": "terminology",
-    "note": "Konfidensgrad: 100.0%"
+    "note": "Konfidensgrad: 100.0%",
+    "review_note": "LMMS TripleOscillator: grov frekvensförskjutning mellan stereokanalerna."
   },
   {
     "source": "Osc %1 stereo phase-detuning",
-    "target": "Osc %1 stereofasurstämning",
+    "target": "Stereofasförskjutning för oscillator %1",
     "flag": "terminology",
-    "note": "Konfidensgrad: 100.0%"
+    "note": "Konfidensgrad: 100.0%",
+    "review_note": "LMMS TripleOscillator: fasförskjutning som appliceras på vänster stereokanal."
   },
   {
     "source": "Osc %1 stereo phase-detuning:",
@@ -1101746,13 +1101749,13 @@
   },
   {
     "source": "Peak Controller",
-    "target": "Toppkontroller",
+    "target": "Toppnivåstyrenhet",
     "flag": "terminology",
     "note": "Konfidensgrad: 100.0%"
   },
   {
     "source": "Peak Controller Bug",
-    "target": "Toppkontrollerbugg",
+    "target": "Fel i toppnivåstyrenheten",
     "flag": "terminology",
     "note": "Konfidensgrad: 100.0%"
   },
@@ -1101800,7 +1101803,7 @@
   },
   {
     "source": "Peak decay multiplier",
-    "target": "Toppavklingingsmultiplikator",
+    "target": "Multiplikator för toppens avklingning",
     "flag": "terminology",
     "note": "Konfidensgrad: 100.0%"
   },
@@ -1101812,9 +1101815,10 @@
   },
   {
     "source": "Peak envelope resolution",
-    "target": "Toppkonturupplösning",
+    "target": "Upplösning för toppens envelop",
     "flag": "terminology",
-    "note": "Konfidensgrad: 100.0%"
+    "note": "Konfidensgrad: 100.0%",
+    "review_note": "LMMS spektrumanalysator: upplösning för toppens amplitudenvelop."
   },
   {
     "source": "Peak extra width",
@@ -1101848,9 +1101852,10 @@
   },
   {
     "source": "Peak hold",
-    "target": "Topphållning",
+    "target": "Håll kvar toppvärdet",
     "flag": "terminology",
-    "note": "Konfidensgrad: 100.0%"
+    "note": "Konfidensgrad: 100.0%",
+    "review_note": "LMMS spektrumanalysator: håller kvar toppvärdet i grafen."
   },
   {
     "source": "Peak memory",
@@ -1197020,9 +1197025,10 @@
   },
   {
     "source": "Release",
-    "target": "Släpp",
+    "target": "Utklingningstid",
     "flag": "terminology",
-    "note": "Konfidensgrad: 47.6%, Domänvarianter: multimedia, desktop"
+    "note": "Konfidensgrad: 47.6%, Domänvarianter: multimedia, desktop",
+    "review_note": "LMMS Peak Controller: reglaget ställer utklingningstiden för toppnivån."
   },
   {
     "source": "Release %s",
@@ -1398458,7 +1398464,7 @@
   },
   {
     "source": "Spectrum display resolution",
-    "target": "Spektrumvisningsupplösning",
+    "target": "Spektrumvisningens upplösning",
     "flag": "terminology",
     "note": "Konfidensgrad: 100.0%"
   },
@@ -1625895,9 +1625901,10 @@
   },
   {
     "source": "Waterfall",
-    "target": "Vattenfall",
+    "target": "Vattenfallsvisning",
     "flag": "terminology",
-    "note": "Konfidensgrad: 100.0%"
+    "note": "Konfidensgrad: 100.0%",
+    "review_note": "LMMS spektrumanalysator: växlar vattenfallsvisning av spektrum över tid."
   },
   {
     "source": "Waterfall Valley",
@@ -1625913,7 +1625920,7 @@
   },
   {
     "source": "Waterfall gamma correction",
-    "target": "Gammakorrigering för vattenfall",
+    "target": "Vattenfallsvisningens gammakorrigering",
     "flag": "terminology",
     "note": "Konfidensgrad: 100.0%"
   },
@@ -1625925,7 +1625932,7 @@
   },
   {
     "source": "Waterfall history size",
-    "target": "Historikstorlek för vattenfall",
+    "target": "Vattenfallshistorikens längd",
     "flag": "terminology",
     "note": "Konfidensgrad: 100.0%"
   },

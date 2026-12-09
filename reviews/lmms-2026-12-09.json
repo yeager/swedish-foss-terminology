@@ -493,6 +493,126 @@
       "previous": "Kanal 4 brusfrekvenssvep",
       "canonical": "Brusfrekvenssvep för kanal 4",
       "reason": "Korrigerat efter radgranskning av LMMS NES-/ljudsyntes-kontext."
+    },
+    {
+      "source": "Attack",
+      "previous": "Attackera",
+      "canonical": "Attacktid",
+      "reason": "Korrigerat efter radgranskning av LMMS-källkodskontext."
+    },
+    {
+      "source": "Release",
+      "previous": "Släpp",
+      "canonical": "Utklingningstid",
+      "reason": "Korrigerat efter radgranskning av LMMS-källkodskontext."
+    },
+    {
+      "source": "Mute output",
+      "previous": "Tysta utgångs-ljud",
+      "canonical": "Tysta utsignalen",
+      "reason": "Korrigerat efter radgranskning av LMMS-källkodskontext."
+    },
+    {
+      "source": "Amount multiplicator",
+      "previous": "Mängdmultiplikator",
+      "canonical": "Multiplikator för moduleringsmängd",
+      "reason": "Korrigerat efter radgranskning av LMMS-källkodskontext."
+    },
+    {
+      "source": "Osc %1 coarse detuning",
+      "previous": "Osc. %1 grovurstämning",
+      "canonical": "Grov tonhöjdsförskjutning för oscillator %1",
+      "reason": "Korrigerat efter radgranskning av LMMS-källkodskontext."
+    },
+    {
+      "source": "Osc %1 fine detuning left",
+      "previous": "Osc. %1 finurstämning vänster",
+      "canonical": "Fin tonhöjdsförskjutning för vänster kanal, oscillator %1",
+      "reason": "Korrigerat efter radgranskning av LMMS-källkodskontext."
+    },
+    {
+      "source": "Osc %1 fine detuning right",
+      "previous": "Osc. %1 finurstämning höger",
+      "canonical": "Fin tonhöjdsförskjutning för höger kanal, oscillator %1",
+      "reason": "Korrigerat efter radgranskning av LMMS-källkodskontext."
+    },
+    {
+      "source": "Osc %1 panning",
+      "previous": "Osc %1 panorering",
+      "canonical": "Panorering för oscillator %1",
+      "reason": "Korrigerat efter radgranskning av LMMS-källkodskontext."
+    },
+    {
+      "source": "Osc %1 phase-offset",
+      "previous": "Osc. %1 fasposition",
+      "canonical": "Fasförskjutning för oscillator %1",
+      "reason": "Korrigerat efter radgranskning av LMMS-källkodskontext."
+    },
+    {
+      "source": "Osc %1 stereo detuning",
+      "previous": "Osc. %1 stereourstämning",
+      "canonical": "Stereotonhöjdsförskjutning för oscillator %1",
+      "reason": "Korrigerat efter radgranskning av LMMS-källkodskontext."
+    },
+    {
+      "source": "Osc %1 stereo phase-detuning",
+      "previous": "Osc %1 stereofasurstämning",
+      "canonical": "Stereofasförskjutning för oscillator %1",
+      "reason": "Korrigerat efter radgranskning av LMMS-källkodskontext."
+    },
+    {
+      "source": "Peak Controller",
+      "previous": "Toppkontroller",
+      "canonical": "Toppnivåstyrenhet",
+      "reason": "Korrigerat efter radgranskning av LMMS-källkodskontext."
+    },
+    {
+      "source": "Peak Controller Bug",
+      "previous": "Toppkontrollerbugg",
+      "canonical": "Fel i toppnivåstyrenheten",
+      "reason": "Korrigerat efter radgranskning av LMMS-källkodskontext."
+    },
+    {
+      "source": "Peak decay multiplier",
+      "previous": "Toppavklingingsmultiplikator",
+      "canonical": "Multiplikator för toppens avklingning",
+      "reason": "Korrigerat efter radgranskning av LMMS-källkodskontext."
+    },
+    {
+      "source": "Peak envelope resolution",
+      "previous": "Toppkonturupplösning",
+      "canonical": "Upplösning för toppens envelop",
+      "reason": "Korrigerat efter radgranskning av LMMS-källkodskontext."
+    },
+    {
+      "source": "Peak hold",
+      "previous": "Topphållning",
+      "canonical": "Håll kvar toppvärdet",
+      "reason": "Korrigerat efter radgranskning av LMMS-källkodskontext."
+    },
+    {
+      "source": "Spectrum display resolution",
+      "previous": "Spektrumvisningsupplösning",
+      "canonical": "Spektrumvisningens upplösning",
+      "reason": "Korrigerat efter radgranskning av LMMS-källkodskontext."
+    },
+    {
+      "source": "Waterfall",
+      "previous": "Vattenfall",
+      "canonical": "Vattenfallsvisning",
+      "reason": "Korrigerat efter radgranskning av LMMS-källkodskontext."
+    },
+    {
+      "source": "Waterfall gamma correction",
+      "previous": "Gammakorrigering för vattenfall",
+      "canonical": "Vattenfallsvisningens gammakorrigering",
+      "reason": "Korrigerat efter radgranskning av LMMS-källkodskontext."
+    },
+    {
+      "source": "Waterfall history size",
+      "previous": "Historikstorlek för vattenfall",
+      "canonical": "Vattenfallshistorikens längd",
+      "reason": "Korrigerat efter radgranskning av LMMS-källkodskontext."
     }
   ],
   "contextual_overrides": [
@@ -619,6 +739,38 @@
     {
       "source": "Distortion",
       "note": "LMMS Organic-additivsynt: ljudeffekt som ger distorsion."
+    },
+    {
+      "source": "Attack",
+      "note": "LMMS Peak Controller: reglaget ställer attacktid för utjämningen av toppnivån."
+    },
+    {
+      "source": "Release",
+      "note": "LMMS Peak Controller: reglaget ställer utklingningstiden för toppnivån."
+    },
+    {
+      "source": "Size",
+      "note": "LMMS ReverbSC: reglaget styr efterklangsrummets storlek."
+    },
+    {
+      "source": "Waterfall",
+      "note": "LMMS spektrumanalysator: växlar vattenfallsvisning av spektrum över tid."
+    },
+    {
+      "source": "Peak hold",
+      "note": "LMMS spektrumanalysator: håller kvar toppvärdet i grafen."
+    },
+    {
+      "source": "Peak envelope resolution",
+      "note": "LMMS spektrumanalysator: upplösning för toppens amplitudenvelop."
+    },
+    {
+      "source": "Osc %1 stereo detuning",
+      "note": "LMMS TripleOscillator: grov frekvensförskjutning mellan stereokanalerna."
+    },
+    {
+      "source": "Osc %1 stereo phase-detuning",
+      "note": "LMMS TripleOscillator: fasförskjutning som appliceras på vänster stereokanal."
     }
   ],
   "batch_401_480": {
