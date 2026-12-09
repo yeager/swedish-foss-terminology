@@ -1243256,7 +1243256,7 @@
   },
   {
     "source": "Rotate through carry circular shift",
-    "target": "Cirkulärt skift med överföringsbit",
+    "target": "Cirkulär rotation genom överföringsflaggan",
     "flag": "terminology",
     "note": "Konfidensgrad: 100.0%"
   },
