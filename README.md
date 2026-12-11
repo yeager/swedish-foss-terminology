@@ -256,6 +256,8 @@ Sex fel i den allmänna termbanken har rättats i [granskningsloggen](reviews/gl
 
 Granskningen 2026-12-09 korrigerade även `Deepin Store` från `Deepin Affär` till det officiella produktnamnet. Den historiska konfidensen behålls och är inte ett nytt mått på konsensus; se [granskningsloggen](reviews/global-corrections-20261209.json).
 
+Granskningen 2026-12-11 ändrade `Increase verbosity` från `ordrikedom` till `detaljnivå` för kommandoradsutmatning, med MKVToolNix-källkod och officiell dokumentation som belägg. Historiska konfidensvärden behölls; se [granskningsloggen](reviews/global-corrections-20261211.json).
+
 ## English reference
 
 This repository provides a Swedish FOSS terminology bank in CSV, TBX and JSON.

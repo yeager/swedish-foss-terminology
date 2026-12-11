@@ -1,6 +1,7 @@
 [
   {
     "date": "2026-12-11",
+<<<<<<< HEAD
     "source": "Please describe the Sky Culture",
     "previous": "Vänligen beskriv himmelskulturen",
     "canonical": "Beskriv himmelskulturen",
@@ -63,5 +64,26 @@
     "source": "Xingguan",
     "target": "xingguan",
     "reason": "Stellarium Chinese astronomy review; retain the established pinyin term and explain it in the first occurrence."
+=======
+    "source": "Increase verbosity.",
+    "previous": "Öka detaljnivå.",
+    "canonical": "Öka detaljnivån.",
+    "historical_confidence": "0.5",
+    "reason": "I kommandoradsverktyg betyder verbosity hur detaljerad utmatningen är. “Ordrikedom” beskriver språkets ordmängd och blir missvisande i detta gränssnitt. “Detaljnivå” beskriver den utmatningsinställning som -v ändrar.",
+    "context": "Kommandoradsalternativ för mer utförlig programutmatning.",
+    "review_source": "MKVToolNix src/common/cli_parser.cpp mappar v|verbose till Increase verbosity.; officiell mkvinfo-dokumentation beskriver -v som en ökning av detaljinformationen.",
+    "terminology_reference": "https://mkvtoolnix.download/doc/mkvinfo.html; https://sources.debian.org/src/mkvtoolnix/31.0.0-1/src/common/cli_parser.cpp/; reviewed Swedish Sphinx target in yeager/swedish-tm/sv-transifex-reviewed.tmx."
+  },
+  {
+    "date": "2026-12-11",
+    "source": "Increase verbosity (can be repeated)",
+    "previous": "Öka ordrikedomen (kan upprepas)",
+    "canonical": "Öka detaljnivån (kan upprepas)",
+    "historical_confidence": "1.0",
+    "reason": "I kommandoradsverktyg betyder verbosity hur detaljerad utmatningen är. “Ordrikedom” beskriver språkets ordmängd och blir missvisande i detta gränssnitt. “Detaljnivå” beskriver den utmatningsinställning som -v ändrar.",
+    "context": "Kommandoradsalternativ för mer utförlig programutmatning.",
+    "review_source": "MKVToolNix src/common/cli_parser.cpp mappar v|verbose till Increase verbosity.; officiell mkvinfo-dokumentation beskriver -v som en ökning av detaljinformationen.",
+    "terminology_reference": "https://mkvtoolnix.download/doc/mkvinfo.html; https://sources.debian.org/src/mkvtoolnix/31.0.0-1/src/common/cli_parser.cpp/; reviewed Swedish Sphinx target in yeager/swedish-tm/sv-transifex-reviewed.tmx."
+>>>>>>> 154e7fb (Correct CLI verbosity terminology)
   }
 ]

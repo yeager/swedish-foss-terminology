@@ -772184,13 +772184,13 @@
   },
   {
     "source": "Increase verbosity (can be repeated)",
-    "target": "Öka ordrikedomen (kan upprepas)",
+    "target": "Öka detaljnivån (kan upprepas)",
     "flag": "terminology",
     "note": "Konfidensgrad: 100.0%"
   },
   {
     "source": "Increase verbosity.",
-    "target": "Öka detaljnivå.",
+    "target": "Öka detaljnivån.",
     "flag": "terminology",
     "note": "Konfidensgrad: 50.0%"
   },
