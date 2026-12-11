@@ -479427,7 +479427,7 @@
   },
   {
     "source": "Determinative Star",
-    "target": "Bestämmande stjärna",
+    "target": "Bestämningsstjärna",
     "flag": "terminology",
     "note": "Konfidensgrad: 100.0%"
   },
@@ -502882,7 +502882,7 @@
   },
   {
     "source": "Division Star",
-    "target": "Delningsstjärna",
+    "target": "Delningsstjärnan",
     "flag": "terminology",
     "note": "Konfidensgrad: 100.0%"
   },
@@ -703340,7 +703340,7 @@
   },
   {
     "source": "Grand White",
-    "target": "Store vite",
+    "target": "Stora vita",
     "flag": "terminology",
     "note": "Konfidensgrad: 100.0%"
   },
@@ -1119019,7 +1119019,7 @@
   },
   {
     "source": "Please describe the Sky Culture",
-    "target": "Vänligen beskriv himmelskulturen",
+    "target": "Beskriv himmelskulturen",
     "flag": "terminology",
     "note": "Konfidensgrad: 100.0%"
   },
@@ -1198556,7 +1198556,7 @@
   },
   {
     "source": "Reload the sky culture",
-    "target": "Läs om stjärnmytologin",
+    "target": "Läs in himmelskulturen på nytt",
     "flag": "terminology",
     "note": "Konfidensgrad: 100.0%"
   },
@@ -1395938,7 +1395938,7 @@
   },
   {
     "source": "Spark-Weaver",
-    "target": "Gnistvävare",
+    "target": "Gnistvävaren",
     "flag": "terminology",
     "note": "Konfidensgrad: 100.0%"
   },
@@ -1404308,7 +1404308,7 @@
   },
   {
     "source": "Stabilizer Star",
-    "target": "Stabilisatorsstjärna",
+    "target": "Fyllnadsstjärnan",
     "flag": "terminology",
     "note": "Konfidensgrad: 100.0%"
   },
@@ -1656910,7 +1656910,7 @@
   },
   {
     "source": "Year Star",
-    "target": "Årstjärna",
+    "target": "Årsstjärnan",
     "flag": "terminology",
     "note": "Konfidensgrad: 100.0%"
   },
@@ -1955827,5 +1955827,23 @@
     "target": "brasiliansk portugisiska",
     "flag": "terminology",
     "note": "Konfidensgrad: 100.0%"
+  },
+  {
+    "source": "Lunar Mansion",
+    "target": "månhus",
+    "flag": "terminology",
+    "note": "Konfidensgrad: 100.0%, Granskad term: 2026-09-20"
+  },
+  {
+    "source": "Lunar Mansions",
+    "target": "månhus",
+    "flag": "terminology",
+    "note": "Konfidensgrad: 100.0%, Granskad term: 2026-09-20"
+  },
+  {
+    "source": "Xingguan",
+    "target": "xingguan",
+    "flag": "terminology",
+    "note": "Konfidensgrad: 100.0%, Granskad term: 2026-09-20"
   }
 ]

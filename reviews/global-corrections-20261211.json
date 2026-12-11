@@ -1,0 +1,67 @@
+[
+  {
+    "date": "2026-12-11",
+    "source": "Please describe the Sky Culture",
+    "previous": "Vänligen beskriv himmelskulturen",
+    "canonical": "Beskriv himmelskulturen",
+    "historical_confidence": "1.0",
+    "reason": "Kort gränssnittstext behöver inte inledas med Vänligen; direkt imperativ är naturligare på svenska och följer projektets skrivpreferens.",
+    "context": "Stellarium, beskrivningsfält för himmelskultur",
+    "review_source": "Manuell kontextgranskning av Stellariums sträng på Transifex, 2026-12-11."
+  },
+  {
+    "date": "2026-12-11",
+    "source": "Reload the sky culture",
+    "previous": "Läs om stjärnmytologin",
+    "canonical": "Läs in himmelskulturen på nytt",
+    "historical_confidence": "1.0",
+    "reason": "Reload avser att läsa in himmelskulturen igen; Läs om betyder read about och stjärnmytologin är inte källans objekt.",
+    "context": "Stellarium, kommando för att ladda om vald himmelskultur",
+    "review_source": "Manuell kontextgranskning av Stellariums sträng på Transifex, 2026-12-11."
+  },
+  {
+    "source": "Determinative Star",
+    "target": "Bestämningsstjärna",
+    "reason": "Stellarium Chinese astronomy review; use one compound consistently for the designated primary star within a xingguan."
+  },
+  {
+    "source": "Division Star",
+    "target": "Delningsstjärnan",
+    "reason": "Stellarium review; Swedish compound and definite form used consistently in the description."
+  },
+  {
+    "source": "Grand White",
+    "target": "Stora vita",
+    "reason": "Stellarium review; Swedish historical epithet for Venus, replacing Norwegian-like “Store vite”."
+  },
+  {
+    "source": "Spark-Weaver",
+    "target": "Gnistvävaren",
+    "reason": "Stellarium review; Swedish compound and definite form used consistently in the description."
+  },
+  {
+    "source": "Year Star",
+    "target": "Årsstjärnan",
+    "reason": "Stellarium review; Swedish compound and definite form used consistently in the description."
+  },
+  {
+    "source": "Stabilizer Star",
+    "target": "Fyllnadsstjärnan",
+    "reason": "Stellarium review; translate the historical role described in source rather than malformed “stabilisatorsstjärna”."
+  },
+  {
+    "source": "Lunar Mansion",
+    "target": "månhus",
+    "reason": "Stellarium Chinese astronomy review; term for the lunar mansions used consistently in the article."
+  },
+  {
+    "source": "Lunar Mansions",
+    "target": "månhus",
+    "reason": "Stellarium Chinese astronomy review; Swedish plural is contextually determined by the article."
+  },
+  {
+    "source": "Xingguan",
+    "target": "xingguan",
+    "reason": "Stellarium Chinese astronomy review; retain the established pinyin term and explain it in the first occurrence."
+  }
+]

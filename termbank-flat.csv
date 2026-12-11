@@ -80334,7 +80334,7 @@ Detects holes inside polygons.,Detektera hål i polygoner.,1.0
 Detects intersections between different lines.,Detekterar skärningar mellan olika linjer.,1.0
 Detects self-intersecting geometries.,Detekterar självskärande geometrier.,1.0
 Determinant,Bestämmande,1.0
-Determinative Star,Bestämmande stjärna,1.0
+Determinative Star,Bestämningsstjärna,1.0
 Determine automatically,Bestäm automatiskt,1.0
 Determine driver.,Fastställ drivrutin.,1.0
 Determine file type:,Fastställ filtyp:,1.0
@@ -84247,7 +84247,7 @@ Division (Slash),Division (snedstreck),1.0
 Division (counter wideslash),Division (brett bakvänt snedstreck),1.0
 Division (wideslash),Division (brett snedstreck),1.0
 Division Spacing (px):,Avstånd mellan divisioner (px):,1.0
-Division Star,Delningsstjärna,1.0
+Division Star,Delningsstjärnan,1.0
 Division Style…,Indelningarnas stil…,1.0
 Division by zero,Delning med noll,0.667
 Division by zero at %L,Division med noll vid %L,1.0
@@ -117761,7 +117761,7 @@ Grand Sum,Total summa,1.0
 Grand Temple of Amun,Stort amontempel,1.0
 Grand Total,Slutsumma,1.0
 Grand Var,Total varians,1.0
-Grand White,Store vite,1.0
+Grand White,Stora vita,1.0
 Grand est,Grand-Est,1.0
 Grandchildren,Barnbarn,1.0
 Granddaughter,Sondotter eller dotterdotter,1.0
@@ -187277,7 +187277,7 @@ Please create a calendar first.,Vänlligen skapa en kalender först.,1.0
 Please credit:,Kreditera:,1.0
 Please define some identities here,Definiera några identiteter här,1.0
 Please define the print volume.,Definera utskriftsvolymen.,1.0
-Please describe the Sky Culture,Vänligen beskriv himmelskulturen,1.0
+Please describe the Sky Culture,Beskriv himmelskulturen,1.0
 Please describe this Alert.,Vänligen beskriv denna varning.,1.0
 Please describe this Removal Rule.,Vänligen beskriv denna Removal Rule.,1.0
 Please describe this Report.,Vänligen beskriv denna rapport.,1.0
@@ -200565,7 +200565,7 @@ Reload the document,Återinläs dokumentet,0.6
 Reload the list of certificates.,Ladda om listan med certifikat.,1.0
 Reload the package cache,Läs om paketcachen,1.0
 Reload the saved file,Ladda om den sparade filen,1.0
-Reload the sky culture,Läs om stjärnmytologin,1.0
+Reload the sky culture,Läs in himmelskulturen på nytt,1.0
 Reload the table,Ladda om tabellen,1.0
 Reload the window,Läs in fönstret igen,1.0
 Reload this file,Läs om denna fil,1.0
@@ -233554,7 +233554,7 @@ Spare,Reserv,1.0
 Spare Tyre Nebula,Reservdäcksnebulosan,1.0
 Spare ressources,Reserverade resurser,1.0
 Spares,Reserver,1.0
-Spark-Weaver,Gnistvävare,1.0
+Spark-Weaver,Gnistvävaren,1.0
 Sparkle,Gnistra,1.0
 Sparkline Data Range,Dataområde för miniatyrdiagram,1.0
 Sparkline Properties,Egenskaper för miniatyrdiagram,1.0
@@ -234951,7 +234951,7 @@ Stabilize Plane,Stabilisera planet,1.0
 Stabilize Rotation,Stabilisera rotationen,1.0
 Stabilize Scale,Stabilisera skalan,1.0
 Stabilize Stroke,Stabilisera slaganfall,1.0
-Stabilizer Star,Stabilisatorsstjärna,1.0
+Stabilizer Star,Fyllnadsstjärnan,1.0
 Stabilizer Stroke Factor,Stabilisator Slagfaktor,1.0
 Stabilizer Stroke Radius,Stabilisator Slaglängd Radie,1.0
 Stabilizing a panning shot.,Stabilisering av en panorerande bild.,1.0
@@ -277210,7 +277210,7 @@ Year (two digits),Årtal (två siffror),1.0
 Year Date,År Datum,1.0
 Year Distribution,Distribuerat år,1.0
 Year Month Day,År Månad Dag,1.0
-Year Star,Årstjärna,1.0
+Year Star,Årsstjärnan,1.0
 Year Tag,År,1.0
 Year color:,Årsfärg:,1.0
 Year font:,Typsnitt för år:,1.0
@@ -327286,3 +327286,6 @@ Vault Settings,valvinställningar,0.9
 WebSocket connection,WebSocket-anslutning,0.9
 unevaluated string,icke-utvärderad sträng,1.0
 Brazil Portuguese,brasiliansk portugisiska,1.0
+Lunar Mansion,månhus,1.0
+Lunar Mansions,månhus,1.0
+Xingguan,xingguan,1.0
