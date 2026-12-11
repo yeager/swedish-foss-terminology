@@ -6,3 +6,4 @@
 - CSV/JSON-exporterna innehåller 325 973 termpar; TBX innehåller 325 971 XML-kompatibla poster.
 
 - Lägg till `cubit` → `aln` och `cubits` → `alnar` efter granskning av Stellariums Al-Sufi-beskrivning. CSV, JSON, TBX och Weblate-exporten är synkroniserade.
+- Rätta `Threshers` → `tröskare` efter kontroll av betydelsen i Stellariums sibiriska himmelskultur; CSV, JSON, TBX och Weblate-exporten är synkroniserade.
