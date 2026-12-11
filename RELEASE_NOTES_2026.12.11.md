@@ -9,3 +9,4 @@
 - Rätta `Threshers` → `tröskare` efter kontroll av betydelsen i Stellariums sibiriska himmelskultur; CSV, JSON, TBX och Weblate-exporten är synkroniserade.
 
 - Lägg till `Komi people` → `komierna`, verifierat mot NE och Stellariums aktuella källtext.
+- Lägg till `Chukotka` → `Tjuktjien`, svensk exonym enligt SAOB och Stellariums källbeskrivning.
