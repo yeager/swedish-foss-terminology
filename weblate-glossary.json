@@ -1955845,5 +1955845,17 @@
     "target": "xingguan",
     "flag": "terminology",
     "note": "Konfidensgrad: 100.0%, Granskad term: 2026-09-20"
+  },
+  {
+    "source": "cubit",
+    "target": "aln",
+    "flag": "terminology",
+    "note": "Konfidensgrad: 95.0%, Granskad term: 2026-09-20"
+  },
+  {
+    "source": "cubits",
+    "target": "alnar",
+    "flag": "terminology",
+    "note": "Konfidensgrad: 95.0%, Granskad term: 2026-09-20"
   }
 ]

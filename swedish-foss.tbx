@@ -325971,4 +325971,6 @@
 <termEntry id="term_325969"><langSet xml:lang="en"><tig><term>Lunar Mansion</term></tig></langSet><langSet xml:lang="sv"><tig><term>månhus</term><note>Konfidensgrad: 100.0%</note></tig></langSet></termEntry>
 <termEntry id="term_325970"><langSet xml:lang="en"><tig><term>Lunar Mansions</term></tig></langSet><langSet xml:lang="sv"><tig><term>månhus</term><note>Konfidensgrad: 100.0%</note></tig></langSet></termEntry>
 <termEntry id="term_325971"><langSet xml:lang="en"><tig><term>Xingguan</term></tig></langSet><langSet xml:lang="sv"><tig><term>xingguan</term><note>Konfidensgrad: 100.0%</note></tig></langSet></termEntry>
+<termEntry id="term_325972"><langSet xml:lang="en"><tig><term>cubit</term></tig></langSet><langSet xml:lang="sv"><tig><term>aln</term><note>Konfidensgrad: 95.0%</note></tig></langSet></termEntry>
+<termEntry id="term_325973"><langSet xml:lang="en"><tig><term>cubits</term></tig></langSet><langSet xml:lang="sv"><tig><term>alnar</term><note>Konfidensgrad: 95.0%</note></tig></langSet></termEntry>
 </body></text></martif>
