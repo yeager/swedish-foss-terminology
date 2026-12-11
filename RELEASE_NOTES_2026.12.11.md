@@ -7,3 +7,5 @@
 
 - Lägg till `cubit` → `aln` och `cubits` → `alnar` efter granskning av Stellariums Al-Sufi-beskrivning. CSV, JSON, TBX och Weblate-exporten är synkroniserade.
 - Rätta `Threshers` → `tröskare` efter kontroll av betydelsen i Stellariums sibiriska himmelskultur; CSV, JSON, TBX och Weblate-exporten är synkroniserade.
+
+- Lägg till `Komi people` → `komierna`, verifierat mot NE och Stellariums aktuella källtext.
