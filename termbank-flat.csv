@@ -230813,7 +230813,7 @@ Slowest,Långsammast,1.0
 Slowly open your eyes,Öppna ögonen långsamt,1.0
 Slrnface failed: %s.,Slrnface misslyckades: %s.,1.0
 Slug,Slugg,1.0
-Slug %r isn’t registered.,Slugen %r är inte registrerad.,1.0
+Slug %r isn’t registered.,URL-segmentet %r är inte registrerat.,1.0
 Slug (up to %(max_length)s),Slug (upp till %(max_length)s),1.0
 Slug of category.,Kategoriens slug.,1.0
 Slur Angle/Position,legatobåge vinkel/position,1.0

@@ -1379528,7 +1379528,7 @@
   },
   {
     "source": "Slug %r isn’t registered.",
-    "target": "Slugen %r är inte registrerad.",
+    "target": "URL-segmentet %r är inte registrerat.",
     "flag": "terminology",
     "note": "Konfidensgrad: 100.0%"
   },
