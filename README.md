@@ -19,7 +19,7 @@ fullständiga källan; TBX-exporten innehåller 325 971 XML-kompatibla poster.
 Två poster med XML-förbjudna kontrolltecken redovisas separat i
 `swedish-foss.excluded.json`, så att data aldrig tyst ändras för att passa ett
 format. Kontrollskript och CI jämför exporternas text, översättning och
-konfidens innan ändringar publiceras. Senaste verifierade korrigering: [`geodesist` → `geodet` i Stellariums yrkesbeskrivningar](RELEASE_NOTES_2026.12.12.md). Tidigare: [Stellarium-terminologi för kinesisk astronomi](RELEASE_NOTES_2026.12.11.md), [LMMS-termen för bläddraren för insticksmoduler](RELEASE_NOTES_2026.12.09.md). Tidigare: [rättade plugin-termer](RELEASE_NOTES_2026.12.08.md), [kalkylatortermer och synkroniserade exporter](RELEASE_NOTES_2026.12.07.md) och [`Dominica` skiljs från Dominikanska republiken](RELEASE_NOTES_2026.11.28.md).
+konfidens innan ändringar publiceras. Senaste verifierade korrigering: 43 Stellarium-termer för geologiska ytformationer; även [`geodesist` → `geodet`](RELEASE_NOTES_2026.12.12.md). Tidigare: [Stellarium-terminologi för kinesisk astronomi](RELEASE_NOTES_2026.12.11.md), [LMMS-termen för bläddraren för insticksmoduler](RELEASE_NOTES_2026.12.09.md). Tidigare: [rättade plugin-termer](RELEASE_NOTES_2026.12.08.md), [kalkylatortermer och synkroniserade exporter](RELEASE_NOTES_2026.12.07.md) och [`Dominica` skiljs från Dominikanska republiken](RELEASE_NOTES_2026.11.28.md).
 
 ### Kärnfunktioner
 
