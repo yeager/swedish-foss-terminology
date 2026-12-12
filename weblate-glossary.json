@@ -733754,31 +733754,31 @@
   },
   {
     "source": "High-shelf",
-    "target": "Högsockel",
+    "target": "Högfrekvent hyllfilter",
     "flag": "terminology",
     "note": "Konfidensgrad: 100.0%"
   },
   {
     "source": "High-shelf active",
-    "target": "Högsockel aktiv",
+    "target": "Högfrekvent hyllfilter aktiverat",
     "flag": "terminology",
     "note": "Konfidensgrad: 100.0%"
   },
   {
     "source": "High-shelf freq",
-    "target": "Högsockel frekv.",
+    "target": "Frekvens för högfrekvent hyllfilter",
     "flag": "terminology",
     "note": "Konfidensgrad: 100.0%"
   },
   {
     "source": "High-shelf gain",
-    "target": "Högsockel först.",
+    "target": "Förstärkning för högfrekvent hyllfilter",
     "flag": "terminology",
     "note": "Konfidensgrad: 100.0%"
   },
   {
     "source": "High-shelf res",
-    "target": "Högsockel uppl.",
+    "target": "Resonans i högfrekvent hyllfilter",
     "flag": "terminology",
     "note": "Konfidensgrad: 100.0%"
   },
@@ -889532,31 +889532,31 @@
   },
   {
     "source": "Low-shelf",
-    "target": "Lågsockel",
+    "target": "Lågfrekvent hyllfilter",
     "flag": "terminology",
     "note": "Konfidensgrad: 100.0%"
   },
   {
     "source": "Low-shelf active",
-    "target": "Lågsockel aktiv",
+    "target": "Lågfrekvent hyllfilter aktiverat",
     "flag": "terminology",
     "note": "Konfidensgrad: 100.0%"
   },
   {
     "source": "Low-shelf freq",
-    "target": "Lågsockel frekv.",
+    "target": "Frekvens för lågfrekvent hyllfilter",
     "flag": "terminology",
     "note": "Konfidensgrad: 100.0%"
   },
   {
     "source": "Low-shelf gain",
-    "target": "Lågsockel först.",
+    "target": "Förstärkning för lågfrekvent hyllfilter",
     "flag": "terminology",
     "note": "Konfidensgrad: 100.0%"
   },
   {
     "source": "Low-shelf res",
-    "target": "Lågsockel uppl.",
+    "target": "Resonans i lågfrekvent hyllfilter",
     "flag": "terminology",
     "note": "Konfidensgrad: 100.0%"
   },

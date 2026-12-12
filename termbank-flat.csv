@@ -122842,11 +122842,11 @@ High-performance mail transport agent,Högpresterande e-posttransportagent,1.0
 High-precision arithmetic,Aritmetik med hög precision,1.0
 High-priority code rate,Högprioriterad kodhastighet,1.0
 High-quality water effects,Högkvalitativa vatteneffekter,1.0
-High-shelf,Högsockel,1.0
-High-shelf active,Högsockel aktiv,1.0
-High-shelf freq,Högsockel frekv.,1.0
-High-shelf gain,Högsockel först.,1.0
-High-shelf res,Högsockel uppl.,1.0
+High-shelf,Högfrekvent hyllfilter,1.0
+High-shelf active,Högfrekvent hyllfilter aktiverat,1.0
+High-shelf freq,Frekvens för högfrekvent hyllfilter,1.0
+High-shelf gain,Förstärkning för högfrekvent hyllfilter,1.0
+High-shelf res,Resonans i högfrekvent hyllfilter,1.0
 High-velocity Cloud,Moln med hög hastighet,1.0
 High/Mid Split,Hög/mellan delning,1.0
 High/normal print quality,Hög/Normal utskriftskvalitet,1.0
@@ -148888,11 +148888,11 @@ Low-pass filter,Lågpassfilter,1.0
 Low-pass stages:,Lågpassteg:,1.0
 Low-pass type,Lågpasstyp,1.0
 Low-priority code rate,Lågprioriterad kodhastighet,1.0
-Low-shelf,Lågsockel,1.0
-Low-shelf active,Lågsockel aktiv,1.0
-Low-shelf freq,Lågsockel frekv.,1.0
-Low-shelf gain,Lågsockel först.,1.0
-Low-shelf res,Lågsockel uppl.,1.0
+Low-shelf,Lågfrekvent hyllfilter,1.0
+Low-shelf active,Lågfrekvent hyllfilter aktiverat,1.0
+Low-shelf freq,Frekvens för lågfrekvent hyllfilter,1.0
+Low-shelf gain,Förstärkning för lågfrekvent hyllfilter,1.0
+Low-shelf res,Resonans i lågfrekvent hyllfilter,1.0
 Low-speed shutter function not available,Låghastighetsslutarfunktion inte tillgänglig,1.0
 Low:,Lågt:,1.0
 LowRes NX program,LowRes NX-program,1.0
