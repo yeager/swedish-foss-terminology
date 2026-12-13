@@ -1,0 +1,12 @@
+[
+  {
+    "date": "2026-12-13",
+    "source": "Sri Lankan Rupee",
+    "previous": "Sri Lankansk rupee",
+    "canonical": "Lankesisk rupie",
+    "historical_confidence": "1.0",
+    "reason": "Rättade ett felaktigt och delvis oöversatt kanoniskt mål. Svensk bankterminologi använder Lankesisk rupie för valutan LKR.",
+    "context": "Currency name for Sri Lanka (LKR).",
+    "review_source": "Nordea, Utlandsbetalningar – länder och valutor: https://www.nordea.se/Images/154-544258/utlandsbetalningar-lander-valutor-privatkunder.pdf#page=7"
+  }
+]
