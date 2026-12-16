@@ -1,6 +1,8 @@
 # Ordlistor från språkgranskningar
 
-Denna utgåva innehåller **106 004 uppslag i 155 projektordlistor** (se `stats.json` för aktuell verifierad fördelning).
+Denna utgåva innehåller **107 363 uppslag i 171 projektordlistor** (se `stats.json` för aktuell verifierad fördelning).
+
+Den 16 december 2026 tillkom 1 357 svenska enordsöversättningar ur [Transifex-granskningarna](https://github.com/yeager/translations/tree/6f7137701a8dee3f067daa135d273346d094cea0/Transifex). Av dessa kommer 712 från granskade TMX-filer för Veyon (268), qBittorrent (208), ownCloud för Android (95), OctoPrint (83), Nextcloud News för Android (39) och eopkg (19). Övriga 645 kommer från återlästa granskningsbeslut för MuseScore (258), ownCloud för iOS (250), QGIS (44), två versioner av HandBrake (53), fyra Deepin-program (38) och Midnight Commander (2). Varje uppslag hänvisar till en granskad källpost med eget ID. Ord som varierar mellan projekten ska bedömas i sin kontext.
 
 [glossaries](glossaries/) innehåller CSV och TBX med korta termer och gränssnittsfraser från granskningarna. [data](data/) är motsvarande JSONL-källa och [stats.json](stats.json) innehåller verifierade antal. Uppslagen är avgränsade till respektive projekt och kontext; de ersätter inte den allmänna termbanken.
 
@@ -30,3 +32,7 @@ Kontrollen jämför samtliga termpar och metadata mellan JSONL, CSV och TBX. Fö
 Källtexter som saknades i publiceringskvitton återställdes med kvalificerade projekt- och sträng-ID:n från Crowdin-exporter och Weblates API. API-källan och dess kontrollsumma sparas i `source_evidence`. Källtext och översättning kopplas aldrig ihop enbart genom ordens position i en fil. `inventory.json` redovisar underlag, undantag och kompletterande lokala rättelser.
 
 23 pluralposter i Bitwarden, en pluralpost i PCSX2 och 30 poster i Libre Menu Editor fick kompletterande lokala rättelser vid insamlingen. De har särskild publiceringsstatus och är inte rapporterade som uppladdade till respektive översättningsplattform. Kontrollsumman i `evidence` avser det lästa granskningsunderlaget, medan länken kan gå till projektets översättningsvy; en levande Crowdin- eller Weblate-sida är inte ett oföränderligt arkiv.
+
+## Lokala rättningar den 16 december 2026
+
+25 äldre uppslag i åtta projekt har rättats lokalt. Anteckning och publiceringsstatus markerar ändringen, och hänvisningen avser fortfarande det ursprungliga underlaget. I den allmänna termbanken har även 162 svenska måltexter korrigerats, bland annat för teckenkodning och tre lika konsonanter. Källtexterna och konsensusvärdena är bevarade. Se [Språkrådets råd om tre lika konsonanter](https://frageladan.isof.se/faqs/31080), [bindestreck](https://frageladan.isof.se/faqs/30528) och [foge-s](https://frageladan.isof.se/faqs/30843).

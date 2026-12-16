@@ -5395,7 +5395,7 @@ summa:·%s",1.0
 %sbit or higher PHP required.,%sbit eller nyare PHP krävs.,1.0
 %scannot create header: %s,%skan inte skapa rubrik: %s,1.0
 %sclass means/stddev for each band%s%s,%sklassmedelvärde/stddev för varje band%s%s,1.0
-%sclass separability matrix%s%s,%smatris för klassseparabilitet%s%s,1.0
+%sclass separability matrix%s%s,%smatris för klasseparabilitet%s%s,1.0
 %sfor sequence %s.%s,%sför sekvens %s.%s,1.0
 %siPod 5G Support,%siPod 5G-stöd,1.0
 %sinitial means for each band%s%s,%sinitiala medelvärden för varje band%s%s,1.0
@@ -17168,8 +17168,8 @@ text",1.0
 :func:`create_task`,:func:`skapa_uppgift`,1.0
 :func:`current_task`,:func:`aktuell_uppgift`,1.0
 :guilabel:`Above currently selected layer`,:guilabel:`Över aktuellt valt lager`,1.0
-:guilabel:`Access repository`,:guilabel:`Ãtkomst till arkiv`,1.0
-:guilabel:`Access the internal repository`,:guilabel:`Ãppna det interna arkivet`,1.0
+:guilabel:`Access repository`,:guilabel:`Åtkomst till arkiv`,1.0
+:guilabel:`Access the internal repository`,:guilabel:`Öppna det interna arkivet`,1.0
 :guilabel:`Actions`,:guilabel:`Åtgärder`,1.0
 :guilabel:`Active Raster Layer` resolution,:guilabel:`Aktivt rasterlager`-upplösning,1.0
 :guilabel:`Add Layer to Project`,:guilabel:`Lägg till lager i projektet`,1.0
@@ -17338,8 +17338,8 @@ text",1.0
 :kbd:`Alt+PageDown` or,:kbd:`Alt+PageDown` eller,1.0
 :kbd:`Alt+PageUp` or,:kbd:`Alt+PageUp` eller,1.0
 :kbd:`Alt+key` for ``1 px`` movement,:kbd:`Alt+tangent` för ``1 px`` rörelse,1.0
-:kbd:`Alt+â` or,:kbd:`Alt+â` eller,1.0
-:kbd:`Alt+â` or,:kbd:`Alt+â` eller,1.0
+:kbd:`Alt+â` or,:kbd:`Alt+↑` eller,1.0
+:kbd:`Alt+â` or,:kbd:`Alt+↓` eller,1.0
 :kbd:`Alt-LMB` -- Single faces,:kbd:`Alt-LMB` -- Enstaka ansikten,1.0
 :kbd:`Alt-Left`,:kbd:`Alt-Vänster`,1.0
 :kbd:`Alt-Right`,:kbd:`Alt-Höger`,1.0
@@ -17360,8 +17360,8 @@ text",1.0
 :kbd:`Ctrl+U` or,:kbd:`Ctrl+U` eller,1.0
 :kbd:`Ctrl+Y` or,:kbd:`Ctrl+Y` eller,1.0
 :kbd:`Ctrl+` or :kbd:`Alt+`,:kbd:`Ctrl+` eller :kbd:`Alt+`,1.0
-:kbd:`Ctrl+â` or,:kbd:`Ctrl+â` eller,1.0
-:kbd:`Ctrl+â` or,:kbd:`Ctrl+â` eller,1.0
+:kbd:`Ctrl+â` or,:kbd:`Ctrl+↑` eller,1.0
+:kbd:`Ctrl+â` or,:kbd:`Ctrl+↓` eller,1.0
 :kbd:`Ctrl-B` (Bevel Edges),:kbd:`Ctrl-B` (avfasade kanter),1.0
 :kbd:`Ctrl-I` -- Invert selection.,:kbd:`Ctrl-I` -- Invertera valet.,1.0
 :kbd:`Ctrl-LMB` erase the Color Attribute.,:kbd:`Ctrl-LMB` raderar färgattributet.,1.0
@@ -23536,7 +23536,7 @@ Access clipboard,Kommer åt klippbordet,1.0
 Access code,Åtkomstkod,1.0
 Access connection,Åtkomstanslutning,1.0
 Access constraints,Åtkomstbegränsningar,1.0
-Access control,Ãtkomstkontroll,0.5
+Access control,Åtkomstkontroll,0.5
 Access control rule action,Åtgärd för regel för åtkomstkontroll,1.0
 Access control rule condition,Villkor för regel för åtkomstkontroll,1.0
 Access control rules,Åtkomstregler,1.0
@@ -23547,9 +23547,9 @@ Access denied (@status_code),Åtkomst nekad (@status_code),1.0
 Access denied ({0}),Åtkomst nekad ({0}),1.0
 Access denied by huntgroup %s:%d,Åtkomst nekad av huntgroup %s:%d,1.0
 Access denied to %1.,Åtkomst nekades till %1.,1.0
-Access denied!,Ãtkomst nekad!,0.8
-Access denied.,Ãtkomst nekad.,0.333
-Access denied. Reason: %s,Ãtkomst nekad. Anledning: %s,1.0
+Access denied!,Åtkomst nekad!,0.8
+Access denied.,Åtkomst nekad.,0.333
+Access denied. Reason: %s,Åtkomst nekad. Anledning: %s,1.0
 Access denied: %1,Åtkomst nekad: %1,1.0
 Access details,Åtkomstuppgifter,1.0
 Access domain,Åtkomstdomän,1.0
@@ -23565,8 +23565,8 @@ Access full coverage,Få tillgång till hela täckningen,1.0
 Access hardware information,Kom åt hårdvaruinformation,1.0
 Access interface,Åtkomstgränssnitt,1.0
 Access key,Åtkomstnyckel,1.0
-Access key ID,Ãtkomstnyckel-ID,1.0
-Access key secret,Ãtkomstnyckelhemlighet,1.0
+Access key ID,Åtkomstnyckel-ID,1.0
+Access key secret,Åtkomstnyckelhemlighet,1.0
 Access key:,Åtkomstnyckel:,1.0
 Access libvirt service,Kom åt libvirt-tjänst,1.0
 Access links,Åtkomstlänkar,1.0
@@ -23597,7 +23597,7 @@ Access point,Åtkomstpunkt,1.0
 Access points,Accesspunkter,1.0
 Access previously used file,Kom åt tidigare använd fil,1.0
 Access remote desktops,Kom åt fjärrskrivbord,1.0
-Access repository,Ãppna arkivet,1.0
+Access repository,Öppna arkivet,1.0
 Access requires authentication,Åtkomst kräver autentisering,1.0
 Access restrictions,Begränsningar av åtkomst,1.0
 Access rights:,Rättigheter  :,1.0
@@ -23612,7 +23612,7 @@ Access the Files overview page,Öppna översiktssidan för filer,1.0
 Access the Internet,Kom åt Internet,1.0
 Access the catalog,Öppna katalogen,1.0
 Access the image menu,Kom åt bildmenyn,1.0
-Access the internal repository,Ãppna det interna arkivet,1.0
+Access the internal repository,Öppna det interna arkivet,1.0
 Access this device,Åtkomst till den här enheten,1.0
 Access through untrusted domain,Åtkomst genom obetrodd domän,1.0
 Access to $(ARG1) was denied.,Åtkomst till $(ARG1) nekas.,1.0
@@ -23731,7 +23731,7 @@ Accessing method calls,Tillgång till metodanrop,1.0
 Accessing network filter requires authorization,Åtkomst till nätverksfilter kräver behörighet,1.0
 Accessing network port requires authorization,Åtkomst till nätverksporten kräver behörighet,1.0
 Accessing network requires authorization,Åtkomst till nätverket kräver behörighet,1.0
-Accessing repositories,Ãtkomst till arkiv,1.0
+Accessing repositories,Åtkomst till arkiv,1.0
 Accessing storage pool requires authorization,Åtkomst till lagringspoolen kräver behörighet,1.0
 Accessing storage volume requires authorization,Åtkomst till lagringsvolym kräver behörighet,1.0
 Accessing the Repository,Tillgång till förvaret,1.0
@@ -23930,7 +23930,7 @@ Achievements,Prestationer,0.9
 Achievements (hardcore),Prestationer (hardcore),1.0
 Achievements (softcore),Prestationer (softcore),1.0
 Achievements Settings,Inställningar för prestationer,1.0
-Achievements unlocked: %d/%d,Prestationer upplåsta: 1%d/2%d,1.0
+Achievements unlocked: %d/%d,Upplåsta prestationer: %d/%d,1.0
 Achievements…,Prestationer…,1.0
 Achille-Claude; French composer (1862-1918).,Achille-Claude; fransk kompositör (1862-1918).,1.0
 Achilles,Akilles,1.0
@@ -27860,7 +27860,7 @@ Adjust music volume,Justera volym för musik,1.0
 Adjust origin of the rotation,Justera rotationens origo,1.0
 Adjust outline width,Justera konturbredd,1.0
 Adjust pitch,Justera tonhöjden,1.0
-Adjust privileges,Ãndra privilegier,1.0
+Adjust privileges,Ändra privilegier,1.0
 Adjust raster map colors,Justera färgerna på rasterkartan,1.0
 Adjust saturation,Justera mättnad,1.0
 Adjust scaling range,Justera skalningsintervall,1.0
@@ -28246,7 +28246,7 @@ Advanced Reed/Cotton Farm,Avancerad vass-/bomullsgård,1.0
 Advanced Rename Tool,Avancerat namnbytesverktyg,1.0
 Advanced Reordering,Avancerad omorganisering,1.0
 Advanced Restore,Avancerad återställning,1.0
-Advanced Rig Generation,Avancerad rigggenerering,1.0
+Advanced Rig Generation,Avancerad riggenerering,1.0
 Advanced Scout,Avancerad spejare,1.0
 Advanced Scout’s House,Avancerad spejarbostad,1.0
 Advanced Search,Avancerad sökning,1.0
@@ -28349,7 +28349,7 @@ Advantages,Fördelar,1.0
 Advene Video annotation,Advene video-anteckningar,1.0
 Adventure,Äventyr,1.0
 Adventure (All),Äventyrsspel (Alla),1.0
-Adventure / RPG,Ãventyr / RPG,1.0
+Adventure / RPG,Äventyr / RPG,1.0
 Adventure / Western / War,Äventyr / Västern / Krig,1.0
 Adventure Game,Äventyrsspel,1.0
 Adventure Rupes,Äventyr Rupes,1.0
@@ -32151,7 +32151,7 @@ Analyzing process command line,Analyserar processkommandorad,1.0
 Analyzing project...,Analyserar projekt...,1.0
 Analyzing translation...,Analyserar översättning...,1.0
 Analyzing...,Analyserar...,1.0
-Analyzingâ¦,Analyserarâ¦,1.0
+Analyzingâ¦,Analyserar…,1.0
 Anamorphic:,Anamorft:,1.0
 Anandibai; Indian pioneer physician (1865-1887).,Anandibai; indisk läkarpionjär (1865-1887).,1.0
 Anania; Armenian geographer (620(?)-685(?)).,Anania; armenisk geograf (620(?)-685(?)).,1.0
@@ -32792,7 +32792,7 @@ Announcing,Tillkännagör,1.0
 Announcing…,Meddelar...,1.0
 Annoyed,Irriterad,1.0
 Annoying in-jokes,Irriterande interna skämt,1.0
-Annual,Ãrlig,1.0
+Annual,Årlig,1.0
 Annual Report,Årsrapport,1.0
 Annual Schedule,Årligt schema,1.0
 Annual drift:,Årlig drift:,1.0
@@ -34390,7 +34390,7 @@ Arduino Sketch Project,Arduino-skissprojekt,1.0
 Arduino integration with arduino-cli,Arduino-integration med arduino-cli,1.0
 Are You Sure?,Är du säker?,1.0
 Are deleted,Är borttagna,1.0
-Are donations through Liberapay tax-deductible?,Ãr donationer genom Liberapay avdragsgilla?,1.0
+Are donations through Liberapay tax-deductible?,Är donationer genom Liberapay avdragsgilla?,1.0
 Are our soldiers strong enough?,Är våra soldater starka nog?,1.0
 Are there other guests too?,Finns det andra gäster också?,1.0
 Are these minor grid lines,Är detta mindre rutnätslinjer,1.0
@@ -34405,11 +34405,11 @@ Are you high?,Är du hög?,1.0
 Are you hungry little fella?,"Är du hungrig, lilla vän?",1.0
 Are you okay?,Är du okej?,1.0
 Are you ready now?,Är du redo nu?,1.0
-Are you really {0}?,Ãr du verkligen {0}?,1.0
+Are you really {0}?,Är du verkligen {0}?,1.0
 Are you sure?,Är du säker?,0.974
 Are you sure? [^{Y^}/^{N^}],Är du säker? [^{J^}/^{N^}],1.0
 Are you the project owner?,Är du projektägare?,1.0
-Are you {user_name}?,Ãr du {user_name}?,1.0
+Are you {user_name}?,Är du {user_name}?,1.0
 Area,Område,0.659
 Area %d,Område %d,1.0
 Area %d has no boundaries,Område %d har inga gränser,1.0
@@ -35248,7 +35248,7 @@ Ask AI…,Fråga AI…,1.0
 Ask Application,Fråga program,1.0
 Ask Application…,Fråga program…,1.0
 Ask Assistant…,Fråga assistenten...,1.0
-Ask Before Interrupting Video,Fråga innan avbrytning av video,1.0
+Ask Before Interrupting Video,Fråga innan videon avbryts,1.0
 Ask Fedora,Fråga Fedora,1.0
 Ask Good Questions,Ställ bra frågor,1.0
 Ask IA,Fråga AI,1.0
@@ -36643,7 +36643,7 @@ Audit Event Log,Revisionshändelselogg,1.0
 Audit Events,Revisionshändelser,1.0
 Audit Log,Auditeringslogg,0.25
 Audit Log Purged by %s,Granskningsloggen rensas av %s,1.0
-Audit Log Retention,Lagring av kontrolllogg,1.0
+Audit Log Retention,Lagring av kontrollogg,1.0
 Audit Media,Granska media,1.0
 Audit Session,Granskningssession,1.0
 Audit Type:,Audit-typ:,0.5
@@ -39874,7 +39874,7 @@ Back to Previous Screen,Tillbaka till föregående skärm,1.0
 Back to Start,Tillbaka till start,1.0
 Back to View documentation,Tillbaka till vy-dokumentation,1.0
 Back to Work,Tillbaka till arbetet,1.0
-Back to accounts,Tilllbaka till konton,1.0
+Back to accounts,Tillbaka till konton,1.0
 Back to blog,Tillbaka till bloggen,1.0
 Back to content editing,Tillbaka till innehållsredigering,1.0
 Back to current conversation,Tillbaka till aktuell konversation,1.0
@@ -41449,7 +41449,7 @@ Basic Range Selection,Enkel intervallmarkering,1.0
 Basic Rare Tree Cutter’s Hut,Grundläggande sällsynt trädhuggares stuga,1.0
 Basic Reed Yard,Grundläggande vassodling,1.0
 Basic Reed/Cotton Farm,Grundläggande vass-/bomullsodling,1.0
-Basic Rig Generation,Grundläggande rigggenerering,1.0
+Basic Rig Generation,Grundläggande riggenerering,1.0
 Basic Sawmill,Grundläggande sågverk,1.0
 Basic Scan,Enkel genomsökning,1.0
 Basic Scout,Enkel spejare,1.0
@@ -42511,7 +42511,7 @@ Billing Address,Fakturaadress,1.0
 Billing Email,E-postadress för fakturering,1.0
 Billing Info,Faktureringsinformation,1.0
 Billing information,Faktureringsinformation,1.0
-Billing overview,Ãversikt av fakturering,1.0
+Billing overview,Översikt av fakturering,1.0
 Billing plan,Faktureringsplan,1.0
 Billing plan creation and assignment,Skapande och tilldelning av faktureringsplaner,1.0
 Billings,Betalningar,1.0
@@ -46386,7 +46386,7 @@ Burned Down,Nedbränd,1.0
 Burned Into Video,Inbränd i videon,1.0
 Burner,Brännare,1.0
 Burnham's Nebula,Burnhams nebulosa,1.0
-Burning,Brännning,0.5
+Burning,Bränning,0.5
 Burning (S)VCD,Bränner (s)vcd-skiva,1.0
 Burning Bush Nebula,Brinnande buskens nebulosa,0.5
 Burning CD,Bränner cd,1.0
@@ -46408,7 +46408,7 @@ Burning of Jan Hus,Jan Hus eldbegängelse,1.0
 Burning speed,Brännhastighet,1.0
 Burning video DVD,Bränner video-dvd,1.0
 Burning video disc,Bränner videoskiva,1.0
-"Burning, please wait...","Brännning, vänligen vänta...",1.0
+"Burning, please wait...","Bränning, vänligen vänta...",1.0
 Burns,Brännskador,1.0
 Burns Night,Burns natt,1.0
 Burns coal.,Förbränner kol.,0.667
@@ -52759,7 +52759,7 @@ Change HTML Url,Ändra HTML-url,1.0
 Change Height Tool,Höjdändringsverktyg,1.0
 Change History,Ändringshistorik,1.0
 Change Hotkey,Ändra kortkommando,1.0
-Change ID,Ãndra ID,1.0
+Change ID,Ändra ID,1.0
 Change Icon,Ändra ikon,1.0
 Change Icon...,Ändra ikon...,1.0
 Change Image,Ändra bild,1.0
@@ -53058,7 +53058,7 @@ Change action PDF,Ändra åtgärder PDF,1.0
 Change activation email address,Ändra e-postadress för aktivering,1.0
 Change active material :kbd:`U`,Byte av aktivt material :kbd:`U`,1.0
 Change admin password...,Ändra administratörslösenord...,1.0
-Change all column collations,Ãndra alla kolumners sortering,1.0
+Change all column collations,Ändra alla kolumners sortering,1.0
 Change all images in document,Ändra alla bilder i dokumentet,1.0
 Change all images in selection,Ändra alla bilder i markeringen,1.0
 Change alpha transparency along stroke,Ändra alfa-genomskinlighet längs stroke,1.0
@@ -53095,7 +53095,7 @@ Change brightness of green,Ändra ljusstyrkan för grönt,1.0
 Change brightness of red,Ändra ljusstyrkan för rött,1.0
 Change bug from command-line mailreader,Ändra bugg från kommandoradens mailreader,1.0
 Change bugs,Ändra buggar,1.0
-Change camera,Ãndra kamera,1.0
+Change camera,Ändra kamera,1.0
 Change case of each name,Ändra fall för varje namn,1.0
 Change case to lowercase.,Ändra versaler till gemener.,1.0
 Change case to uppercase.,Ändra versaler till stora bokstäver.,1.0
@@ -53203,7 +53203,7 @@ Change grid units,Ändra rutnätets enheter,1.0
 Change handle,Ändra handtag,1.0
 Change handler,Byte av handläggare,1.0
 Change height,Ändra höjd,1.0
-Change history,Ãndringshistorik,1.0
+Change history,Ändringshistorik,1.0
 Change history: %s,Ändringshistorik: %s,1.0
 Change host name,Ändra värdnamn,1.0
 Change hostlun id error.,Fel vid ändring av värd-lun-ID.,1.0
@@ -53298,7 +53298,7 @@ Change opacity of class <%s>,Ändra opacitet för klass <%s>,1.0
 Change options affecting the gameplay.,Ändra alternativ som påverkar spelet.,1.0
 Change or Append Notes,Ändra eller bifoga noter,1.0
 Change or display pager settings.,Ändra eller visa pager-inställningar.,1.0
-Change or reconfigure master server,Ãndra eller konfigurera om master-server,1.0
+Change or reconfigure master server,Ändra eller konfigurera om master-server,1.0
 Change or view list link,Ändra eller visa listlänk,1.0
 Change order,Ändra sortering,0.5
 Change order of pages,Ändra sidornas följd,1.0
@@ -53341,8 +53341,8 @@ Change perspective (angle of PLs),Ändra perspektiv (PL:s vinkel),1.0
 Change pgAdmin User Password,Ändra lösenord för pgAdmin-användare,1.0
 Change pin code,Ändra pinkod,1.0
 Change pixel filter,Ändra pixelfilter,1.0
-Change plan,Ãndra plan,1.0
-Change plan or payment method,Ãndra plan eller betalningsmetod,1.0
+Change plan,Ändra plan,1.0
+Change plan or payment method,Ändra plan eller betalningsmetod,1.0
 Change playback volume,Ändra uppspelningsvolym,1.0
 Change player,Ändra spelare,1.0
 Change playlistview,Ändra visning av spellista,1.0
@@ -53500,7 +53500,7 @@ Change time,Ändra tid,1.0
 Change time server settings,Ändra tidsserverinställningar,1.0
 Change to,Ändra till,1.0
 Change to %1,Ändra till %1,1.0
-Change to %s,Ãndra till %s,1.0
+Change to %s,Ändra till %s,1.0
 Change to 0 weight,Ändra till 0-vikt,1.0
 Change to Approve,Ändra till Godkänd,1.0
 Change to Censure,Ändra till censur,1.0
@@ -53598,7 +53598,7 @@ Changed contents,Innehållsändring,1.0
 Changed date,Ändrat datum,1.0
 Changed day,Ändrad dag,1.0
 Changed default display unit,Ändrad standardvisningsenhet,1.0
-Changed file layout.,Ãndrad fillayout.,1.0
+Changed file layout.,Ändrad fillayout.,1.0
 Changed from the keyframed value,Ändrat från det nyckelinramade värdet,1.0
 Changed frontal cloud URL,Ändrade den publika moln URL:en,1.0
 Changed in Last Day,Ändrad i förra dagen,1.0
@@ -53644,25 +53644,25 @@ Changes current directory,Byter aktuell katalog,1.0
 Changes font for title text.,Ändrar teckensnitt för titeltext.,1.0
 Changes for %s,Ändringar för %s,1.0
 Changes for version,Ändringar för version,1.0
-Changes in %s,Ãndringar i %s,1.0
+Changes in %s,Ändringar i %s,1.0
 Changes in tests execution,Förändringar i testernas utförande,1.0
 Changes in the <strong>Deck app</strong>,Ändringar i <strong>Deck-appen</strong>,1.0
 Changes not applied,Ändringar inte verkställda,1.0
 Changes not saved,Ändringar som inte sparats,1.0
 Changes of Clef,Förändringar av klav,1.0
 Changes page size and margins.,Ändrar sidstorlek och marginaler,1.0
-Changes pushed,Ãndringar skickade,1.0
+Changes pushed,Ändringar skickade,1.0
 Changes pushed successfully,Ändringarna har skickats,1.0
 Changes rejected,Ändring tillbakavisad,1.0
 Changes saved,Ändringar har sparats,1.0
 Changes staged: %s,Förändringar iscensatta: %s,1.0
 Changes successfully submitted,Ändringarna skickades in,1.0
-Changes the component list parameters.,Ãndrar komponentlistans parametrar.,1.0
+Changes the component list parameters.,Ändrar komponentlistans parametrar.,1.0
 Changes the current drive.,Ändrar aktuell enhet.,1.0
-Changes the group parameters.,Ãndrar gruppparametrarna.,1.0
-Changes the inventory GUI,Ãndrar lagrings-GUI:n,1.0
+Changes the group parameters.,Ändrar grupparametrarna.,1.0
+Changes the inventory GUI,Ändrar lagrings-GUI:n,1.0
 Changes the printer properties.,Ändrar skrivarens egenskaper.,1.0
-Changes the role parameters.,Ãndrar rollparametrarna.,1.0
+Changes the role parameters.,Ändrar rollparametrarna.,1.0
 Changes to :ttag:`cycle` and :ttag:`firstof`,Ändringar av :ttag:`cycle` och :ttag:`firstof`,1.0
 Changes to ``url`` and ``ssi``,Ändringar av ``url`` och ``ssi``,1.0
 Changes to constraint names,Ändringar av namn på begränsningsåtgärder,1.0
@@ -53745,7 +53745,7 @@ Changing the default JSON encoder,Ändra standard JSON-kodare,1.0
 Changing the effect over time,Förändring av effekten över tid,1.0
 Changing the form,Ändring av formuläret,1.0
 Changing the layer order,Ändring av lagerordningen,1.0
-Changing the logo,Ãndra logotypen,1.0
+Changing the logo,Ändra logotypen,1.0
 Changing the mode of operation:,Ändrar användningsläget:,1.0
 Changing the organization,Förändring av organisationen,1.0
 Changing the page count,Ändra sidräkningen,1.0
@@ -54914,7 +54914,7 @@ Checking cert properties,Kontrollerar cert-egenskaper,1.0
 Checking certificates (SSL)...,Kontrollerar certifikat (SSL)...,1.0
 Checking certificates (STARTTLS)...,Kontrollerar certifikat (STARTTLS)...,1.0
 Checking cluster name availability...,Kontrollerar klusternamnets tillgänglighet...,1.0
-Checking cookiesâ¦,Kontrollerar kakorâ¦,1.0
+Checking cookiesâ¦,Kontrollerar kakor…,1.0
 Checking current collection attributes,Kontrollerar aktuella samlingsegenskaper,1.0
 Checking data,Kontrollerar data,1.0
 Checking database,Kollar databas,1.0
@@ -55037,7 +55037,7 @@ Checkpointing domain requires authorization,Kontrollpunktsdomänen kräver behö
 Checks,Kontroller,1.0
 Checks Unavailable,Kontroller otillgängliga,1.0
 Checks and fixups,Kontroller och korrigeringar,1.0
-Checks overview,Ãversikt av kontroller,1.0
+Checks overview,Översikt av kontroller,1.0
 Checks should be unique.,Checkarna ska vara unika.,1.0
 Checks spelling.,Kontrollerar stavning.,1.0
 Checksum,Kontrollsumma,0.75
@@ -56700,7 +56700,7 @@ Class scope (C++ static method),Klassräckvidd (C++ statisk metod),1.0
 Class stereotype icon,Klass stereotypikon,1.0
 Class summary,Klassammanställning,1.0
 Class-based model indexes,Klassbaserade modellindex,1.0
-Class-based template loaders,Klassbaserade mallladdare,1.0
+Class-based template loaders,Klassbaserade malladdare,1.0
 Class-based views,Klassbaserade åsikter,1.0
 Class-based views mixins,Klassbaserade vy-mixins,1.0
 Class-leading cartography,Klassledande kartografi,1.0
@@ -58158,7 +58158,7 @@ Cloning Objects,Kloning av objekt,1.0
 Cloning repository,Klonar arkiv,1.0
 Cloning successful.,Kloning lyckades.,1.0
 Cloning the foreground object,Klonar förgrundsobjektet,1.0
-Cloningâ¦,Kloningâ¦,1.0
+Cloningâ¦,Kloning…,1.0
 Cloning…,Klonar…,1.0
 Clos_e All Folders,Stän_g alla mappar,1.0
 Close,Stäng,0.995
@@ -61677,7 +61677,7 @@ Component created via ZIP upload,Komponent skapad via ZIP-uppladdning,1.0
 Component created via document upload,Komponent skapad via dokumentuppladdning,1.0
 Component execution mode.,Komponentens körläge.,1.0
 Component filename match,Komponent filnamn match,1.0
-Component is being updatedâ¦,Komponenten uppdaterasâ¦,1.0
+Component is being updatedâ¦,Komponenten uppdateras…,1.0
 Component list,Lista med komponenter,1.0
 Component list slug,Komponentlista slug,1.0
 Component list: %s,Komponentlista: %s,1.0
@@ -61704,7 +61704,7 @@ Component: {},Komponent: {},1.0
 Components,Komponenter,1.0
 Components Configuration,Komponentkonfiguration,1.0
 Components and categories,Komponenter och kategorier,1.0
-Components are being updatedâ¦,Komponenter uppdaterasâ¦,1.0
+Components are being updatedâ¦,Komponenter uppdateras…,1.0
 Components for LADDER circuits,Komponenter för STEG-kretsar,1.0
 Components for circuit diagrams,Komponenter för kretsscheman,1.0
 Components for electric circuits,Komponenter för elektriska kretsar,1.0
@@ -62444,7 +62444,7 @@ Configuration of macros,Konfiguration av makron,1.0
 Configuration of maintenance periods,Konfiguration av underhållsperioder,1.0
 Configuration of media types,Konfiguration av mediatyper,1.0
 Configuration of network maps,KONFIGURATION AV NÄTVERKSKARTOR,1.0
-Configuration of pmadbâ¦,Konfiguration av pmadbâ¦,1.0
+Configuration of pmadbâ¦,Konfiguration av pmadb…,1.0
 Configuration of proxies,Konfiguration av proxyservrar,1.0
 Configuration of proxy groups,Konfiguration av proxygrupper,1.0
 Configuration of regular expressions,Konfiguration av reguljära uttryck,1.0
@@ -63152,7 +63152,7 @@ Confirm Update Statistics,Bekräfta uppdatering av statistik,1.0
 Confirm Upgrade,Bekräfta uppgradering,1.0
 Confirm Upload,Bekräfta uppladdning,1.0
 Confirm Utilities Prompt,Bekräfta verktygsfrågan,1.0
-Confirm aborting level,Bekräfta avbrytning av bana,1.0
+Confirm aborting level,Bekräfta att banan ska avbrytas,1.0
 Confirm account cancellation,Bekräfta uppsägning av konto,1.0
 Confirm account deletion,Bekräfta borttagande av konto,1.0
 Confirm acknowledgement,Bekräfta igen,1.0
@@ -63315,7 +63315,7 @@ Conflicts handling,Konflikthantering,1.0
 Conflicts of Interest,Intressekonflikter,1.0
 Conflicts only,Endast konflikter,1.0
 Conflicts resolution skipped,Konfliktlösning hoppades över,1.0
-"Conflicts with ""$1""",Konflikt med â$1â,1.0
+"Conflicts with ""$1""",Konflikt med ”$1”,1.0
 Confluence Skin Updated,Confluence-skalet uppdaterat,1.0
 Conform to nothing in particular.,Följ inget särskilt.,1.0
 Conformance,Överensstämmelse,1.0
@@ -66727,7 +66727,7 @@ Corner Index In Face,Hörn Index I Ansikte,1.0
 Corner Next Edge,Hörn Nästa kant,1.0
 Corner Normals,Hörnnormal,1.0
 Corner Pin,Hörnstift,1.0
-Corner Pin Node,Hörnpinnnod,1.0
+Corner Pin Node,Hörnpinnod,1.0
 Corner Point,Hörnpunkt,0.5
 Corner Previous Edge,Hörn Föregående kant,1.0
 Corner Radius,Hörnradie,1.0
@@ -70951,7 +70951,7 @@ Current Preset,Nuvarande förval,1.0
 Current Presets:,Aktuella förinställningar:,1.0
 Current Presscurve:,Nuvarande tryckkurva:,1.0
 Current Printer,Aktuell skrivare,1.0
-Current Process Status,Aktuell processstatus,1.0
+Current Process Status,Aktuell processtatus,1.0
 Current Profile,Aktuell profil,1.0
 Current Profile:,Aktuell profil:,1.0
 Current Progress: %s MB,Nuvarande: %s MB,1.0
@@ -79855,7 +79855,7 @@ Desert Tournament (Kralle Edition),Ökenturnering (Kralle Edition),1.0
 Desert Wonderland (Kralle Edition),Öknens underland (Kralle Edition),1.0
 Desert colored financial template,Mall i ökenfärger,1.0
 Desert of Moob,Moobs öken,1.0
-Desert temples,Ãkentempel,1.0
+Desert temples,Ökentempel,1.0
 Desert terrain reef,Ökenrevs,1.0
 Desert terrains without default resources,Ökenområden utan standardresurser,1.0
 Deserted Monastery,Övergivna klostret,1.0
@@ -80248,7 +80248,7 @@ Details:,Detaljer:,1.0
 %s",1.0
 Details: %s,Detaljer: %s,0.889
 Details: unsupported tag name '{0}'.,Detaljer: taggnamnet '{0}' stöds inte.,1.0
-Detailsâ¦,Detaljerâ¦,1.0
+Detailsâ¦,Detaljer…,1.0
 Details…,Detaljer…,1.0
 Detect,Identifiera,0.625
 Detect Automatically,Upptäck Automatiskt,0.5
@@ -80649,7 +80649,7 @@ Device Tracking MacAuth [new],Enhetsspårning MacAuth [ny],1.0
 Device Tracking MacWatch Filters,Enhetsspårning av MacWatch-filter,1.0
 Device Tracking MacWatch [edit: %s],Enhetsspårning MacWatch [redigera: %s],1.0
 Device Tracking MacWatch [new],Enhetsspårning MacWatch [ny],1.0
-Device Tracking Process Status,Enhetsspårningsprocessstatus,1.0
+Device Tracking Process Status,Enhetsspårningsprocesstatus,1.0
 Device Tracking SNMP Options,Enhet som spårar SNMP-alternativ,1.0
 Device Tracking Site [edit: %s],Enhetsspårningsplats [redigera: %s],1.0
 Device Tracking Site [new],Enhetsspårningsplats [ny],1.0
@@ -84846,7 +84846,7 @@ Do not backup the image,Gör ingen säkerhetskopia av bilden,1.0
 Do not build topology,Bygg inte upp topologin,0.667
 Do not build vector topology,Bygg inte vektortopologi,1.0
 Do not cache markup,Cacha inte markup,1.0
-Do not change,Ãndra inte,0.667
+Do not change,Ändra inte,0.667
 Do not change &battery save,Ändra inte &batterisparning,1.0
 Do not change &cheat list,Ändra inte &fusklista,1.0
 Do not change capitalization,Ändra inte skiftlägen,1.0
@@ -90409,16 +90409,16 @@ Edit files with LibreOffice,Redigera filer med LibreOffice,1.0
 Edit fill mesh,Redigera fyllnadsnät,1.0
 Edit fills and path effects,Redigera fyllningar och slingeffekter,1.0
 Edit filter,Redigera filter,1.0
-Edit font,Ãndra teckensnitt,1.0
+Edit font,Ändra teckensnitt,1.0
 Edit font collections,Redigera typsnittssamlingar,1.0
-Edit font group,Ãndra teckensnittgrupp,1.0
+Edit font group,Ändra teckensnittgrupp,1.0
 Edit form,Redigera formulär,1.0
 Edit form config,Konfiguration för redigeringsformulär,1.0
 Edit form mode,Redigera formulärläge,1.0
 Edit game source,Redigera spelkälla,1.0
 Edit global Inkscape preferences,Redigera globala Inkscape-inställningar,1.0
-Edit glossary entry,Ãndra post i ordlista,1.0
-Edit glossary term,Ãndra post i ordlista,1.0
+Edit glossary entry,Ändra post i ordlista,1.0
+Edit glossary term,Ändra post i ordlista,1.0
 Edit glyph name,Redigera glyfnamn,1.0
 Edit gradient,Redigera gradient,1.0
 Edit grid values,Redigera värden i rutnätet,1.0
@@ -98219,7 +98219,7 @@ Event acknowledged,Händelse bekräftad,1.0
 Event and task manager,Händelse- och processhanterare,1.0
 Event and task notifications,Evenemangs- och uppgiftsaviseringar,1.0
 Event callbacks API,API för återuppringning av händelser,1.0
-Event change,Ãndring av evenemang,1.0
+Event change,Ändring av evenemang,1.0
 Event correlation,Korrelation mellan händelser,1.0
 "Event correlation ""%1$s"" already exists.","Händelsekorrelation ""%1$s"" finns redan.",1.0
 Event correlation created,Händelsekorrelation skapad,1.0
@@ -100292,7 +100292,7 @@ Export graphs...,Exportera grafer...,1.0
 Export individual entry files,Exportera enskilda poster som filer,1.0
 Export is done,Exporten är klar,1.0
 Export items as,Exportera objekt som,1.0
-Export key,Eksporter nyckel,0.5
+Export key,Exportera nyckel,0.5
 Export labels as MTEXT elements,Exportera etiketter som MTEXT-element,1.0
 Export layer metadata,Exportera metadata för lager,1.0
 Export layer(s) information,Exportera lagerinformation,1.0
@@ -104279,7 +104279,7 @@ Feature identifier,Identifierare av funktion,1.0
 Feature ids,Funktionens id,1.0
 Feature invalid,Objekt ogiltigt,1.0
 Feature limit,Gräns för objekt,1.0
-Feature manager,Funktionschef,1.0
+Feature manager,Funktionshanterare,1.0
 Feature manager port number,Portnummer för funktionshanterare,1.0
 Feature moved,Objekt flyttades,1.0
 Feature not available,Funktion inte tillgänglig,1.0
@@ -106527,7 +106527,7 @@ Filter by access.,Filtrera efter åtkomst.,1.0
 Filter by assigned user,Filtrera efter tilldelad användare,1.0
 Filter by balancing status,Filtrera efter balanseringsstatus,1.0
 Filter by block name,Filtrera efter blocknamn,1.0
-Filter by categoryâ¦,Filtrera efter kategori â¦,1.0
+Filter by categoryâ¦,Filtrera efter kategori …,1.0
 Filter by count of labels,Filtrera efter antal etiketter,1.0
 Filter by date,Filtrera efter datum,1.0
 Filter by desired line-up,Filtrera efter önskad laguppställning,1.0
@@ -110704,7 +110704,7 @@ Formatting Numbers With Decimals,Formatera tal med decimaler,1.0
 Formatting Numbers as Text,Formatera tal som text,1.0
 Formatting Numbers in a Spreadsheet,Formatera tal i ett kalkylblad,1.0
 Formatting Options,Formateringsalternativ,1.0
-Formatting SQLâ¦,Formatering SQLâ¦,1.0
+Formatting SQLâ¦,Formatering SQL…,1.0
 Formatting Spreadsheets,Formatera kalkylblad,1.0
 Formatting Tables and Cells,Formatera tabeller och celler,1.0
 Formatting Text Documents,Formatera textdokument,1.0
@@ -112561,7 +112561,7 @@ Function “%s” is not defined,Funktionen ”%s” är inte definierad,1.0
 Function “%s” takes 1 argument,Funktionen ”%s” tar 1 argument,1.0
 Function(s),Funktion(er),1.0
 Function-based generic views,Funktionsbaserade generiska vyer,1.0
-Function-based template loaders,Funktionsbaserade mallladdare,1.0
+Function-based template loaders,Funktionsbaserade malladdare,1.0
 Function-based test runners,Funktionsbaserade testlöpare,1.0
 Function...,Funktion...,1.0
 Function/Argument,Funktion/Argument,1.0
@@ -118893,7 +118893,7 @@ Group Pane,Gruppanel,1.0
 Group Password,Grupplösenord,1.0
 Group Permission,Gruppbehörighet,1.0
 Group Prefix,Gruppens prefix,1.0
-Group Prefix:,Gruppprefix:,1.0
+Group Prefix:,Grupprefix:,1.0
 Group Properties,Egenskaper för grupp,0.5
 Group Recordings by Series,Gruppinspelning av serie,1.0
 Group Release GPG Keyring,Grupputgivning GPG-nyckelring,1.0
@@ -125436,7 +125436,7 @@ IP Address Method,IP-adressmetod,1.0
 IP Address Not Set,IP-adress inte angiven,1.0
 IP Address Range,IP-adressområde,1.0
 IP Address Ranges,IP-adressområden,1.0
-IP Address Scanning Function,IP-adressskanning Funktion,1.0
+IP Address Scanning Function,Funktion för att skanna IP-adresser,1.0
 IP Address of current page,Nuvarande sidas IP-adress,1.0
 IP Address of the Chromecast.,IP-adress för Chromecast.,1.0
 IP Address:,IP-adress:,1.0
@@ -129266,13 +129266,13 @@ Increase volume on traffic advisory,Öka volumen vid trafikmeddelanden,1.0
 Increase width left,Öka bredden till vänster,1.0
 Increase width right,Öka bredden till höger,1.0
 Increase zoom speed,Öka zoomhastighet,1.0
-Increase {thread_cache_size}.,Ãka {thread_cache_size}.,1.0
+Increase {thread_cache_size}.,Öka {thread_cache_size}.,1.0
 Increase/Decrease Contrast,Öka/minska kontrasten,1.0
 Increase/Decrease amount by:,Öka/minska antal med:,1.0
 Increase/Decrease height by:,Öka/minska höjd med:,1.0
 Increase:,Öka:,1.0
 Increased voltage,Ökad spänning,1.0
-Increases humidity around rivers,Ãkar luftfuktigheten runt floderna,1.0
+Increases humidity around rivers,Ökar luftfuktigheten runt floderna,1.0
 Increases or decreases the brightness.,Ökar eller minskar ljusstyrkan.,1.0
 Increases or decreases the contrast.,Ökar eller minskar kontrasten.,1.0
 Increases or decreases the saturation.,Ökar eller minskar mättnaden.,1.0
@@ -129956,7 +129956,7 @@ Inherited and scenario tags,Ärvda och scenario-taggar,1.0
 Inherited and template macros,Ärvda makron och mallmakron,1.0
 Inherited and trigger tags,Ärvda och trigger-taggar,1.0
 Inherited animation,Ärvd animation,1.0
-Inherited flags,Ãrvda flaggor,1.0
+Inherited flags,Ärvda flaggor,1.0
 Inherited from,Ärvt från,1.0
 Inherited from %S,Ärvd från %S,1.0
 Inherited from table,Ärvt från tabell,1.0
@@ -135824,7 +135824,7 @@ Is Hit,Är träffad,1.0
 Is In,finns i,1.0
 Is In Hierarchy,Är i hierarki,1.0
 Is Indirect,Är indirekt,1.0
-Is InnoDB disabled?,Ãr InnoDB inaktiverad?,1.0
+Is InnoDB disabled?,Är InnoDB inaktiverad?,1.0
 Is Inspect Output,Är Inspektera Utgång,1.0
 Is Instance,Instans-ID,0.5
 Is Interface Locked,Är gränssnittet låst,1.0
@@ -135915,7 +135915,7 @@ Is automated,är automatiserat,1.0
 Is between,Är mellan,1.0
 Is current version,Är den senaste versionen,1.0
 Is default revision,Är standardrevision,1.0
-Is deterministic,Ãr deterministisk,1.0
+Is deterministic,Är deterministisk,1.0
 Is downgrade,Är nedgradering,1.0
 Is empty,Är tom,1.0
 Is empty (NULL),Är tom (NULL),1.0
@@ -138015,7 +138015,7 @@ K Audio Interface audio output,K Ljudgränssnitt för ljudutmatning,1.0
 K Video Acceleration video output,K Video Acceleration videoutgång,1.0
 K _Independent Samples...,K _Oberoende prover...,1.0
 K&ick,Spar&ka ut,1.0
-K'iche',QuichÃ©,1.0
+K'iche',Quiché,1.0
 K-Means Cluster Analysis,K-Medel klusteranalys,1.0
 K-Shortest Path * Yen's algorithm,K-kortaste vägen * Yens algoritm,1.0
 K-means clustering,K-means klustring,1.0
@@ -142912,7 +142912,7 @@ Left: new point,Vänster: ny punkt,1.0
 Left: not selected; Right: selected.,Vänster: ej markerad; Höger: markerad.,1.0
 LeftHand cluster not found,LeftHand-kluster hittades inte,1.0
 LeftWall,Vänstervägg,1.0
-Leftover,Ãverblivet,1.0
+Leftover,Överblivet,1.0
 Leg,Ben,0.5
 Leg Bones Positioning.,Benens positionering.,1.0
 Leg Of Al-Jawza,Al-Jawzas ben,1.0
@@ -142959,7 +142959,7 @@ Legacy User Stylesheets,Äldre stilmallar för användare,1.0
 Legacy Wang 724,Gammalt Wang 724,1.0
 Legacy Windowing System,Gammalt fönstersystem,1.0
 Legacy backend enabled.,Ursprunglig backend aktiverad.,1.0
-Legacy configuration,Ãldre konfiguration,1.0
+Legacy configuration,Äldre konfiguration,1.0
 Legacy database,Äldre databas,1.0
 Legacy display system,Gammalt fönstersystem,1.0
 Legacy import,Import från äldre version,1.0
@@ -142976,7 +142976,7 @@ Legal,Juridisk information,0.765
 Legal (8.5x14 inches),Legal (8.5x14 tum),1.0
 Legal (India),Legal (Indien),1.0
 Legal Notice,Juridisk Notis,0.5
-Legal Terms Overview,Ãversikt av juridiska villkor,1.0
+Legal Terms Overview,Översikt av juridiska villkor,1.0
 Legal information,Juridisk information,1.0
 Legal information.,Juridisk information.,1.0
 Legal module,Juridisk modul,1.0
@@ -146949,7 +146949,7 @@ Loading... please wait,Läser in… vänta,1.0
 Loading:,Läser in:,0.571
 Loading: %3d%%,Laddar %3d%%,1.0
 Loading …,Laddar …,0.8
-Loadingâ¦,Laddarâ¦,1.0
+Loadingâ¦,Laddar…,1.0
 Loading…,Läser in…,0.744
 Loading… {loaded}/{total} templates,Läser in… {loaded}/{total} mallar,1.0
 Loads Archives,Laster Arkiv,1.0
@@ -147838,7 +147838,7 @@ Log Size: Quite Large,Loggens storlek: Ganska stor,1.0
 Log Tail Refresh,Uppdatering av loggsvans,0.667
 Log Temperature Scale,Logga temperaturskala,1.0
 Log Threshold Breaches,Överträdelser i loggränsen,1.0
-Log Threshold Changes,Ändringar av logggränserna,1.0
+Log Threshold Changes,Ändringar av loggränserna,1.0
 Log To File,Logga i fil,1.0
 Log Tonight's Sleep,Logga nattens sömn,1.0
 Log Types,Loggtyper,1.0
@@ -149290,7 +149290,7 @@ MAC Address,MAC-adress,1.0
 MAC Address Actions,MAC-adress Åtgärder,1.0
 MAC Address Blocks,MAC-adressblock,1.0
 MAC Address Match,MAC Adress Match,1.0
-MAC Address Scanning Function,MAC-adressskanning Funktion,1.0
+MAC Address Scanning Function,Funktion för att skanna MAC-adresser,1.0
 MAC Address Settings,Inställningar för MAC-adress,1.0
 MAC Addresses,MAC-adresser,1.0
 MAC Grid,MAC-nät,1.0
@@ -149582,7 +149582,7 @@ MII (recommended),MII (rekommenderad),0.714
 MILLISEC,MS,1.0
 MIME Digests,MIME-sammanställningar,1.0
 MIME HTML Archive (*.mhtml),MIME HTML-arkiv (*.mhtml),1.0
-MIME TYPES FOR TABLE,MIME-TYPER FÃR TABELL,1.0
+MIME TYPES FOR TABLE,MIME-TYPER FÖR TABELL,1.0
 MIME Tree,MIME-träd,1.0
 MIME Type,MIME-typ,0.667
 MIME Type Finder,Hitta MIME-typ,1.0
@@ -149961,7 +149961,7 @@ Maasin City,Maasin,1.0
 Mac Address,MAC-adress,1.0
 Mac Address Authorization Utility,Verktyg för Mac-adressbehörighet,1.0
 Mac Address Delimiter,Mac Adress Delimiter,1.0
-Mac Address Tracking Utility,Mac-adressspårningsverktyg,1.0
+Mac Address Tracking Utility,Mac-adresspårningsverktyg,1.0
 Mac Addresses,MAC-adress,1.0
 Mac Authorizations,Mac-auktorisationer,1.0
 Mac Classic (CR),Klassisk Mac (CR),1.0
@@ -154255,7 +154255,7 @@ Meadow 3,Äng 3,1.0
 Meadow 3 (dry),Äng 3 (torr),1.0
 Meadow 4,Äng 4,1.0
 Meadow 4 (dry),Äng 4 (torr),1.0
-Meadow Mari,Ãstmariska,1.0
+Meadow Mari,Östmariska,1.0
 Meal,Måltid,1.0
 Meals,Måltider,1.0
 Mean,Medelvärde,0.647
@@ -156368,7 +156368,7 @@ Midtones Gamma,Mellantoner Gamma,1.0
 Midtones Lift,Mellantoner Lyft,1.0
 Midtones Saturation,Mellantoner Mättnad,1.0
 Midtones Start,Mellantoner Start,1.0
-"Midtones Start, Midtones End","Mitttoner Start, Mitttoner Slut",1.0
+"Midtones Start, Midtones End",Mellantonernas start och slut,1.0
 Midway Atoll (Samoa Time),Midway-atollen (Samoa-tid),0.75
 Midway Castle,Slottet Halvvägs framme,1.0
 Midway Islands,Midwayöarna,1.0
@@ -157780,7 +157780,7 @@ Mixed,Blandad,0.5
 Mixed AdLib/MIDI mode,Blandat AdLib/MIDI-läge,1.0
 Mixed CRS,Blandade koordinatsystem,1.0
 Mixed Case,Blandade bokstäver,1.0
-Mixed Metal Alloy,Blandad metalllegering,1.0
+Mixed Metal Alloy,Blandad metallegering,1.0
 Mixed Playlist,Blandad spellista,1.0
 Mixed Python Libraries (DLLs),Blandade Python-bibliotek (DLL:er),1.0
 Mixed Rain and Drizzle,Blandat regn och duggregn,1.0
@@ -158176,7 +158176,7 @@ Modification date,Ändringsdatum,0.875
 Modification failed,Ändring misslyckades,1.0
 Modification time,Ändringstid,1.0
 Modifications,Modifieringar,1.0
-Modifications have been saved,Ãndringarna har sparats,1.0
+Modifications have been saved,Ändringarna har sparats,1.0
 Modifications list actions,Åtgärder för ändringslista,1.0
 Modifications: %d,Modifieringar: %d,1.0
 Modified,Ändrad,0.916
@@ -158261,8 +158261,8 @@ Modify Canned Response,Ändra sparat svar,1.0
 Modify Canned Responses,Ändra fördefinierade svar,1.0
 Modify Chart Data Area,Ändra diagramdataområde,1.0
 Modify Class,Ändra klass,1.0
-Modify Client,Ãndra klienten,1.0
-Modify Connection to Server,Ãndra Anslutningen till Servern,1.0
+Modify Client,Ändra klienten,1.0
+Modify Connection to Server,Ändra Anslutningen till Servern,1.0
 Modify Curve Bend,Modifiera kurva Böj,1.0
 Modify DDE Link,Ändra DDE-länk,1.0
 Modify Entries,Ändra poster,1.0
@@ -158376,10 +158376,10 @@ Modify the view properties,Ändra vyegenskaperna,1.0
 Modify title and outline,Ändra rubrik och disposition,1.0
 Modify user information,Ändra användarinformation,1.0
 Modify your Libravatar,Modifiera din Libravatar,1.0
-Modify your donation,Ãndra din donation,1.0
-Modify your donation to {username},Ãndra din donation till {username},1.0
+Modify your donation,Ändra din donation,1.0
+Modify your donation to {username},Ändra din donation till {username},1.0
 Modify your recurring donations,Ändra dina återkommande donationer,1.0
-Modify:,Ãndra:,1.0
+Modify:,Ändra:,1.0
 Modifying,Ändring,1.0
 Modifying $target,Modifiera $target,1.0
 Modifying '{item_name}',Ändring av '{item_name}',1.0
@@ -158629,7 +158629,7 @@ Monitor <%s> released,Monitor <%s> släppt,1.0
 Monitor Battery,Bildskärmsbatteri,1.0
 Monitor Device,Övervaka enheten,1.0
 Monitor Home,Hemskärm,1.0
-Monitor Instructions,Ãvervaka instruktioner,1.0
+Monitor Instructions,Övervaka instruktioner,1.0
 Monitor Mode,Monitorläge,1.0
 Monitor Off Delay,Fördröjning för avstängning av skärm,1.0
 Monitor PackageKit D-Bus events,Övervaka D-Bus-händelser för PackageKit,1.0
@@ -158668,9 +158668,9 @@ Monitored by proxy,Övervakas genom proxy,1.0
 Monitored host,Övervakad värd,1.0
 Monitoring,Övervakning,0.778
 Monitoring C API,Övervakning av C API,1.0
-Monitoring Celery status,Ãvervakning av Celery-status,1.0
+Monitoring Celery status,Övervakning av Celery-status,1.0
 Monitoring State,Övervakning av tillstånd,1.0
-Monitoring Weblate,Ãvervakning av Weblate,1.0
+Monitoring Weblate,Övervakning av Weblate,1.0
 Monitoring _frequency,Övervaknings_frekvens,1.0
 Monitoring frequency,Övervakningsfrekvens,1.0
 Monitoring interval,Övervakningsintervall,1.0
@@ -171581,7 +171581,7 @@ Not yet functional,Ännu inte funktionell,1.0
 Not yet implemented,Ännu inte infört,0.5
 Not yet implemented %1,Ännu inte implementerat %1,1.0
 Not yet implemented!,Ännu inte implementerat!,1.0
-Not yet signed in,Ãnnu inte inloggad,1.0
+Not yet signed in,Ännu inte inloggad,1.0
 Not your PID,Inte din PID,1.0
 Not your email address,Inte din e-postadress,1.0
 NotNull,InteNull,1.0
@@ -175811,7 +175811,7 @@ Open :menuselection:`Settings --> Transformation settings`.,Öppna :menuselectio
 Open <gui>dconf Editor</gui>.,Öppna <gui>dconf Editor</gui>.,1.0
 Open AI Chat,Öppna AI-chatt,1.0
 Open Account Switcher,Visa kontobyte,1.0
-Open Accounts,Ãppna konton,1.0
+Open Accounts,Öppna konton,1.0
 Open Achievements,Öppna prestationer,1.0
 Open Active Profile Folder,Öppna mapp för aktiv profil,1.0
 Open Addon Settings,Öppna tilläggsinställningar,1.0
@@ -176239,7 +176239,7 @@ Open Shader Cache Location,Öppna plats för shadercache,1.0
 Open Shading Language,Öppet skuggningsspråk,1.0
 Open Shape Layers,Öppna formlager,1.0
 Open Shape Layer…,Öppna formlager…,1.0
-Open Share,Ãppna Share,1.0
+Open Share,Öppna Share,1.0
 Open Sharing Details,Öppna delningsinformation,1.0
 Open Shell,Öppna skal,1.0
 Open Shell Script,Öppna Skalskript,1.0
@@ -176310,7 +176310,7 @@ Open URL,Öppna webbadress,0.615
 Open URL in New Tab,Öppna URL i ny flik,1.0
 Open URL in browser,Öppna URL i webbläsaren,1.0
 Open URL: %s,Öppna URL: %s,1.0
-Open URL?,Ãppna URL?,1.0
+Open URL?,Öppna URL?,1.0
 Open Undo History,Öppna ångringshistorik,1.0
 Open Url With,Öppna webbadress med,1.0
 Open VLM configuration...,Öppna VLM-konfiguration...,1.0
@@ -176514,7 +176514,7 @@ Open card details,Öppna kortdetaljer,1.0
 Open card menu,Öppna kortmenyn,1.0
 Open channel windows without focus,Öppna kanalfönster utan fokus,1.0
 Open character inventory,Öppna karaktärsöversikt,1.0
-Open chat,Ãppna chatt,1.0
+Open chat,Öppna chatt,1.0
 Open cheat list,Öppna fusklista,1.0
 Open circle,Öppen cirkel,1.0
 Open circle in Contacts,Öppna cirkeln i Kontakter,1.0
@@ -176681,7 +176681,7 @@ Open in editor,Öppna i redigerare,1.0
 Open in existing window,Öppna i befintligt fönster,1.0
 Open in file manager,Öppna i filhanteraren,1.0
 Open in files,Öppna i filer,1.0
-Open in full editor,Ãppna i full editor,1.0
+Open in full editor,Öppna i full editor,1.0
 Open in full screen,Öppna i helskärm,1.0
 Open in fullscreen,Öppna i helskärmsläge,1.0
 Open in fullscreen mode,Öppna i helskärmsläge,1.0
@@ -176705,7 +176705,7 @@ Open in web browser,Öppna i webbläsaren,1.0
 Open in window,Öppna i nytt fönster,1.0
 Open inspector in new window,Öppna inspektör i nytt fönster,1.0
 Open installation instructions,Öppna installationsanvisningar,1.0
-Open inventory,Ãppna packning,0.5
+Open inventory,Öppna packning,0.5
 Open items assigned to %s,Öppna poster tilldelade %s,1.0
 Open items submitted by %s,Öppna ärenden inlämnade av %s,1.0
 Open keybindings.json in editor,Öppna keybindings.json i redigerare,1.0
@@ -176766,7 +176766,7 @@ Open options menu,Öppna alternativmenyn,1.0
 Open other page...,Öppna annan sida...,1.0
 Open package,Öppna paket,1.0
 Open package directory,Öppna paketkatalog,1.0
-Open page,Ãppen sida,1.0
+Open page,Öppen sida,1.0
 Open page sidebar,Öppna sidofältet,1.0
 Open pages from other devices.,Öppna sidor från andra enheter.,1.0
 Open paint dynamics dialog,Öppna dialogrutan för målningsdynamik,1.0
@@ -176821,7 +176821,7 @@ Open selected note,Öppna vald anteckning,1.0
 Open selected row key,Öppna vald radnyckel,1.0
 Open selection in new window,Öppna markering i nytt fönster,1.0
 Open server version,Öppna serverversion,1.0
-Open server website,Ãppna serverns webbplats,1.0
+Open server website,Öppna serverns webbplats,1.0
 Open session,Öppna session,1.0
 Open settings,Öppna inställningar,1.0
 Open settings file,Öppna inställningsfil,1.0
@@ -177476,7 +177476,7 @@ Opening the X display failed,Öppning av X-displayen misslyckades,1.0
 Opening the configuration file failed,Öppnande av konfigurationsfilen misslyckades,1.0
 Opening the selected scanner failed.,Misslyckades öppna den valda bildläsaren.,1.0
 Opening this week,Premiär denna vecka,1.0
-Opening webpage,Ãppnar hemsida,1.0
+Opening webpage,Öppnar hemsida,1.0
 Opening with %s module: %s,Öppnar med %s-modul: %s,1.0
 Opening “%s”,Öppnar ”%s”,1.0
 Opening “%s” files.,Öppnar ”%s”-filer.,1.0
@@ -178911,7 +178911,7 @@ Other sources,Andra källor,1.0
 Other stations with assigned tasks,Andra stationer med tilldelade uppgifter,1.0
 Other statistics:,Övrig statistik:,1.0
 Other styles on the database,Andra stilar i databasen,1.0
-Other system requirements,Ãvriga systemkrav,1.0
+Other system requirements,Övriga systemkrav,1.0
 Other table name,Annat namn på tabellen,1.0
 Other tags,Andra taggar,1.0
 Other tags and filters libraries,Andra taggar och filterbibliotek,1.0
@@ -184501,7 +184501,7 @@ Pen battery low,Batterispänning i penna är låg,1.0
 Pen force (g):,Pennkraft (g):,1.0
 Pen is low on power,Penna har låg batterispänning,1.0
 Pen join style,Linjeihopslagningstyp,1.0
-Pen number:,Pennnummer:,1.0
+Pen number:,Pennummer:,1.0
 Pen settings,Penninställningar,1.0
 Pen size,Pennstorlek,1.0
 Pen speed (cm/s or mm/s):,Pennans hastighet (cm/s eller mm/s):,1.0
@@ -184641,7 +184641,7 @@ Per-frame reprojection error of tracks.,Reprojektionsfel för spår per bildruta
 Per-game,Per-spel,1.0
 Per-object selection cue,Markeringstecken per objekt,1.0
 Per-pixel number of samples,Antal sampel per pixel,1.0
-Per-project access tokens,Ãtkomsttoken per projekt,1.0
+Per-project access tokens,Åtkomsttoken per projekt,1.0
 Per-server access control list,Åtkomstkontrollista per server,1.0
 Per-view-mode field layout settings,Inställningar för fältlayout per visningsläge,1.0
 Perceive,Uppfatta,1.0
@@ -187635,8 +187635,8 @@ Please...,Snälla...,1.0
 Pleasing Neptune,Behaga Neptunus,1.0
 Plebeian,Plebejisk,1.0
 Plebeian Merchant,Plebejisk handelsman,1.0
-Pledge,Ãtagande,1.0
-Pledges,Ãtaganden,1.0
+Pledge,Åtagande,1.0
+Pledges,Åtaganden,1.0
 Plee the Bear,Björnen Plee,1.0
 Pleiades,Plejaderna,1.0
 Pleonasms,Pleonasmer,1.0
@@ -189865,7 +189865,7 @@ Preferred packetizer list,Lista på föredragna paketerare,1.0
 Preferred platform user verification attempts,Plattformens föredragna användarverifieringsförsök,1.0
 Preferred resolution for images:,Föredragen upplösning för bilder:,1.0
 Preferred response language,Föredraget svarsspråk,1.0
-Preferred router configuration,Ãnskad routerkonfiguration,1.0
+Preferred router configuration,Önskad routerkonfiguration,1.0
 Preferred server host key types,Föredragna typer av servervärdnycklar,1.0
 Preferred size box color,Färg på föredragen storleksruta,1.0
 Preferred subtitle language,Föredraget undertextspråk,1.0
@@ -191912,7 +191912,7 @@ Process RED button action,Bearbeta åtgärd med RÖD knapp,1.0
 Process Scheduling,Processchemaläggning,1.0
 Process Stats,﻿Bearbeta Statistik,1.0
 Process Status,Processtatus,1.0
-Process Status Information,Processstatusinformation,1.0
+Process Status Information,Processtatusinformation,1.0
 Process Summary Filter,Processöversiktfilter,1.0
 Process Summary Statistics,Processöversiktstatistik,1.0
 Process Table,Processtabell,1.0
@@ -194988,7 +194988,7 @@ QuickTime playlist,QuickTime-spellista,1.0
 QuickTime video,QuickTime-video,1.0
 QuickTime video (*.mov),QuickTime-video (*.mov),1.0
 Quicken document,Quicken-dokument,1.0
-Quickhighlight,Snabbbelysning,1.0
+Quickhighlight,Snabbelysning,1.0
 Quickload,Snabbinläsning,1.0
 Quickly open documents,Snabböppna dokument,1.0
 Quickly open files,Snabböppna filer,1.0
@@ -197983,7 +197983,7 @@ Reason: %s,Orsak:%s,1.0
 Reason: test being too short.,Orsak: test var för kort.,1.0
 Reason: {1},Orsak: {1},1.0
 Reason: {},Anledning: {},1.0
-Reason: â{0}â,Anledning: â{0}â,1.0
+Reason: â{0}â,Anledning: “{0}”,1.0
 Reason:<em>,Anledning:<em>,1.0
 Reasons for joining,Orsaker för att gå med,1.0
 Reasons might be:,Orsaker kan vara:,1.0
@@ -198038,7 +198038,7 @@ Rebooting with kexec...,Startar om med kexec…,1.0
 Rebooting...,Startar om…,1.0
 Reboots,Startar om,1.0
 Rebound,Återstuds,1.0
-Rebuild,Ãterskapa,0.5
+Rebuild,Återskapa,0.5
 Rebuild Audio Waveform,Bygg om ljudvågform,0.5
 Rebuild BVH,Återuppbyggnad BVH,0.75
 Rebuild Cache,Bygg om cache,1.0
@@ -198832,7 +198832,7 @@ Recurrence:,Upprepning:,1.0
 Recurrent Events in Italic,Återkommande evenemang i kursivt,1.0
 Recurring,Återkommande,1.0
 Recurring incidence,Upprepad händelse,1.0
-Recurring payment,Ãterkommande betalning,1.0
+Recurring payment,Återkommande betalning,1.0
 Recurs,Upprepas,1.0
 Recurs:,Upprepas:,1.0
 Recurs: %1,Upprepning: %1,1.0
@@ -199044,7 +199044,7 @@ Redirected without a new location.,Omdirigerad utan en ny plats.,1.0
 Redirecting output to %s.,Omdirigerar utdata till %s.,1.0
 Redirecting to external app,Omdirigerar till extern app,1.0
 Redirecting to new URI:,Omdirigerar till ny URI:,1.0
-Redirectingâ¦,Omdirigerarâ¦,1.0
+Redirectingâ¦,Omdirigerar…,1.0
 Redirection,Omdirigering,1.0
 Redirection URI,Omdirigerings-URI,1.0
 Redirection endpoint,Slutpunkt för omdirigering,1.0
@@ -199181,7 +199181,7 @@ Reed Organ,Harmonium,0.5
 Reed Shortages,Brist på vass,1.0
 Reed Yard,Vassodling,0.667
 Reed forest,Vasskog,1.0
-Reedcutter,Vassskärare,1.0
+Reedcutter,Vasskärare,1.0
 Reel,Rulle,1.0
 Reencryption interrupted.,Omkryptering avbryten.,1.0
 Reencryption metadata is invalid.,Omkryperingsmetadata är ogiltigt.,1.0
@@ -202760,7 +202760,7 @@ Rename to,Byt namn till,1.0
 Rename to:,Byt namn till:,1.0
 Rename unique constraint,Byt namn på unik begränsning,1.0
 Rename use case,Byt namn på användningsfall,1.0
-Rename view to,Ãndra namn till,1.0
+Rename view to,Ändra namn till,1.0
 Rename volume group,Byt namn på en volymgrupp,1.0
 Rename widget,Byt namn på grafisk komponent,1.0
 Rename {:d} {:s},Byt namn på {:d} {:s},1.0
@@ -206769,8 +206769,8 @@ Revoke Access,Återkalla åtkomst,1.0
 Revoke Authorization,Återkalla behörighet,1.0
 Revoke Certificate,Återkalla certifikat,1.0
 Revoke Key,Återkalla nyckel,1.0
-Revoke administration,Ãterkalla administration,1.0
-Revoke credentials,Ãterkalla autentiseringsuppgifter,1.0
+Revoke administration,Återkalla administration,1.0
+Revoke credentials,Återkalla autentiseringsuppgifter,1.0
 Revoke selected,Återkallelse vald,1.0
 Revoked,Indraget,0.5
 Revoked %(app)s for %(user)s...,Återkallade %(app)s för %(user)s...,1.0
@@ -209278,7 +209278,7 @@ R~eference,~Referens,1.0
 R~efresh Range,Uppdatera område,1.0
 R~ight-To-Left,Höger-t~ill-vänster,1.0
 R~un Macro...,Kö~r makro...,1.0
-RÃ©union Creole,RÃ©union Kreol,1.0
+RÃ©union Creole,Réunion Kreol,1.0
 Réunion,Reunion,1.0
 Réunion (France),Réunion (Frankrike),1.0
 Różki wieńczą dzieło.,Trollstavar kröner arbetet.,1.0
@@ -210425,7 +210425,7 @@ SQLite database support,Stöd för SQL-databas,1.0
 "SQLite error: %2
 SQL: %1","SQLite fel: %2
 SQL: %1",1.0
-SQLite list tables cache:,SQLite cache för tabelllistning:,1.0
+SQLite list tables cache:,SQLite-cache för tabellistning:,1.0
 SQLite notes,Anteckningar om SQLite,1.0
 SQLite query,SQLite-fråga,1.0
 SQLite users,SQLite-användare,1.0
@@ -216487,7 +216487,7 @@ See the next question.,Se nästa fråga.,1.0
 See the profile,Se profilen,1.0
 See the profile for %(name)s,Se profilen för %(name)s,1.0
 See the team's profile,Se gruppens profil,1.0
-See the â{page_name}â page.,Se â{page_name}â sidan.,1.0
+See the â{page_name}â page.,Se “{page_name}” sidan.,1.0
 See topic,Se avsnittet,1.0
 See web site at %1$s,Se webbsajten på %1$s,1.0
 See what I mean..,Du ser vad jag menar..,1.0
@@ -231810,7 +231810,7 @@ Software Framebuffer,Framebuffer i programvara,1.0
 Software ID,ProgramID,1.0
 Software Information,Programvaruinformation,1.0
 Software Install,Installera programvara,0.6
-Software Installation Snapshots,Ãgonblicksbilder av programvaru installation,1.0
+Software Installation Snapshots,Ögonblicksbilder av programvaru installation,1.0
 Software Inventory,Programvaru Inventory,1.0
 Software Keyboard,Programvarutangentbord,1.0
 Software Licence,Programvarulicens,1.0
@@ -236087,7 +236087,7 @@ Started tracing to Debugger Sidebar,Började spåra till felsökningssidofältet
 Started tracing to Web Console,Började spåra till webbkonsolen,1.0
 Started tracing to stdout,Började spåra till stdout,1.0
 Started yesterday,Startade igår,1.0
-Started {timespan_ago_1}. Modified {timespan_ago_2}.,Startades {timespan_ago_1}. Ãndrad {timespan_ago_2}.,1.0
+Started {timespan_ago_1}. Modified {timespan_ago_2}.,Startades {timespan_ago_1}. Ändrad {timespan_ago_2}.,1.0
 Started {timespan_ago_1}. Stopped {timespan_ago_2}.,Startade {timespan_ago_1}. Stoppades {timespan_ago_2}.,1.0
 Started {timespan_ago}.,Startades {timespan_ago}.,1.0
 "Started, alarm in {0:d}m","Startad, alarm om {0:d}m",1.0
@@ -237355,7 +237355,7 @@ Storage Related,Lagring Relaterat,0.667
 Storage Retention Configuration,Konfiguration för lagringstid,1.0
 Storage Router,Lagringsrouter,1.0
 Storage Size,Förvaringsstorlek,1.0
-Storage Snapshots,Ãgonblicksbilder av lagring,1.0
+Storage Snapshots,Ögonblicksbilder av lagring,1.0
 Storage Solution Engine,Lagringslösningsmotor,1.0
 Storage Sphere,Lagringssfär,1.0
 Storage Type,Lagringstyp,1.0
@@ -238597,7 +238597,7 @@ Subitem names:,Namn på underartikel:,1.0
 Subitems,Underpunkter,1.0
 Subitems Index,Index för underartikel,1.0
 Subject,Ämne,0.622
-Subject / Title,Ãmne / Titel,1.0
+Subject / Title,Ämne / Titel,1.0
 Subject Algorithm,Ärendealgoritm,1.0
 Subject Alt Names,Alternativt namn,0.6
 Subject Alternative Name: %s,Subjektets alternativa namn: %s,1.0
@@ -240129,7 +240129,7 @@ Survey point,Undersökningspunkt,1.0
 Surveyor,Lantmätare,1.0
 Surveyor Linea,Lantmätare Linea,1.0
 Surveys,Kartläggningar,1.0
-Survival,Ãverlevnad,0.5
+Survival,Överlevnad,0.5
 Survival of the Fittest,Den starkaste överlever,1.0
 Survivors,Överlevande,1.0
 Surxondaryo,Surchondarja,1.0
@@ -244103,9 +244103,9 @@ Tempel's Nebula,Tempels nebulosa,1.0
 Temperance (average),Temperance (genomsnitt),1.0
 Temperate,Tempererad,1.0
 Temperate Roadway (2),Tempererad vägbana (2),1.0
-"Temperate, Desert","Tempererad, Ãken",1.0
-"Temperate, Desert, Jungle","Tempererad, Ãken, Djungel",1.0
-"Temperate, Desert, Jungle, Tundra, Taiga","Tempererad, Ãken, Djungel, Tundra, Tajga",1.0
+"Temperate, Desert","Tempererad, Öken",1.0
+"Temperate, Desert, Jungle","Tempererad, Öken, Djungel",1.0
+"Temperate, Desert, Jungle, Tundra, Taiga","Tempererad, Öken, Djungel, Tundra, Tajga",1.0
 Temperature,Temperatur,0.892
 Temperature (C),Temperatur (C),1.0
 Temperature (C):,Temperatur (C):,1.0
@@ -244213,7 +244213,7 @@ Template inheritance,Arv av mall,1.0
 Template link color,Mallens länkfärg,1.0
 Template linkage,Mallkoppling,1.0
 Template loaded: %s,Mall inläst: %s,1.0
-Template loader APIs have changed,API:erna för mallladdare har ändrats,1.0
+Template loader APIs have changed,API:erna för malladdare har ändrats,1.0
 Template locations:,Mallens placering:,1.0
 Template macros,Makron för mallar,1.0
 Template markup,Mallmarkup,1.0
@@ -247130,7 +247130,7 @@ The button mode,Knappläget,1.0
 The cache has been cleared.,Cachen har blivit tömd.,1.0
 The cache is baked,Cachen är bakad,1.0
 The cache is being baked,Cachen håller på att bakas,1.0
-The cached template loader,Den cachade mallladdaren,1.0
+The cached template loader,Den cachade malladdaren,1.0
 The cake has candles.,Tårtan har ljus.,1.0
 The calculation time in seconds,Beräkningstid i sekunder,1.0
 The calculations are based on:,Beräkningarna baseras på:,1.0
@@ -247164,7 +247164,7 @@ The certificate is not trusted.,Certifikatet är inte betrott.,0.6
 The certificate is trusted.,Certifikatet är betrott.,1.0
 The changelog is empty.,Ändringsloggen är tom.,1.0
 The changelog is shown once,Ändringsloggen visas en gång,1.0
-The changes have been saved.,Ãndringarna har sparats.,0.5
+The changes have been saved.,Ändringarna har sparats.,0.5
 The channel partition is missing.,Kanalpartitionen saknas.,1.0
 The characteristics to compare.,De egenskaper som ska jämföras.,1.0
 The checksum header is malformed.,Kontrollsummans header är felformaterad.,1.0
@@ -251096,7 +251096,7 @@ Timeline Keying Sets.,Tidslinje Keying Sets.,1.0
 Timeline Markers,Tidslinjemarkörer,1.0
 Timeline Menu,Meny för tidslinje,0.5
 Timeline Overlay Settings,Inställningar för överlagring av tidslinje,1.0
-Timeline Snapshots,Ãgonblicksbilder av tidslinjen,1.0
+Timeline Snapshots,Ögonblicksbilder av tidslinjen,1.0
 Timeline Statistics,Tidslinjestatistik,1.0
 Timeline Tool,Verktyg för tidslinje,1.0
 Timeline and playback controls,Tidslinje- och uppspelningskontroller,1.0
@@ -252631,7 +252631,7 @@ Toggle summary,Växla sammanfattning,1.0
 Toggle superscript,Växla upphöjt,1.0
 Toggle table navigation keys,Växla tabellnavigeringstangenter,1.0
 Toggle team chat,Växla lagchatt,1.0
-Toggle text direction,Ãndra textriktning,1.0
+Toggle text direction,Ändra textriktning,1.0
 Toggle text editing,Växla mellan textredigering,1.0
 Toggle text formatting toolbar,Växla verktygsfält för textformatering,1.0
 Toggle text speech,Växla texttal,1.0
@@ -253349,7 +253349,7 @@ Top Right Vertical,Överst Höger Vertikal,1.0
 Top Right to Bottom Left,Övre högra till nedre vänstra,1.0
 Top Right?,Överst till höger?,1.0
 Top Row,Översta raden,1.0
-Top Sample,Toppprov,1.0
+Top Sample,Topprov,1.0
 Top Screen,Översta skärmen,1.0
 Top Secret,Topphemligt,1.0
 Top Sites,Mest besökta,1.0
@@ -255075,7 +255075,7 @@ Translated text,Översatt text,1.0
 Translated text will appear here.,Här visas översatt text.,1.0
 Translated via %s,Översatt via %s,1.0
 Translated via Text Table,Översatt via Text Table,1.0
-Translated without any problems,Ãversatt utan problem,1.0
+Translated without any problems,Översatt utan problem,1.0
 Translated {count} of {total} entries,Översatte {count} av {total} poster,1.0
 Translated:,Översatta:,1.0
 Translated: %0.2f%%,Översatt: %0.2f%%,1.0
@@ -261790,8 +261790,8 @@ Unsupported Version,Version stöds inte,1.0
 Unsupported WebSocket subprotocol,WebSocket-underprotokoll stöds ej,1.0
 Unsupported WebSocket version,WebSocket-version stöds ej,1.0
 Unsupported action: %1$s,Åtgärd som inte stöds: %1$s,1.0
-Unsupported address size,Adressstorlek som inte stöds,1.0
-Unsupported address size: %d,Adressstorlek som inte stöds: %d,1.0
+Unsupported address size,Adresstorlek som inte stöds,1.0
+Unsupported address size: %d,Adresstorlek som inte stöds: %d,1.0
 Unsupported address type %d,Adresstypen %d stöds inte,1.0
 Unsupported algorithm,Algoritmen stöds inte,1.0
 Unsupported algorithm '%1$s',Ej stödd algoritm ”%1$s”,1.0
@@ -263092,7 +263092,7 @@ Upload progress,Ladda upp framsteg,0.5
 Upload session to server,Skicka sessionen till servern,1.0
 Upload speed,Uppladdningshastighet,1.0
 Upload theme...,Ladda upp tema...,1.0
-"Upload timeout for file ""{file}""","Uppadddnings-timeout för fil ""{file}""",1.0
+"Upload timeout for file ""{file}""","Tidsgräns för uppladdning av fil ""{file}""",1.0
 Upload to DL,Skicka till DL,1.0
 Upload to Examine,Skicka upp för att granska,1.0
 Upload to Flickr,Skicka upp till Flickr,1.0
@@ -263138,7 +263138,7 @@ Uploading multiple files,Ladda upp flera filer,1.0
 Uploading notes to server...,Skickar upp anteckningar till servern…,1.0
 Uploading problem information,Skickar probleminformation,1.0
 Uploading to %S…,Överför till %S…,1.0
-Uploading your import fileâ¦,Laddar upp din importfilâ¦,1.0
+Uploading your import fileâ¦,Laddar upp din importfil…,1.0
 Uploading ‘%s’…,Laddar upp '%s'…,1.0
 Uploading …,Laddar upp …,1.0
 Uploading...,Laddar upp...,0.3
@@ -265337,7 +265337,7 @@ Use system week start day,Används systemets startdag för veckan,1.0
 Use tabbed diagrams,Använd flikdiagram,1.0
 Use tablet for pointer,Använd ritplatta som pekare,1.0
 Use tablet pressure,Använd tryck på tabletten,1.0
-Use tablet pressure for jitter,Använd tabletttryck för jitter,1.0
+Use tablet pressure for jitter,Använd penntryck för jitter,1.0
 Use taller tiles,Använd högre plattor,1.0
 Use tas.b instruction for __atomic_test_and_set.,Använd instruktionen tas.b till __atomic_test_and_set.,1.0
 Use taxonomy term path,Använd sökväg för taxonomitermer,1.0
@@ -270986,7 +270986,7 @@ Vulpecula,Räven,1.0
 Vulture,Gam,1.0
 Vulture Head Nebula,Gamhuvudnebulosan,1.0
 Vysocina Region,Vysocina,1.0
-VÃµro,VÃµru,1.0
+VÃµro,Võru,1.0
 Värmland County,Värmlands län,1.0
 Västerbotten County,Västerbottens län,1.0
 Västernorrland County,Västernorrlands län,1.0
@@ -272358,7 +272358,7 @@ Web Page Query (Calc),Webbsidefråga (Calc),1.0
 "Web Page, complete","Webbsida, fullständig",1.0
 Web Page:,Webbsida:,1.0
 Web Pages,Webbsidor,1.0
-Web Processing Service,Tjänst för webbbearbetning,1.0
+Web Processing Service,Tjänst för webbearbetning,1.0
 Web Proxies,Proxyservrar för webb,1.0
 Web Safe RGB,Webbsäker RGB,1.0
 Web Security Service,Webbsäkerhetstjänst,1.0
@@ -275564,7 +275564,7 @@ Working with the User Interface,Arbeta med användargränssnittet,1.0
 Working with the builtin templates,Arbeta med de inbyggda mallarna,1.0
 Working with the page properties,Arbeta med sidans egenskaper,1.0
 Working...,Arbetar...,0.846
-Workingâ¦,Arbetarâ¦,1.0
+Workingâ¦,Arbetar…,1.0
 Workman,Arbetare,1.0
 Workplace,Arbetsplats,1.0
 Works at,Arbetar på,1.0
@@ -277243,7 +277243,7 @@ Yearly Same Position,Årsvis samma plats,1.0
 Yearly donation,Årlig donation,1.0
 Yearly on {day} of {month},Årsvis på {dag} / {månad},1.0
 Yearly path of the Sun,Solens årliga bana,1.0
-Yearly price,Ãrligt pris,1.0
+Yearly price,Årligt pris,1.0
 Years,År,1.0
 Years Active,Aktiva år,0.5
 Years active,Aktiva år,1.0
@@ -279163,7 +279163,7 @@ Zły moment...,Dålig tajming...,1.0
 [READ ERRORS],[LÄSFEL],1.0
 [REASON] [TIMEOUT],[ORSAK][TIDSGRÄNS-UPPNÅDD],1.0
 [RETURN to activate],[ÅTERVÄND till aktivera],1.0
-[ROLLBACK occurred.],[ÃTERTOG tidigare version],1.0
+[ROLLBACK occurred.],[ÅTERTOG tidigare version],1.0
 [RO],[SS],1.0
 [R]emove,[R]adera,1.0
 [Random],[Slumpmässig],1.0
@@ -284924,7 +284924,7 @@ _y-Offset in pixels:,_y-förskjutning i bildpunkter:,1.0
 `:w` saves your changes,`:w` sparar dina ändringar,1.0
 "`ADLARES GmbH <http://www.adlares.com/>`_, Germany (01.2015-01.2016)","`ADLARES GmbH <http://www.adlares.com/>`_, Tyskland (01.2015-01.2016)",1.0
 `ARB file`,`ARB-fil`,1.0
-`Access repository`,`Ãtkomst till arkiv`,1.0
+`Access repository`,`Åtkomst till arkiv`,1.0
 `Administrator manual`_,`Handbok för administratörer`_,1.0
 `All public projects`,`Alla offentliga projekt`,1.0
 `Animation <https://vimeo.com/1865817>`__,`Animering <https://vimeo.com/1865817>`__,0.5
@@ -290771,7 +290771,7 @@ cannot get tty %d,kan inte få tty %d,1.0
 cannot get user email: %s,kan inte få användar-e-post: %s,1.0
 cannot handle .debug_line version: %u,kan inte hantera .debug_line-versionen: %u,1.0
 cannot handle DWARF type description,kan inte hantera DWARF-typbeskrivning,1.0
-cannot handle address size: %u,kan inte hantera adressstorlek: %u,1.0
+cannot handle address size: %u,kan inte hantera adresstorlek: %u,1.0
 cannot handle multiple usernames,kan inte hantera flera användarnamn,1.0
 cannot have multiple subparser arguments,får inte ha flera subtolkargument,0.5
 cannot honor width suffix,kan inte hantera breddsuffix,1.0
@@ -295885,7 +295885,7 @@ error creating passphrase: %s,fel när lösenfras skapades: %s,1.0
 error creating scroll window.,fel vid skapandet av bläddringsfönster.,1.0
 error creating temporary file: %s,fel när temporärfil skapades: %s,1.0
 error deallocating %s,fel vid avallokering av %s,1.0
-error decompressing stream,fel vid upppackning av ström,1.0
+error decompressing stream,fel vid uppackning av ström,1.0
 error destroying network device %1$s,fel när nätverksenheten %1$s förstördes,1.0
 error detected on stdin,fel upptäckt på stdin,1.0
 error does not match,felet stämmer inte överens,1.0
@@ -311729,7 +311729,7 @@ recycling,återvinning,1.0
 recycling fur,återvinner skinn,1.0
 recycling iron,återvinner järn,0.5
 recycling iron and gold,återvinner järn och guld,0.5
-recycling metal_alloy,återvinning av metalllegeringar,1.0
+recycling metal_alloy,återvinning av metallegeringar,1.0
 recycling2,återvinning2,1.0
 red,röd,1.0
 red (#FF0000),röd (#FF0000),1.0
@@ -319670,7 +319670,7 @@ unsupported Xen feature: %1$s,Xen-funktionen stöds inte: %1$s,1.0
 unsupported action option: '%s'.,åtgärdsflaggan ”%s” stöds ej.,1.0
 unsupported address family,adressfamilj som inte stöds,1.0
 unsupported address family: %d,adressfamiljen stöds ej: %d,1.0
-unsupported address size,adressstorlek som inte stöds,1.0
+unsupported address size,adresstorlek som inte stöds,1.0
 unsupported algorithm %1$d,algoritmen %1$d stöds inte,1.0
 unsupported algorithm “%s”,algoritmen ”%s” stöds ej,1.0
 unsupported algorithm: %s,algoritmen stöds inte: %s,1.0
@@ -323378,7 +323378,7 @@ zzero-length,znollängds,1.0
 Água de Pena,Agua de Pena,1.0
 Áno Síros,Ano Siros,1.0
 Áyios Athanásios,Ayios Athanasios,1.0
-Ã¸ Time,Ã¸ tid,1.0
+Ã¸ Time,ø tid,1.0
 Åland Flag,Ålands flagga,1.0
 Åland Islands,Åland,0.467
 Édouard Albert; French astronomer (1820-1883).,Édouard Albert; fransk astronom (1820-1883).,1.0
@@ -323400,7 +323400,7 @@ zzero-length,znollängds,1.0
 Ústecký kraj,Ústí nad Labem,1.0
 à,™,1.0
 â%sâ,"""%s""",1.0
-â¦and other Django template features.,â¦och andra Django-mallfunktioner.,1.0
+â¦and other Django template features.,…och andra Django-mallfunktioner.,1.0
 Ādaži municipality,Ādaži kommun,1.0
 Ādažu novads,Ādaži kommun,1.0
 Đông chí (Winter Solstice),Đông chí (Vintersolståndet),1.0

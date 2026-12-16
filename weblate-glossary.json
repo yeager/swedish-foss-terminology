@@ -31819,7 +31819,7 @@
   },
   {
     "source": "%sclass separability matrix%s%s",
-    "target": "%smatris för klassseparabilitet%s%s",
+    "target": "%smatris för klasseparabilitet%s%s",
     "flag": "terminology",
     "note": "Konfidensgrad: 100.0%"
   },
@@ -101833,13 +101833,13 @@
   },
   {
     "source": ":guilabel:`Access repository`",
-    "target": ":guilabel:`Ãtkomst till arkiv`",
+    "target": ":guilabel:`Åtkomst till arkiv`",
     "flag": "terminology",
     "note": "Konfidensgrad: 100.0%"
   },
   {
     "source": ":guilabel:`Access the internal repository`",
-    "target": ":guilabel:`Ãppna det interna arkivet`",
+    "target": ":guilabel:`Öppna det interna arkivet`",
     "flag": "terminology",
     "note": "Konfidensgrad: 100.0%"
   },
@@ -102853,13 +102853,13 @@
   },
   {
     "source": ":kbd:`Alt+â` or",
-    "target": ":kbd:`Alt+â` eller",
+    "target": ":kbd:`Alt+↑` eller",
     "flag": "terminology",
     "note": "Konfidensgrad: 100.0%"
   },
   {
     "source": ":kbd:`Alt+â` or",
-    "target": ":kbd:`Alt+â` eller",
+    "target": ":kbd:`Alt+↓` eller",
     "flag": "terminology",
     "note": "Konfidensgrad: 100.0%"
   },
@@ -102985,13 +102985,13 @@
   },
   {
     "source": ":kbd:`Ctrl+â` or",
-    "target": ":kbd:`Ctrl+â` eller",
+    "target": ":kbd:`Ctrl+↑` eller",
     "flag": "terminology",
     "note": "Konfidensgrad: 100.0%"
   },
   {
     "source": ":kbd:`Ctrl+â` or",
-    "target": ":kbd:`Ctrl+â` eller",
+    "target": ":kbd:`Ctrl+↓` eller",
     "flag": "terminology",
     "note": "Konfidensgrad: 100.0%"
   },
@@ -139789,7 +139789,7 @@
   },
   {
     "source": "Access control",
-    "target": "Ãtkomstkontroll",
+    "target": "Åtkomstkontroll",
     "flag": "terminology",
     "note": "Konfidensgrad: 50.0%"
   },
@@ -139855,19 +139855,19 @@
   },
   {
     "source": "Access denied!",
-    "target": "Ãtkomst nekad!",
+    "target": "Åtkomst nekad!",
     "flag": "terminology",
     "note": "Konfidensgrad: 80.0%"
   },
   {
     "source": "Access denied.",
-    "target": "Ãtkomst nekad.",
+    "target": "Åtkomst nekad.",
     "flag": "terminology",
     "note": "Konfidensgrad: 33.3%"
   },
   {
     "source": "Access denied. Reason: %s",
-    "target": "Ãtkomst nekad. Anledning: %s",
+    "target": "Åtkomst nekad. Anledning: %s",
     "flag": "terminology",
     "note": "Konfidensgrad: 100.0%"
   },
@@ -139963,13 +139963,13 @@
   },
   {
     "source": "Access key ID",
-    "target": "Ãtkomstnyckel-ID",
+    "target": "Åtkomstnyckel-ID",
     "flag": "terminology",
     "note": "Konfidensgrad: 100.0%"
   },
   {
     "source": "Access key secret",
-    "target": "Ãtkomstnyckelhemlighet",
+    "target": "Åtkomstnyckelhemlighet",
     "flag": "terminology",
     "note": "Konfidensgrad: 100.0%"
   },
@@ -140155,7 +140155,7 @@
   },
   {
     "source": "Access repository",
-    "target": "Ãppna arkivet",
+    "target": "Öppna arkivet",
     "flag": "terminology",
     "note": "Konfidensgrad: 100.0%"
   },
@@ -140245,7 +140245,7 @@
   },
   {
     "source": "Access the internal repository",
-    "target": "Ãppna det interna arkivet",
+    "target": "Öppna det interna arkivet",
     "flag": "terminology",
     "note": "Konfidensgrad: 100.0%"
   },
@@ -140959,7 +140959,7 @@
   },
   {
     "source": "Accessing repositories",
-    "target": "Ãtkomst till arkiv",
+    "target": "Åtkomst till arkiv",
     "flag": "terminology",
     "note": "Konfidensgrad: 100.0%"
   },
@@ -142153,7 +142153,7 @@
   },
   {
     "source": "Achievements unlocked: %d/%d",
-    "target": "Prestationer upplåsta: 1%d/2%d",
+    "target": "Upplåsta prestationer: %d/%d",
     "flag": "terminology",
     "note": "Konfidensgrad: 100.0%, Domänvarianter: gaming"
   },
@@ -165649,7 +165649,7 @@
   },
   {
     "source": "Adjust privileges",
-    "target": "Ãndra privilegier",
+    "target": "Ändra privilegier",
     "flag": "terminology",
     "note": "Konfidensgrad: 100.0%"
   },
@@ -167965,7 +167965,7 @@
   },
   {
     "source": "Advanced Rig Generation",
-    "target": "Avancerad rigggenerering",
+    "target": "Avancerad riggenerering",
     "flag": "terminology",
     "note": "Konfidensgrad: 100.0%, Domänvarianter: multimedia"
   },
@@ -168583,7 +168583,7 @@
   },
   {
     "source": "Adventure / RPG",
-    "target": "Ãventyr / RPG",
+    "target": "Äventyr / RPG",
     "flag": "terminology",
     "note": "Konfidensgrad: 100.0%"
   },
@@ -191374,7 +191374,7 @@
   },
   {
     "source": "Analyzingâ¦",
-    "target": "Analyserarâ¦",
+    "target": "Analyserar…",
     "flag": "terminology",
     "note": "Konfidensgrad: 100.0%"
   },
@@ -195220,7 +195220,7 @@
   },
   {
     "source": "Annual",
-    "target": "Ãrlig",
+    "target": "Årlig",
     "flag": "terminology",
     "note": "Konfidensgrad: 100.0%"
   },
@@ -204796,7 +204796,7 @@
   },
   {
     "source": "Are donations through Liberapay tax-deductible?",
-    "target": "Ãr donationer genom Liberapay avdragsgilla?",
+    "target": "Är donationer genom Liberapay avdragsgilla?",
     "flag": "terminology",
     "note": "Konfidensgrad: 100.0%"
   },
@@ -204886,7 +204886,7 @@
   },
   {
     "source": "Are you really {0}?",
-    "target": "Ãr du verkligen {0}?",
+    "target": "Är du verkligen {0}?",
     "flag": "terminology",
     "note": "Konfidensgrad: 100.0%"
   },
@@ -204910,7 +204910,7 @@
   },
   {
     "source": "Are you {user_name}?",
-    "target": "Ãr du {user_name}?",
+    "target": "Är du {user_name}?",
     "flag": "terminology",
     "note": "Konfidensgrad: 100.0%"
   },
@@ -209944,7 +209944,7 @@
   },
   {
     "source": "Ask Before Interrupting Video",
-    "target": "Fråga innan avbrytning av video",
+    "target": "Fråga innan videon avbryts",
     "flag": "terminology",
     "note": "Konfidensgrad: 100.0%"
   },
@@ -218279,7 +218279,7 @@
   },
   {
     "source": "Audit Log Retention",
-    "target": "Lagring av kontrolllogg",
+    "target": "Lagring av kontrollogg",
     "flag": "terminology",
     "note": "Konfidensgrad: 100.0%"
   },
@@ -237509,7 +237509,7 @@
   },
   {
     "source": "Back to accounts",
-    "target": "Tilllbaka till konton",
+    "target": "Tillbaka till konton",
     "flag": "terminology",
     "note": "Konfidensgrad: 100.0%"
   },
@@ -246935,7 +246935,7 @@
   },
   {
     "source": "Basic Rig Generation",
-    "target": "Grundläggande rigggenerering",
+    "target": "Grundläggande riggenerering",
     "flag": "terminology",
     "note": "Konfidensgrad: 100.0%, Domänvarianter: multimedia"
   },
@@ -253283,7 +253283,7 @@
   },
   {
     "source": "Billing overview",
-    "target": "Ãversikt av fakturering",
+    "target": "Översikt av fakturering",
     "flag": "terminology",
     "note": "Konfidensgrad: 100.0%"
   },
@@ -276497,7 +276497,7 @@
   },
   {
     "source": "Burning",
-    "target": "Brännning",
+    "target": "Bränning",
     "flag": "terminology",
     "note": "Konfidensgrad: 50.0%"
   },
@@ -276629,7 +276629,7 @@
   },
   {
     "source": "Burning, please wait...",
-    "target": "Brännning, vänligen vänta...",
+    "target": "Bränning, vänligen vänta...",
     "flag": "terminology",
     "note": "Konfidensgrad: 100.0%"
   },
@@ -314412,7 +314412,7 @@
   },
   {
     "source": "Change ID",
-    "target": "Ãndra ID",
+    "target": "Ändra ID",
     "flag": "terminology",
     "note": "Konfidensgrad: 100.0%"
   },
@@ -316206,7 +316206,7 @@
   },
   {
     "source": "Change all column collations",
-    "target": "Ãndra alla kolumners sortering",
+    "target": "Ändra alla kolumners sortering",
     "flag": "terminology",
     "note": "Konfidensgrad: 100.0%"
   },
@@ -316428,7 +316428,7 @@
   },
   {
     "source": "Change camera",
-    "target": "Ãndra kamera",
+    "target": "Ändra kamera",
     "flag": "terminology",
     "note": "Konfidensgrad: 100.0%"
   },
@@ -317076,7 +317076,7 @@
   },
   {
     "source": "Change history",
-    "target": "Ãndringshistorik",
+    "target": "Ändringshistorik",
     "flag": "terminology",
     "note": "Konfidensgrad: 100.0%"
   },
@@ -317646,7 +317646,7 @@
   },
   {
     "source": "Change or reconfigure master server",
-    "target": "Ãndra eller konfigurera om master-server",
+    "target": "Ändra eller konfigurera om master-server",
     "flag": "terminology",
     "note": "Konfidensgrad: 100.0%"
   },
@@ -317904,13 +317904,13 @@
   },
   {
     "source": "Change plan",
-    "target": "Ãndra plan",
+    "target": "Ändra plan",
     "flag": "terminology",
     "note": "Konfidensgrad: 100.0%"
   },
   {
     "source": "Change plan or payment method",
-    "target": "Ãndra plan eller betalningsmetod",
+    "target": "Ändra plan eller betalningsmetod",
     "flag": "terminology",
     "note": "Konfidensgrad: 100.0%"
   },
@@ -318858,7 +318858,7 @@
   },
   {
     "source": "Change to %s",
-    "target": "Ãndra till %s",
+    "target": "Ändra till %s",
     "flag": "terminology",
     "note": "Konfidensgrad: 100.0%"
   },
@@ -319446,7 +319446,7 @@
   },
   {
     "source": "Changed file layout.",
-    "target": "Ãndrad fillayout.",
+    "target": "Ändrad fillayout.",
     "flag": "terminology",
     "note": "Konfidensgrad: 100.0%"
   },
@@ -319723,7 +319723,7 @@
   },
   {
     "source": "Changes in %s",
-    "target": "Ãndringar i %s",
+    "target": "Ändringar i %s",
     "flag": "terminology",
     "note": "Konfidensgrad: 100.0%"
   },
@@ -319765,7 +319765,7 @@
   },
   {
     "source": "Changes pushed",
-    "target": "Ãndringar skickade",
+    "target": "Ändringar skickade",
     "flag": "terminology",
     "note": "Konfidensgrad: 100.0%"
   },
@@ -319801,7 +319801,7 @@
   },
   {
     "source": "Changes the component list parameters.",
-    "target": "Ãndrar komponentlistans parametrar.",
+    "target": "Ändrar komponentlistans parametrar.",
     "flag": "terminology",
     "note": "Konfidensgrad: 100.0%"
   },
@@ -319813,13 +319813,13 @@
   },
   {
     "source": "Changes the group parameters.",
-    "target": "Ãndrar gruppparametrarna.",
+    "target": "Ändrar grupparametrarna.",
     "flag": "terminology",
     "note": "Konfidensgrad: 100.0%"
   },
   {
     "source": "Changes the inventory GUI",
-    "target": "Ãndrar lagrings-GUI:n",
+    "target": "Ändrar lagrings-GUI:n",
     "flag": "terminology",
     "note": "Konfidensgrad: 100.0%"
   },
@@ -319831,7 +319831,7 @@
   },
   {
     "source": "Changes the role parameters.",
-    "target": "Ãndrar rollparametrarna.",
+    "target": "Ändrar rollparametrarna.",
     "flag": "terminology",
     "note": "Konfidensgrad: 100.0%"
   },
@@ -320329,7 +320329,7 @@
   },
   {
     "source": "Changing the logo",
-    "target": "Ãndra logotypen",
+    "target": "Ändra logotypen",
     "flag": "terminology",
     "note": "Konfidensgrad: 100.0%"
   },
@@ -327321,7 +327321,7 @@
   },
   {
     "source": "Checking cookiesâ¦",
-    "target": "Kontrollerar kakorâ¦",
+    "target": "Kontrollerar kakor…",
     "flag": "terminology",
     "note": "Konfidensgrad: 100.0%"
   },
@@ -328059,7 +328059,7 @@
   },
   {
     "source": "Checks overview",
-    "target": "Ãversikt av kontroller",
+    "target": "Översikt av kontroller",
     "flag": "terminology",
     "note": "Konfidensgrad: 100.0%"
   },
@@ -338037,7 +338037,7 @@
   },
   {
     "source": "Class-based template loaders",
-    "target": "Klassbaserade mallladdare",
+    "target": "Klassbaserade malladdare",
     "flag": "terminology",
     "note": "Konfidensgrad: 100.0%"
   },
@@ -346773,7 +346773,7 @@
   },
   {
     "source": "Cloningâ¦",
-    "target": "Kloningâ¦",
+    "target": "Kloning…",
     "flag": "terminology",
     "note": "Konfidensgrad: 100.0%"
   },
@@ -367827,7 +367827,7 @@
   },
   {
     "source": "Component is being updatedâ¦",
-    "target": "Komponenten uppdaterasâ¦",
+    "target": "Komponenten uppdateras…",
     "flag": "terminology",
     "note": "Konfidensgrad: 100.0%"
   },
@@ -367989,7 +367989,7 @@
   },
   {
     "source": "Components are being updatedâ¦",
-    "target": "Komponenter uppdaterasâ¦",
+    "target": "Komponenter uppdateras…",
     "flag": "terminology",
     "note": "Konfidensgrad: 100.0%"
   },
@@ -372393,7 +372393,7 @@
   },
   {
     "source": "Configuration of pmadbâ¦",
-    "target": "Konfiguration av pmadbâ¦",
+    "target": "Konfiguration av pmadb…",
     "flag": "terminology",
     "note": "Konfidensgrad: 100.0%"
   },
@@ -376641,7 +376641,7 @@
   },
   {
     "source": "Confirm aborting level",
-    "target": "Bekräfta avbrytning av bana",
+    "target": "Bekräfta att banan ska avbrytas",
     "flag": "terminology",
     "note": "Konfidensgrad: 100.0%"
   },
@@ -377595,7 +377595,7 @@
   },
   {
     "source": "Conflicts with \"$1\"",
-    "target": "Konflikt med â$1â",
+    "target": "Konflikt med ”$1”",
     "flag": "terminology",
     "note": "Konfidensgrad: 100.0%"
   },
@@ -397941,7 +397941,7 @@
   },
   {
     "source": "Corner Pin Node",
-    "target": "Hörnpinnnod",
+    "target": "Hörnpinnod",
     "flag": "terminology",
     "note": "Konfidensgrad: 100.0%, Domänvarianter: multimedia"
   },
@@ -423207,7 +423207,7 @@
   },
   {
     "source": "Current Process Status",
-    "target": "Aktuell processstatus",
+    "target": "Aktuell processtatus",
     "flag": "terminology",
     "note": "Konfidensgrad: 100.0%"
   },
@@ -476577,7 +476577,7 @@
   },
   {
     "source": "Desert temples",
-    "target": "Ãkentempel",
+    "target": "Ökentempel",
     "flag": "terminology",
     "note": "Konfidensgrad: 100.0%"
   },
@@ -478911,7 +478911,7 @@
   },
   {
     "source": "Detailsâ¦",
-    "target": "Detaljerâ¦",
+    "target": "Detaljer…",
     "flag": "terminology",
     "note": "Konfidensgrad: 100.0%"
   },
@@ -481317,7 +481317,7 @@
   },
   {
     "source": "Device Tracking Process Status",
-    "target": "Enhetsspårningsprocessstatus",
+    "target": "Enhetsspårningsprocesstatus",
     "flag": "terminology",
     "note": "Konfidensgrad: 100.0%"
   },
@@ -506476,7 +506476,7 @@
   },
   {
     "source": "Do not change",
-    "target": "Ãndra inte",
+    "target": "Ändra inte",
     "flag": "terminology",
     "note": "Konfidensgrad: 66.7%"
   },
@@ -539795,7 +539795,7 @@
   },
   {
     "source": "Edit font",
-    "target": "Ãndra teckensnitt",
+    "target": "Ändra teckensnitt",
     "flag": "terminology",
     "note": "Konfidensgrad: 100.0%"
   },
@@ -539807,7 +539807,7 @@
   },
   {
     "source": "Edit font group",
-    "target": "Ãndra teckensnittgrupp",
+    "target": "Ändra teckensnittgrupp",
     "flag": "terminology",
     "note": "Konfidensgrad: 100.0%"
   },
@@ -539843,13 +539843,13 @@
   },
   {
     "source": "Edit glossary entry",
-    "target": "Ãndra post i ordlista",
+    "target": "Ändra post i ordlista",
     "flag": "terminology",
     "note": "Konfidensgrad: 100.0%"
   },
   {
     "source": "Edit glossary term",
-    "target": "Ãndra post i ordlista",
+    "target": "Ändra post i ordlista",
     "flag": "terminology",
     "note": "Konfidensgrad: 100.0%"
   },
@@ -586475,7 +586475,7 @@
   },
   {
     "source": "Event change",
-    "target": "Ãndring av evenemang",
+    "target": "Ändring av evenemang",
     "flag": "terminology",
     "note": "Konfidensgrad: 100.0%"
   },
@@ -598829,7 +598829,7 @@
   },
   {
     "source": "Export key",
-    "target": "Eksporter nyckel",
+    "target": "Exportera nyckel",
     "flag": "terminology",
     "note": "Konfidensgrad: 50.0%"
   },
@@ -622667,7 +622667,7 @@
   },
   {
     "source": "Feature manager",
-    "target": "Funktionschef",
+    "target": "Funktionshanterare",
     "flag": "terminology",
     "note": "Konfidensgrad: 100.0%"
   },
@@ -636060,7 +636060,7 @@
   },
   {
     "source": "Filter by categoryâ¦",
-    "target": "Filtrera efter kategori â¦",
+    "target": "Filtrera efter kategori …",
     "flag": "terminology",
     "note": "Konfidensgrad: 100.0%"
   },
@@ -661033,7 +661033,7 @@
   },
   {
     "source": "Formatting SQLâ¦",
-    "target": "Formatering SQLâ¦",
+    "target": "Formatering SQL…",
     "flag": "terminology",
     "note": "Konfidensgrad: 100.0%"
   },
@@ -672140,7 +672140,7 @@
   },
   {
     "source": "Function-based template loaders",
-    "target": "Funktionsbaserade mallladdare",
+    "target": "Funktionsbaserade malladdare",
     "flag": "terminology",
     "note": "Konfidensgrad: 100.0%"
   },
@@ -710132,7 +710132,7 @@
   },
   {
     "source": "Group Prefix:",
-    "target": "Gruppprefix:",
+    "target": "Grupprefix:",
     "flag": "terminology",
     "note": "Konfidensgrad: 100.0%"
   },
@@ -749294,7 +749294,7 @@
   },
   {
     "source": "IP Address Scanning Function",
-    "target": "IP-adressskanning Funktion",
+    "target": "Funktion för att skanna IP-adresser",
     "flag": "terminology",
     "note": "Konfidensgrad: 100.0%"
   },
@@ -772226,7 +772226,7 @@
   },
   {
     "source": "Increase {thread_cache_size}.",
-    "target": "Ãka {thread_cache_size}.",
+    "target": "Öka {thread_cache_size}.",
     "flag": "terminology",
     "note": "Konfidensgrad: 100.0%"
   },
@@ -772262,7 +772262,7 @@
   },
   {
     "source": "Increases humidity around rivers",
-    "target": "Ãkar luftfuktigheten runt floderna",
+    "target": "Ökar luftfuktigheten runt floderna",
     "flag": "terminology",
     "note": "Konfidensgrad: 100.0%"
   },
@@ -776366,7 +776366,7 @@
   },
   {
     "source": "Inherited flags",
-    "target": "Ãrvda flaggor",
+    "target": "Ärvda flaggor",
     "flag": "terminology",
     "note": "Konfidensgrad: 100.0%"
   },
@@ -811376,7 +811376,7 @@
   },
   {
     "source": "Is InnoDB disabled?",
-    "target": "Ãr InnoDB inaktiverad?",
+    "target": "Är InnoDB inaktiverad?",
     "flag": "terminology",
     "note": "Konfidensgrad: 100.0%"
   },
@@ -811922,7 +811922,7 @@
   },
   {
     "source": "Is deterministic",
-    "target": "Ãr deterministisk",
+    "target": "Är deterministisk",
     "flag": "terminology",
     "note": "Konfidensgrad: 100.0%"
   },
@@ -824474,7 +824474,7 @@
   },
   {
     "source": "K'iche'",
-    "target": "QuichÃ©",
+    "target": "Quiché",
     "flag": "terminology",
     "note": "Konfidensgrad: 100.0%"
   },
@@ -853772,7 +853772,7 @@
   },
   {
     "source": "Leftover",
-    "target": "Ãverblivet",
+    "target": "Överblivet",
     "flag": "terminology",
     "note": "Konfidensgrad: 100.0%"
   },
@@ -854054,7 +854054,7 @@
   },
   {
     "source": "Legacy configuration",
-    "target": "Ãldre konfiguration",
+    "target": "Äldre konfiguration",
     "flag": "terminology",
     "note": "Konfidensgrad: 100.0%"
   },
@@ -854156,7 +854156,7 @@
   },
   {
     "source": "Legal Terms Overview",
-    "target": "Ãversikt av juridiska villkor",
+    "target": "Översikt av juridiska villkor",
     "flag": "terminology",
     "note": "Konfidensgrad: 100.0%"
   },
@@ -877934,7 +877934,7 @@
   },
   {
     "source": "Loadingâ¦",
-    "target": "Laddarâ¦",
+    "target": "Laddar…",
     "flag": "terminology",
     "note": "Konfidensgrad: 100.0%"
   },
@@ -883244,7 +883244,7 @@
   },
   {
     "source": "Log Threshold Changes",
-    "target": "Ändringar av logggränserna",
+    "target": "Ändringar av loggränserna",
     "flag": "terminology",
     "note": "Konfidensgrad: 100.0%"
   },
@@ -891932,7 +891932,7 @@
   },
   {
     "source": "MAC Address Scanning Function",
-    "target": "MAC-adressskanning Funktion",
+    "target": "Funktion för att skanna MAC-adresser",
     "flag": "terminology",
     "note": "Konfidensgrad: 100.0%"
   },
@@ -893684,7 +893684,7 @@
   },
   {
     "source": "MIME TYPES FOR TABLE",
-    "target": "MIME-TYPER FÃR TABELL",
+    "target": "MIME-TYPER FÖR TABELL",
     "flag": "terminology",
     "note": "Konfidensgrad: 100.0%"
   },
@@ -895934,7 +895934,7 @@
   },
   {
     "source": "Mac Address Tracking Utility",
-    "target": "Mac-adressspårningsverktyg",
+    "target": "Mac-adresspårningsverktyg",
     "flag": "terminology",
     "note": "Konfidensgrad: 100.0%"
   },
@@ -921662,7 +921662,7 @@
   },
   {
     "source": "Meadow Mari",
-    "target": "Ãstmariska",
+    "target": "Östmariska",
     "flag": "terminology",
     "note": "Konfidensgrad: 100.0%"
   },
@@ -934065,7 +934065,7 @@
   },
   {
     "source": "Midtones Start, Midtones End",
-    "target": "Mitttoner Start, Mitttoner Slut",
+    "target": "Mellantonernas start och slut",
     "flag": "terminology",
     "note": "Konfidensgrad: 100.0%, Domänvarianter: multimedia"
   },
@@ -942525,7 +942525,7 @@
   },
   {
     "source": "Mixed Metal Alloy",
-    "target": "Blandad metalllegering",
+    "target": "Blandad metallegering",
     "flag": "terminology",
     "note": "Konfidensgrad: 100.0%"
   },
@@ -944877,7 +944877,7 @@
   },
   {
     "source": "Modifications have been saved",
-    "target": "Ãndringarna har sparats",
+    "target": "Ändringarna har sparats",
     "flag": "terminology",
     "note": "Konfidensgrad: 100.0%"
   },
@@ -945387,13 +945387,13 @@
   },
   {
     "source": "Modify Client",
-    "target": "Ãndra klienten",
+    "target": "Ändra klienten",
     "flag": "terminology",
     "note": "Konfidensgrad: 100.0%"
   },
   {
     "source": "Modify Connection to Server",
-    "target": "Ãndra Anslutningen till Servern",
+    "target": "Ändra Anslutningen till Servern",
     "flag": "terminology",
     "note": "Konfidensgrad: 100.0%"
   },
@@ -946077,13 +946077,13 @@
   },
   {
     "source": "Modify your donation",
-    "target": "Ãndra din donation",
+    "target": "Ändra din donation",
     "flag": "terminology",
     "note": "Konfidensgrad: 100.0%"
   },
   {
     "source": "Modify your donation to {username}",
-    "target": "Ãndra din donation till {username}",
+    "target": "Ändra din donation till {username}",
     "flag": "terminology",
     "note": "Konfidensgrad: 100.0%"
   },
@@ -946095,7 +946095,7 @@
   },
   {
     "source": "Modify:",
-    "target": "Ãndra:",
+    "target": "Ändra:",
     "flag": "terminology",
     "note": "Konfidensgrad: 100.0%"
   },
@@ -947595,7 +947595,7 @@
   },
   {
     "source": "Monitor Instructions",
-    "target": "Ãvervaka instruktioner",
+    "target": "Övervaka instruktioner",
     "flag": "terminology",
     "note": "Konfidensgrad: 100.0%"
   },
@@ -947829,7 +947829,7 @@
   },
   {
     "source": "Monitoring Celery status",
-    "target": "Ãvervakning av Celery-status",
+    "target": "Övervakning av Celery-status",
     "flag": "terminology",
     "note": "Konfidensgrad: 100.0%"
   },
@@ -947841,7 +947841,7 @@
   },
   {
     "source": "Monitoring Weblate",
-    "target": "Ãvervakning av Weblate",
+    "target": "Övervakning av Weblate",
     "flag": "terminology",
     "note": "Konfidensgrad: 100.0%"
   },
@@ -1025103,7 +1025103,7 @@
   },
   {
     "source": "Not yet signed in",
-    "target": "Ãnnu inte inloggad",
+    "target": "Ännu inte inloggad",
     "flag": "terminology",
     "note": "Konfidensgrad: 100.0%"
   },
@@ -1050447,7 +1050447,7 @@
   },
   {
     "source": "Open Accounts",
-    "target": "Ãppna konton",
+    "target": "Öppna konton",
     "flag": "terminology",
     "note": "Konfidensgrad: 100.0%"
   },
@@ -1053015,7 +1053015,7 @@
   },
   {
     "source": "Open Share",
-    "target": "Ãppna Share",
+    "target": "Öppna Share",
     "flag": "terminology",
     "note": "Konfidensgrad: 100.0%"
   },
@@ -1053441,7 +1053441,7 @@
   },
   {
     "source": "Open URL?",
-    "target": "Ãppna URL?",
+    "target": "Öppna URL?",
     "flag": "terminology",
     "note": "Konfidensgrad: 100.0%"
   },
@@ -1054665,7 +1054665,7 @@
   },
   {
     "source": "Open chat",
-    "target": "Ãppna chatt",
+    "target": "Öppna chatt",
     "flag": "terminology",
     "note": "Konfidensgrad: 100.0%"
   },
@@ -1055667,7 +1055667,7 @@
   },
   {
     "source": "Open in full editor",
-    "target": "Ãppna i full editor",
+    "target": "Öppna i full editor",
     "flag": "terminology",
     "note": "Konfidensgrad: 100.0%"
   },
@@ -1055811,7 +1055811,7 @@
   },
   {
     "source": "Open inventory",
-    "target": "Ãppna packning",
+    "target": "Öppna packning",
     "flag": "terminology",
     "note": "Konfidensgrad: 50.0%, Domänvarianter: gaming"
   },
@@ -1056177,7 +1056177,7 @@
   },
   {
     "source": "Open page",
-    "target": "Ãppen sida",
+    "target": "Öppen sida",
     "flag": "terminology",
     "note": "Konfidensgrad: 100.0%"
   },
@@ -1056507,7 +1056507,7 @@
   },
   {
     "source": "Open server website",
-    "target": "Ãppna serverns webbplats",
+    "target": "Öppna serverns webbplats",
     "flag": "terminology",
     "note": "Konfidensgrad: 100.0%"
   },
@@ -1060401,7 +1060401,7 @@
   },
   {
     "source": "Opening webpage",
-    "target": "Ãppnar hemsida",
+    "target": "Öppnar hemsida",
     "flag": "terminology",
     "note": "Konfidensgrad: 100.0%"
   },
@@ -1068977,7 +1068977,7 @@
   },
   {
     "source": "Other system requirements",
-    "target": "Ãvriga systemkrav",
+    "target": "Övriga systemkrav",
     "flag": "terminology",
     "note": "Konfidensgrad: 100.0%"
   },
@@ -1102435,7 +1102435,7 @@
   },
   {
     "source": "Pen number:",
-    "target": "Pennnummer:",
+    "target": "Pennummer:",
     "flag": "terminology",
     "note": "Konfidensgrad: 100.0%, Domänvarianter: multimedia"
   },
@@ -1103275,7 +1103275,7 @@
   },
   {
     "source": "Per-project access tokens",
-    "target": "Ãtkomsttoken per projekt",
+    "target": "Åtkomsttoken per projekt",
     "flag": "terminology",
     "note": "Konfidensgrad: 100.0%"
   },
@@ -1121167,13 +1121167,13 @@
   },
   {
     "source": "Pledge",
-    "target": "Ãtagande",
+    "target": "Åtagande",
     "flag": "terminology",
     "note": "Konfidensgrad: 100.0%"
   },
   {
     "source": "Pledges",
-    "target": "Ãtaganden",
+    "target": "Åtaganden",
     "flag": "terminology",
     "note": "Konfidensgrad: 100.0%"
   },
@@ -1134511,7 +1134511,7 @@
   },
   {
     "source": "Preferred router configuration",
-    "target": "Ãnskad routerkonfiguration",
+    "target": "Önskad routerkonfiguration",
     "flag": "terminology",
     "note": "Konfidensgrad: 100.0%"
   },
@@ -1146757,7 +1146757,7 @@
   },
   {
     "source": "Process Status Information",
-    "target": "Processstatusinformation",
+    "target": "Processtatusinformation",
     "flag": "terminology",
     "note": "Konfidensgrad: 100.0%"
   },
@@ -1165177,7 +1165177,7 @@
   },
   {
     "source": "Quickhighlight",
-    "target": "Snabbbelysning",
+    "target": "Snabbelysning",
     "flag": "terminology",
     "note": "Konfidensgrad: 100.0%, Domänvarianter: desktop"
   },
@@ -1183111,7 +1183111,7 @@
   },
   {
     "source": "Reason: â{0}â",
-    "target": "Anledning: â{0}â",
+    "target": "Anledning: “{0}”",
     "flag": "terminology",
     "note": "Konfidensgrad: 100.0%"
   },
@@ -1183441,7 +1183441,7 @@
   },
   {
     "source": "Rebuild",
-    "target": "Ãterskapa",
+    "target": "Återskapa",
     "flag": "terminology",
     "note": "Konfidensgrad: 50.0%, Domänvarianter: multimedia"
   },
@@ -1188193,7 +1188193,7 @@
   },
   {
     "source": "Recurring payment",
-    "target": "Ãterkommande betalning",
+    "target": "Återkommande betalning",
     "flag": "terminology",
     "note": "Konfidensgrad: 100.0%"
   },
@@ -1189453,7 +1189453,7 @@
   },
   {
     "source": "Redirectingâ¦",
-    "target": "Omdirigerarâ¦",
+    "target": "Omdirigerar…",
     "flag": "terminology",
     "note": "Konfidensgrad: 100.0%"
   },
@@ -1190251,7 +1190251,7 @@
   },
   {
     "source": "Reedcutter",
-    "target": "Vassskärare",
+    "target": "Vasskärare",
     "flag": "terminology",
     "note": "Konfidensgrad: 100.0%"
   },
@@ -1211714,7 +1211714,7 @@
   },
   {
     "source": "Rename view to",
-    "target": "Ãndra namn till",
+    "target": "Ändra namn till",
     "flag": "terminology",
     "note": "Konfidensgrad: 100.0%"
   },
@@ -1235594,13 +1235594,13 @@
   },
   {
     "source": "Revoke administration",
-    "target": "Ãterkalla administration",
+    "target": "Återkalla administration",
     "flag": "terminology",
     "note": "Konfidensgrad: 100.0%"
   },
   {
     "source": "Revoke credentials",
-    "target": "Ãterkalla autentiseringsuppgifter",
+    "target": "Återkalla autentiseringsuppgifter",
     "flag": "terminology",
     "note": "Konfidensgrad: 100.0%"
   },
@@ -1250648,7 +1250648,7 @@
   },
   {
     "source": "RÃ©union Creole",
-    "target": "RÃ©union Kreol",
+    "target": "Réunion Kreol",
     "flag": "terminology",
     "note": "Konfidensgrad: 100.0%"
   },
@@ -1257458,7 +1257458,7 @@
   },
   {
     "source": "SQLite list tables cache:",
-    "target": "SQLite cache för tabelllistning:",
+    "target": "SQLite-cache för tabellistning:",
     "flag": "terminology",
     "note": "Konfidensgrad: 100.0%"
   },
@@ -1293692,7 +1293692,7 @@
   },
   {
     "source": "See the â{page_name}â page.",
-    "target": "Se â{page_name}â sidan.",
+    "target": "Se “{page_name}” sidan.",
     "flag": "terminology",
     "note": "Konfidensgrad: 100.0%"
   },
@@ -1385498,7 +1385498,7 @@
   },
   {
     "source": "Software Installation Snapshots",
-    "target": "Ãgonblicksbilder av programvaru installation",
+    "target": "Ögonblicksbilder av programvaru installation",
     "flag": "terminology",
     "note": "Konfidensgrad: 100.0%"
   },
@@ -1411112,7 +1411112,7 @@
   },
   {
     "source": "Started {timespan_ago_1}. Modified {timespan_ago_2}.",
-    "target": "Startades {timespan_ago_1}. Ãndrad {timespan_ago_2}.",
+    "target": "Startades {timespan_ago_1}. Ändrad {timespan_ago_2}.",
     "flag": "terminology",
     "note": "Konfidensgrad: 100.0%"
   },
@@ -1418648,7 +1418648,7 @@
   },
   {
     "source": "Storage Snapshots",
-    "target": "Ãgonblicksbilder av lagring",
+    "target": "Ögonblicksbilder av lagring",
     "flag": "terminology",
     "note": "Konfidensgrad: 100.0%"
   },
@@ -1426100,7 +1426100,7 @@
   },
   {
     "source": "Subject / Title",
-    "target": "Ãmne / Titel",
+    "target": "Ämne / Titel",
     "flag": "terminology",
     "note": "Konfidensgrad: 100.0%"
   },
@@ -1435256,7 +1435256,7 @@
   },
   {
     "source": "Survival",
-    "target": "Ãverlevnad",
+    "target": "Överlevnad",
     "flag": "terminology",
     "note": "Konfidensgrad: 50.0%"
   },
@@ -1459089,19 +1459089,19 @@
   },
   {
     "source": "Temperate, Desert",
-    "target": "Tempererad, Ãken",
+    "target": "Tempererad, Öken",
     "flag": "terminology",
     "note": "Konfidensgrad: 100.0%"
   },
   {
     "source": "Temperate, Desert, Jungle",
-    "target": "Tempererad, Ãken, Djungel",
+    "target": "Tempererad, Öken, Djungel",
     "flag": "terminology",
     "note": "Konfidensgrad: 100.0%"
   },
   {
     "source": "Temperate, Desert, Jungle, Tundra, Taiga",
-    "target": "Tempererad, Ãken, Djungel, Tundra, Tajga",
+    "target": "Tempererad, Öken, Djungel, Tundra, Tajga",
     "flag": "terminology",
     "note": "Konfidensgrad: 100.0%"
   },
@@ -1459749,7 +1459749,7 @@
   },
   {
     "source": "Template loader APIs have changed",
-    "target": "API:erna för mallladdare har ändrats",
+    "target": "API:erna för malladdare har ändrats",
     "flag": "terminology",
     "note": "Konfidensgrad: 100.0%"
   },
@@ -1477173,7 +1477173,7 @@
   },
   {
     "source": "The cached template loader",
-    "target": "Den cachade mallladdaren",
+    "target": "Den cachade malladdaren",
     "flag": "terminology",
     "note": "Konfidensgrad: 100.0%"
   },
@@ -1477377,7 +1477377,7 @@
   },
   {
     "source": "The changes have been saved.",
-    "target": "Ãndringarna har sparats.",
+    "target": "Ändringarna har sparats.",
     "flag": "terminology",
     "note": "Konfidensgrad: 50.0%"
   },
@@ -1500945,7 +1500945,7 @@
   },
   {
     "source": "Timeline Snapshots",
-    "target": "Ãgonblicksbilder av tidslinjen",
+    "target": "Ögonblicksbilder av tidslinjen",
     "flag": "terminology",
     "note": "Konfidensgrad: 100.0%"
   },
@@ -1510119,7 +1510119,7 @@
   },
   {
     "source": "Toggle text direction",
-    "target": "Ãndra textriktning",
+    "target": "Ändra textriktning",
     "flag": "terminology",
     "note": "Konfidensgrad: 100.0%"
   },
@@ -1514403,7 +1514403,7 @@
   },
   {
     "source": "Top Sample",
-    "target": "Toppprov",
+    "target": "Topprov",
     "flag": "terminology",
     "note": "Konfidensgrad: 100.0%"
   },
@@ -1524759,7 +1524759,7 @@
   },
   {
     "source": "Translated without any problems",
-    "target": "Ãversatt utan problem",
+    "target": "Översatt utan problem",
     "flag": "terminology",
     "note": "Konfidensgrad: 100.0%"
   },
@@ -1564749,13 +1564749,13 @@
   },
   {
     "source": "Unsupported address size",
-    "target": "Adressstorlek som inte stöds",
+    "target": "Adresstorlek som inte stöds",
     "flag": "terminology",
     "note": "Konfidensgrad: 100.0%, Domänvarianter: development"
   },
   {
     "source": "Unsupported address size: %d",
-    "target": "Adressstorlek som inte stöds: %d",
+    "target": "Adresstorlek som inte stöds: %d",
     "flag": "terminology",
     "note": "Konfidensgrad: 100.0%, Domänvarianter: development"
   },
@@ -1572561,7 +1572561,7 @@
   },
   {
     "source": "Upload timeout for file \"{file}\"",
-    "target": "Uppadddnings-timeout för fil \"{file}\"",
+    "target": "Tidsgräns för uppladdning av fil \"{file}\"",
     "flag": "terminology",
     "note": "Konfidensgrad: 100.0%"
   },
@@ -1572837,7 +1572837,7 @@
   },
   {
     "source": "Uploading your import fileâ¦",
-    "target": "Laddar upp din importfilâ¦",
+    "target": "Laddar upp din importfil…",
     "flag": "terminology",
     "note": "Konfidensgrad: 100.0%"
   },
@@ -1585875,7 +1585875,7 @@
   },
   {
     "source": "Use tablet pressure for jitter",
-    "target": "Använd tabletttryck för jitter",
+    "target": "Använd penntryck för jitter",
     "flag": "terminology",
     "note": "Konfidensgrad: 100.0%, Domänvarianter: multimedia"
   },
@@ -1619709,7 +1619709,7 @@
   },
   {
     "source": "VÃµro",
-    "target": "VÃµru",
+    "target": "Võru",
     "flag": "terminology",
     "note": "Konfidensgrad: 100.0%"
   },
@@ -1627906,7 +1627906,7 @@
   },
   {
     "source": "Web Processing Service",
-    "target": "Tjänst för webbbearbetning",
+    "target": "Tjänst för webbearbetning",
     "flag": "terminology",
     "note": "Konfidensgrad: 100.0%"
   },
@@ -1647058,7 +1647058,7 @@
   },
   {
     "source": "Workingâ¦",
-    "target": "Arbetarâ¦",
+    "target": "Arbetar…",
     "flag": "terminology",
     "note": "Konfidensgrad: 100.0%"
   },
@@ -1657108,7 +1657108,7 @@
   },
   {
     "source": "Yearly price",
-    "target": "Ãrligt pris",
+    "target": "Årligt pris",
     "flag": "terminology",
     "note": "Konfidensgrad: 100.0%"
   },
@@ -1668598,7 +1668598,7 @@
   },
   {
     "source": "[ROLLBACK occurred.]",
-    "target": "[ÃTERTOG tidigare version]",
+    "target": "[ÅTERTOG tidigare version]",
     "flag": "terminology",
     "note": "Konfidensgrad: 100.0%"
   },
@@ -1703098,7 +1703098,7 @@
   },
   {
     "source": "`Access repository`",
-    "target": "`Ãtkomst till arkiv`",
+    "target": "`Åtkomst till arkiv`",
     "flag": "terminology",
     "note": "Konfidensgrad: 100.0%"
   },
@@ -1738090,7 +1738090,7 @@
   },
   {
     "source": "cannot handle address size: %u",
-    "target": "kan inte hantera adressstorlek: %u",
+    "target": "kan inte hantera adresstorlek: %u",
     "flag": "terminology",
     "note": "Konfidensgrad: 100.0%"
   },
@@ -1768678,7 +1768678,7 @@
   },
   {
     "source": "error decompressing stream",
-    "target": "fel vid upppackning av ström",
+    "target": "fel vid uppackning av ström",
     "flag": "terminology",
     "note": "Konfidensgrad: 100.0%"
   },
@@ -1863580,7 +1863580,7 @@
   },
   {
     "source": "recycling metal_alloy",
-    "target": "återvinning av metalllegeringar",
+    "target": "återvinning av metallegeringar",
     "flag": "terminology",
     "note": "Konfidensgrad: 100.0%"
   },
@@ -1910230,7 +1910230,7 @@
   },
   {
     "source": "unsupported address size",
-    "target": "adressstorlek som inte stöds",
+    "target": "adresstorlek som inte stöds",
     "flag": "terminology",
     "note": "Konfidensgrad: 100.0%"
   },
@@ -1932382,7 +1932382,7 @@
   },
   {
     "source": "Ã¸ Time",
-    "target": "Ã¸ tid",
+    "target": "ø tid",
     "flag": "terminology",
     "note": "Konfidensgrad: 100.0%"
   },
@@ -1932514,7 +1932514,7 @@
   },
   {
     "source": "â¦and other Django template features.",
-    "target": "â¦och andra Django-mallfunktioner.",
+    "target": "…och andra Django-mallfunktioner.",
     "flag": "terminology",
     "note": "Konfidensgrad: 100.0%"
   },
