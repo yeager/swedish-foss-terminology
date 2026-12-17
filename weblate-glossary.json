@@ -5461,9 +5461,10 @@
   },
   {
     "source": "%(icon)s%(player)s has sent a flare.",
-    "target": "%(icon)s%(player)s har skickat en fackla.",
+    "target": "%(icon)s%(player)s har skickat en signal.",
     "flag": "terminology",
-    "note": "Konfidensgrad: 100.0%"
+    "note": "Konfidensgrad: 100.0%",
+    "review_note": "0 A.D.: flare är en signalmarkering på kartan, inte en fackla."
   },
   {
     "source": "%(index)d of %(total)d",

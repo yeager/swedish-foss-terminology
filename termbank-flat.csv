@@ -933,7 +933,7 @@ resultat: %(res)s.",1.0
 %(hours)d hour,%(hours)d timme,1.0
 %(hours)d hours,%(hours)d timmar,1.0
 %(hours)d.5 hours,%(hours)d.5 timmar,1.0
-%(icon)s%(player)s has sent a flare.,%(icon)s%(player)s har skickat en fackla.,1.0
+%(icon)s%(player)s has sent a flare.,%(icon)s%(player)s har skickat en signal.,1.0
 %(index)d of %(total)d,%(index)d av %(total)d,1.0
 %(lang)s: %(total)d packages total,%(lang)s: %(total)d paket totalt,1.0
 %(langs)d / %(total)d languages (%(pct).1f%%),%(langs)d / %(total)d språk (%(pct).1f%%),1.0
