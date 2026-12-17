@@ -1,10 +1,10 @@
 # Ordlistor från språkgranskningar
 
-Denna utgåva innehåller **110 131 uppslag i 194 projektordlistor** (se `stats.json` för aktuell verifierad fördelning).
+Denna utgåva innehåller **110 358 uppslag i 196 projektordlistor** (se `stats.json` för aktuell verifierad fördelning).
 
 ## Granskningar den 17 december
 
-Dagens 23 ordlistor innehåller 2 786 ordpar. Varje post har gransknings-ID och kontrollsumma för sin källfil. Källorna är [första omgången](https://github.com/yeager/translations/tree/3bfb3e1c99d1c25595c7101a18a721f7644fa9db) och [senare uppladdningar](https://github.com/yeager/translations/tree/79997ca9e2c295533ace6d7f2d97bbd6d65cb7be). Statusen `reviewed-source` avser projektets granskningsunderlag. Den garanterar ingen särskild godkännandenivå på plattformen. Flera betydelser förekommer. Använd kontexten vid uppslag.
+Dagens 25 ordlistor innehåller 3 013 ordpar. Varje post har gransknings-ID och kontrollsumma för sin källfil. Källorna är [första omgången](https://github.com/yeager/translations/tree/3bfb3e1c99d1c25595c7101a18a721f7644fa9db), [senare uppladdningar](https://github.com/yeager/translations/tree/79997ca9e2c295533ace6d7f2d97bbd6d65cb7be) och [0 A.D. samt Parted](https://github.com/yeager/translations/tree/eca31f2bcc7caf3caf2f77c850f1e55537cb0a6f). Statusen `reviewed-source` avser projektets granskningsunderlag. Den garanterar ingen särskild godkännandenivå på plattformen. Flera betydelser förekommer. Använd kontexten vid uppslag.
 
 Av de tidigare ordparen har 17 för Veyon och ett för OctoPrint tagits bort från 16 december eftersom översättningen ändrats. Nya översättningar som består av ett enda svenskt ord ingår i det nya urvalet. Exempelvis blir Lifetime i Veyons administratörshandbok Giltighetstid. För OctoPrint står Home för Kör hem i det aktuella kommandot. Den frasen hör hemma i det fullständiga minnet.
 
