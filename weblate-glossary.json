@@ -433293,9 +433293,9 @@
   },
   {
     "source": "Cyrus II The Great",
-    "target": "Cyrus II den Store",
+    "target": "Kyros II den store",
     "flag": "terminology",
-    "note": "Konfidensgrad: 100.0%"
+    "note": "Konfidensgrad: 100.0%, korrigerad efter kontroll mot svensk namnform i NE"
   },
   {
     "source": "Cyrus SASL - documentation",
