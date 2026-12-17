@@ -1,0 +1,9 @@
+{
+  "date": "2026-12-17",
+  "project": "0 A.D.",
+  "source": "%(icon)s%(player)s has sent a flare.",
+  "old_target": "%(icon)s%(player)s har skickat en fackla.",
+  "new_target": "%(icon)s%(player)s har skickat en signal.",
+  "reason": "I 0 A.D. skickar spelaren en kartmarkering/signal. “Fackla” betecknar en torch och blir fel betydelse här.",
+  "evidence": "https://github.com/0ad/0ad/blob/master/binaries/data/mods/public/gui/session/messages.js"
+}
