@@ -1,16 +1,30 @@
 # Swedish FOSS Terminology Database
 
-**Kanonisk svensk terminologi för öppen källkod — den största samlade terminologibanken för svenska FOSS-översättningar**
+**Engelsk–svensk terminologi för program med öppen källkod**
 
 [![License: CC BY 4.0](https://img.shields.io/badge/License-CC%20BY%204.0-lightgrey.svg)](https://creativecommons.org/licenses/by/4.0/)
 [![Terms](https://img.shields.io/badge/Terms-326K-blue.svg)](#statistik)
 [![Projects](https://img.shields.io/badge/Projects-3299-green.svg)](#projektomfattning)
 
-## Svenska
+## [Utgåva 1.1.4](https://github.com/yeager/swedish-foss-terminology/releases/tag/v1.1.4) · 17 december 2026
 
-## Vad det är
+Välj den gemensamma termbanken för bred täckning eller en
+[projektordlista](reviewed/glossaries/) för ett visst program.
+I [Ordverk](https://github.com/yeager/ordverk) kan du importera CSV eller TBX.
+Välj ett format per ordlista för att undvika dubbletter.
 
-Denna terminologibank innehåller den största samlade terminologin för svenska översättningar av öppen källkodsprogramvara (FOSS). Databasen har extraherat och analyserat 326 000+ termer från 3 299 projekt, inklusive stora ekosystem som GNOME, KDE, Mozilla, Ubuntu, LibreOffice och hundratals andra projekt.
+De **196 projektordlistorna** innehåller **110 358 uppslag**.
+Den 17 december tillkom 3 013 ordpar i 25 samlingar. Efter omgranskning av
+Veyon och OctoPrint återstår totalt 4 352 ordpar i de 41 samlingarna från
+16–17 december. Samma par finns i [PO och TMX](https://github.com/yeager/swedish-tm/blob/main/GRANSKNING-20261217.md).
+Se [granskningsunderlaget](reviewed/) för källor och sammanhang.
+
+### Installation
+
+Med [Debianförrådet](https://github.com/yeager/debian-repo) aktiverat kör du
+`sudo apt install swedish-foss-terminology`. På Fedora 44 använder du
+[RPM-förrådet](https://github.com/yeager/rpm-repo) och `sudo dnf install swedish-foss-terminology`.
+Filerna installeras i `/usr/share/swedish-foss-terminology/`.
 
 ## Aktuell export och kontroll
 
