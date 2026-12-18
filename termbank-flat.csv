@@ -247348,7 +247348,7 @@ The data cannot be locked,Data kan inte låsas,1.0
 The data from session:,Data från session:,1.0
 The data is locked,Data är låst,1.0
 The data is saved immediately.,Uppgifterna sparas omedelbart.,1.0
-The data is too long,Data är för lång,1.0
+The data is too long,Datamängden är för lång,1.0
 The data partition is missing.,Datapartitionen saknas.,1.0
 "The data provider said:
 %1","Datakällan sa:
