@@ -35426,9 +35426,9 @@
   },
   {
     "source": "&Drop Shadow",
-    "target": "&Droppa skugga",
+    "target": "&Slagskugga",
     "flag": "terminology",
-    "note": "Konfidensgrad: 100.0%"
+    "note": "Konfidensgrad: 100.0%; Korrigerad efter granskning: etablerad svensk grafisk term slagskugga; verifierad i svensk ordbokskälla."
   },
   {
     "source": "&Drop down menus",
@@ -256986,9 +256986,9 @@
   },
   {
     "source": "Blendmode of the drop shadow",
-    "target": "Blendmode för droppskuggan",
+    "target": "Blandningsläge för slagskuggan",
     "flag": "terminology",
-    "note": "Konfidensgrad: 100.0%"
+    "note": "Konfidensgrad: 100.0%; Korrigerad efter granskning: etablerad svensk grafisk term slagskugga; verifierad i svensk ordbokskälla."
   },
   {
     "source": "Blendmode used",
@@ -357442,9 +357442,9 @@
   },
   {
     "source": "Color of drop shadow",
-    "target": "Färg på droppskugga",
+    "target": "Slagskuggans färg",
     "flag": "terminology",
-    "note": "Konfidensgrad: 100.0%"
+    "note": "Konfidensgrad: 100.0%; Korrigerad efter granskning: etablerad svensk grafisk term slagskugga; verifierad i svensk ordbokskälla."
   },
   {
     "source": "Color of dwarf planet orbits",
@@ -359074,9 +359074,9 @@
   },
   {
     "source": "Colorizable Drop shadow",
-    "target": "Färgbar släppskugga",
+    "target": "Färgbar slagskugga",
     "flag": "terminology",
-    "note": "Konfidensgrad: 100.0%, Domänvarianter: multimedia"
+    "note": "Konfidensgrad: 100.0%, Domänvarianter: multimedia; Korrigerad efter granskning: etablerad svensk grafisk term slagskugga; verifierad i svensk ordbokskälla."
   },
   {
     "source": "Colorizable filling with liquid transparency",
@@ -384460,9 +384460,9 @@
   },
   {
     "source": "Content covers drop shadow",
-    "target": "Dropskugga för innehållsomslag",
+    "target": "Innehållet täcker slagskuggan",
     "flag": "terminology",
-    "note": "Konfidensgrad: 100.0%"
+    "note": "Konfidensgrad: 100.0%; Korrigerad efter granskning: etablerad svensk grafisk term slagskugga; verifierad i svensk ordbokskälla."
   },
   {
     "source": "Content created for recipes",
@@ -518466,9 +518466,9 @@
   },
   {
     "source": "Draw drop shadow",
-    "target": "Rita ut skugga",
+    "target": "Rita slagskugga",
     "flag": "terminology",
-    "note": "Konfidensgrad: 100.0%"
+    "note": "Konfidensgrad: 100.0%; Korrigerad efter granskning: etablerad svensk grafisk term slagskugga; verifierad i svensk ordbokskälla."
   },
   {
     "source": "Draw effects",
@@ -520350,45 +520350,45 @@
   },
   {
     "source": "Drop Shadow",
-    "target": "Släppskugga",
+    "target": "Slagskugga",
     "flag": "terminology",
-    "note": "Konfidensgrad: 66.7%, Domänvarianter: multimedia"
+    "note": "Konfidensgrad: 66.7%, Domänvarianter: multimedia; Korrigerad efter granskning: etablerad svensk grafisk term slagskugga; verifierad i svensk ordbokskälla."
   },
   {
     "source": "Drop Shadow Blend Mode",
-    "target": "Drop Shadow blandningsläge",
+    "target": "Slagskuggans blandningsläge",
     "flag": "terminology",
-    "note": "Konfidensgrad: 100.0%"
+    "note": "Konfidensgrad: 100.0%; Korrigerad efter granskning: etablerad svensk grafisk term slagskugga; verifierad i svensk ordbokskälla."
   },
   {
     "source": "Drop Shadow Blur Radius",
-    "target": "Släpp skugga oskärpa radie",
+    "target": "Slagskuggans oskärperadie",
     "flag": "terminology",
-    "note": "Konfidensgrad: 100.0%"
+    "note": "Konfidensgrad: 100.0%; Korrigerad efter granskning: etablerad svensk grafisk term slagskugga; verifierad i svensk ordbokskälla."
   },
   {
     "source": "Drop Shadow Color",
-    "target": "SkuggFärg för skuggor",
+    "target": "Slagskuggans färg",
     "flag": "terminology",
-    "note": "Konfidensgrad: 100.0%"
+    "note": "Konfidensgrad: 100.0%; Korrigerad efter granskning: etablerad svensk grafisk term slagskugga; verifierad i svensk ordbokskälla."
   },
   {
     "source": "Drop Shadow Opacity",
-    "target": "Drop Shadow Opacitet",
+    "target": "Slagskuggans opacitet",
     "flag": "terminology",
-    "note": "Konfidensgrad: 100.0%"
+    "note": "Konfidensgrad: 100.0%; Korrigerad efter granskning: etablerad svensk grafisk term slagskugga; verifierad i svensk ordbokskälla."
   },
   {
     "source": "Drop Shadow Shade",
-    "target": "Drop Shadow Skugga",
+    "target": "Slagskuggans nyans",
     "flag": "terminology",
-    "note": "Konfidensgrad: 100.0%"
+    "note": "Konfidensgrad: 100.0%; Korrigerad efter granskning: etablerad svensk grafisk term slagskugga; verifierad i svensk ordbokskälla."
   },
   {
     "source": "Drop Shadow Y Offset",
-    "target": "Drop Shadow Y-förskjutning",
+    "target": "Slagskuggans Y-förskjutning",
     "flag": "terminology",
-    "note": "Konfidensgrad: 100.0%"
+    "note": "Konfidensgrad: 100.0%; Korrigerad efter granskning: etablerad svensk grafisk term slagskugga; verifierad i svensk ordbokskälla."
   },
   {
     "source": "Drop Size 1 (small)",
@@ -520680,27 +520680,27 @@
   },
   {
     "source": "Drop shadow",
-    "target": "Skugga",
+    "target": "Slagskugga",
     "flag": "terminology",
-    "note": "Konfidensgrad: 50.0%, Domänvarianter: desktop, multimedia"
+    "note": "Konfidensgrad: 50.0%, Domänvarianter: desktop, multimedia; Korrigerad efter granskning: etablerad svensk grafisk term slagskugga; verifierad i svensk ordbokskälla."
   },
   {
     "source": "Drop shadow _X displacement",
-    "target": "_X-förskjutning för skuggkastning",
+    "target": "Slagskuggans _X-förskjutning",
     "flag": "terminology",
-    "note": "Konfidensgrad: 100.0%, Domänvarianter: multimedia"
+    "note": "Konfidensgrad: 100.0%, Domänvarianter: multimedia; Korrigerad efter granskning: etablerad svensk grafisk term slagskugga; verifierad i svensk ordbokskälla."
   },
   {
     "source": "Drop shadow _Y displacement",
-    "target": "_Y-förskjutning för skuggkastning",
+    "target": "Slagskuggans _Y-förskjutning",
     "flag": "terminology",
-    "note": "Konfidensgrad: 100.0%, Domänvarianter: multimedia"
+    "note": "Konfidensgrad: 100.0%, Domänvarianter: multimedia; Korrigerad efter granskning: etablerad svensk grafisk term slagskugga; verifierad i svensk ordbokskälla."
   },
   {
     "source": "Drop shadows",
-    "target": "Släppskuggor",
+    "target": "Slagskuggor",
     "flag": "terminology",
-    "note": "Konfidensgrad: 100.0%, Domänvarianter: multimedia"
+    "note": "Konfidensgrad: 100.0%, Domänvarianter: multimedia; Korrigerad efter granskning: etablerad svensk grafisk term slagskugga; verifierad i svensk ordbokskälla."
   },
   {
     "source": "Drop structure",
@@ -1049884,9 +1049884,9 @@
   },
   {
     "source": "Opacity of the drop shadow",
-    "target": "Opacitet för droppskuggan",
+    "target": "Slagskuggans opacitet",
     "flag": "terminology",
-    "note": "Konfidensgrad: 100.0%"
+    "note": "Konfidensgrad: 100.0%; Korrigerad efter granskning: etablerad svensk grafisk term slagskugga; verifierad i svensk ordbokskälla."
   },
   {
     "source": "Opacity of the image",
@@ -1354875,9 +1354875,9 @@
   },
   {
     "source": "Show drop shadow",
-    "target": "Visa släppskugga",
+    "target": "Visa slagskugga",
     "flag": "terminology",
-    "note": "Konfidensgrad: 100.0%, Domänvarianter: multimedia"
+    "note": "Konfidensgrad: 100.0%, Domänvarianter: multimedia; Korrigerad efter granskning: etablerad svensk grafisk term slagskugga; verifierad i svensk ordbokskälla."
   },
   {
     "source": "Show during operation",
@@ -1371537,9 +1371537,9 @@
   },
   {
     "source": "Single Left Guillemet",
-    "target": "Enkel vänster guillemet",
+    "target": "Enkelt vänstervinklat citattecken",
     "flag": "terminology",
-    "note": "Konfidensgrad: 100.0%"
+    "note": "Konfidensgrad: 100.0%; Korrigerad efter granskning: svensk namnform för U+2039/U+203A."
   },
   {
     "source": "Single Lines",
@@ -1371681,9 +1371681,9 @@
   },
   {
     "source": "Single Right Guillemet",
-    "target": "Enkel höger Guillemet",
+    "target": "Enkelt högervinklat citattecken",
     "flag": "terminology",
-    "note": "Konfidensgrad: 100.0%"
+    "note": "Konfidensgrad: 100.0%; Korrigerad efter granskning: svensk namnform för U+2039/U+203A."
   },
   {
     "source": "Single Screen",
@@ -1463716,9 +1463716,9 @@
   },
   {
     "source": "Text Background Drop Shadow",
-    "target": "Texbakgrundsskugga",
+    "target": "Textbakgrundens slagskugga",
     "flag": "terminology",
-    "note": "Konfidensgrad: 100.0%"
+    "note": "Konfidensgrad: 100.0%; Korrigerad efter granskning: etablerad svensk grafisk term slagskugga; verifierad i svensk ordbokskälla."
   },
   {
     "source": "Text Be_low Icons",
@@ -1470448,9 +1470448,9 @@
   },
   {
     "source": "The Drop Shadow Filter",
-    "target": "Filtret för släppskugga",
+    "target": "Filtret för slagskugga",
     "flag": "terminology",
-    "note": "Konfidensgrad: 100.0%, Domänvarianter: multimedia"
+    "note": "Konfidensgrad: 100.0%, Domänvarianter: multimedia; Korrigerad efter granskning: etablerad svensk grafisk term slagskugga; verifierad i svensk ordbokskälla."
   },
   {
     "source": "The Drupal files path.",
@@ -1679375,21 +1679375,21 @@
   },
   {
     "source": "_Drop Shadow and Bevel...",
-    "target": "Skug_gkastning och fasning…",
+    "target": "_Slagskugga och fasning…",
     "flag": "terminology",
-    "note": "Konfidensgrad: 100.0%, Domänvarianter: multimedia"
+    "note": "Konfidensgrad: 100.0%, Domänvarianter: multimedia; Korrigerad efter granskning: etablerad svensk grafisk term slagskugga; verifierad i svensk ordbokskälla."
   },
   {
     "source": "_Drop Shadow...",
-    "target": "_Skuggkastning…",
+    "target": "_Slagskugga…",
     "flag": "terminology",
-    "note": "Konfidensgrad: 100.0%, Domänvarianter: desktop"
+    "note": "Konfidensgrad: 100.0%, Domänvarianter: desktop; Korrigerad efter granskning: etablerad svensk grafisk term slagskugga; verifierad i svensk ordbokskälla."
   },
   {
     "source": "_Drop shadow",
-    "target": "S_kuggkastning",
+    "target": "_Slagskugga",
     "flag": "terminology",
-    "note": "Konfidensgrad: 100.0%, Domänvarianter: multimedia"
+    "note": "Konfidensgrad: 100.0%, Domänvarianter: multimedia; Korrigerad efter granskning: etablerad svensk grafisk term slagskugga; verifierad i svensk ordbokskälla."
   },
   {
     "source": "_Drop targets:",

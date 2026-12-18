@@ -272,6 +272,8 @@ Granskningen 2026-12-09 korrigerade även `Deepin Store` från `Deepin Affär` t
 
 Granskningen 2026-12-11 ändrade `Increase verbosity` från `ordrikedom` till `detaljnivå` för kommandoradsutmatning, med MKVToolNix-källkod och officiell dokumentation som belägg. Historiska konfidensvärden behölls; se [granskningsloggen](reviews/global-corrections-20261211.json).
 
+Granskningen 2026-12-18 rättade 24 grafiska termer för `Drop Shadow` till `slagskugga` och ersatte de felaktiga teckennamnen för `Single Left/Right Guillemet`. Historiska konfidensvärden behölls; rättelserna och källorna finns i [granskningsloggen](reviews/global-corrections-20261218.json).
+
 ## English reference
 
 This repository provides a Swedish FOSS terminology bank in CSV, TBX and JSON.

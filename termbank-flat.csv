@@ -5996,7 +5996,7 @@ summa:·%s",1.0
 &Download sample project (location),&Ladda ner exempelprojekt (plats),1.0
 &Downloads,&Nedladdningar,1.0
 &Drop Bomb,&Släpp bomb,1.0
-&Drop Shadow,&Droppa skugga,1.0
+&Drop Shadow,&Slagskugga,1.0
 &Drop down menus,Ru&llgardinsmenyer,1.0
 &Duplicate Layer,&Duplicera lager,1.0
 &Duplicate Layout…,&Duplicera Layout…,1.0
@@ -43128,7 +43128,7 @@ Blending to inelastic collision,Blandning till oelastisk kollision,1.0
 Blending weight of this bone,Blandningsvikt för detta ben,1.0
 Blending:,Toning:,0.857
 Blendmode of line,Blendmode av linje,1.0
-Blendmode of the drop shadow,Blendmode för droppskuggan,1.0
+Blendmode of the drop shadow,Blandningsläge för slagskuggan,1.0
 Blendmode used,Blandningsläge använt,1.0
 Bless Hex Editor,Bless hex-redigerare,1.0
 Blessing,Välsignelse,1.0
@@ -59936,7 +59936,7 @@ Color of constellation names,Stjärnbildsnamnens färg,1.0
 Color of cubewano orbits,Färg på cubewano-omloppsbanor,1.0
 Color of cursor when subtracting,Färg på markören vid subtraktion,1.0
 Color of disabled marker,Färg på funktionshindrad markör,1.0
-Color of drop shadow,Färg på droppskugga,1.0
+Color of drop shadow,Slagskuggans färg,1.0
 Color of dwarf planet orbits,Färg på dvärgplaneters omloppbanor,1.0
 Color of ecliptic (J2000.0),Färg på ekliptika (J2000.0),1.0
 Color of ecliptic (of date),Färg på ekliptika (för datum),1.0
@@ -60208,7 +60208,7 @@ Coloring _Type for Selection,Färgnings_typ för markering,1.0
 Coloring:,Färgning:,1.0
 Colorise,Färglägg,1.0
 Colorist,Färgsättare,1.0
-Colorizable Drop shadow,Färgbar släppskugga,1.0
+Colorizable Drop shadow,Färgbar slagskugga,1.0
 Colorizable filling with liquid transparency,Färgbar fyllning med vätsketransparens,1.0
 Colorize,Färglägg,0.833
 Colorize Blue,Färglägg blå,1.0
@@ -64475,7 +64475,7 @@ Content changed,Innehåll har ändrats,1.0
 Content compression,Komprimering av innehåll,1.0
 Content controls,Kontroll av innehåll,1.0
 Content controls: header,Innehållskontroller: rubrik,1.0
-Content covers drop shadow,Dropskugga för innehållsomslag,1.0
+Content covers drop shadow,Innehållet täcker slagskuggan,1.0
 Content created for recipes,Innehåll skapat för recept,1.0
 Content dropped,Innehåll släppt,1.0
 Content editor,Redaktör för innehåll,1.0
@@ -86846,7 +86846,7 @@ Draw dark controller,Rita mörk styrenhet,1.0
 Draw desktop background,Rita ut skrivbordsbakgrund,1.0
 Draw destruction mark:,Rita ödeläggelsemarkering:,1.0
 Draw direction symbol,Riktningsriktningssymbol,1.0
-Draw drop shadow,Rita ut skugga,1.0
+Draw drop shadow,Rita slagskugga,1.0
 Draw effects,Rita effekter,1.0
 Draw eraser stroke,Rita suddgummistreck,1.0
 Draw focus of control:,Rita kontrollens fokus:,1.0
@@ -87160,13 +87160,13 @@ Drop New Layer,Släpp nytt lager,1.0
 Drop New Path,Släpp ny bana,1.0
 Drop Object to Scene,Släpp objekt till scen,1.0
 Drop SVG,Släpp SVG,1.0
-Drop Shadow,Släppskugga,0.667
-Drop Shadow Blend Mode,Drop Shadow blandningsläge,1.0
-Drop Shadow Blur Radius,Släpp skugga oskärpa radie,1.0
-Drop Shadow Color,SkuggFärg för skuggor,1.0
-Drop Shadow Opacity,Drop Shadow Opacitet,1.0
-Drop Shadow Shade,Drop Shadow Skugga,1.0
-Drop Shadow Y Offset,Drop Shadow Y-förskjutning,1.0
+Drop Shadow,Slagskugga,0.667
+Drop Shadow Blend Mode,Slagskuggans blandningsläge,1.0
+Drop Shadow Blur Radius,Slagskuggans oskärperadie,1.0
+Drop Shadow Color,Slagskuggans färg,1.0
+Drop Shadow Opacity,Slagskuggans opacitet,1.0
+Drop Shadow Shade,Slagskuggans nyans,1.0
+Drop Shadow Y Offset,Slagskuggans Y-förskjutning,1.0
 Drop Size 1 (small),Droppstorlek 1 (liten),1.0
 Drop Size 2 (medium),Droppstorlek 2 (mellan),1.0
 Drop Size 3 (large),Droppstorlek 3 (stor),1.0
@@ -87215,10 +87215,10 @@ Drop privileges during trojan execution,Förkasta rättigheter under trojankörn
 Drop proof read window,Släppa korrekturläsa fönster,1.0
 Drop python 3.5 support,Slopat stöd för Python 3.5,1.0
 Drop selected column,Släpp markerad kolumn,1.0
-Drop shadow,Skugga,0.5
-Drop shadow _X displacement,_X-förskjutning för skuggkastning,1.0
-Drop shadow _Y displacement,_Y-förskjutning för skuggkastning,1.0
-Drop shadows,Släppskuggor,1.0
+Drop shadow,Slagskugga,0.5
+Drop shadow _X displacement,Slagskuggans _X-förskjutning,1.0
+Drop shadow _Y displacement,Slagskuggans _Y-förskjutning,1.0
+Drop shadows,Slagskuggor,1.0
 Drop structure,Radera struktur,1.0
 Drop table,Nedfällbart bord,1.0
 Drop text,Släpp text,1.0
@@ -175715,7 +175715,7 @@ Opacity of edges and faces.,Opacitet för kanter och ytor.,1.0
 Opacity of popup wi_ndows:,Opacitet för pop-upfö_nster:,1.0
 Opacity of semi-transparent mask,Opacitet för halvgenomskinlig mask,1.0
 Opacity of the crosshairs,Opacitet för hårkorset,1.0
-Opacity of the drop shadow,Opacitet för droppskuggan,1.0
+Opacity of the drop shadow,Slagskuggans opacitet,1.0
 Opacity of the image,Bildens opacitet,1.0
 Opacity of the logo,Opacitet för logotypen,1.0
 Opacity of the points,Opacitet för punkterna,1.0
@@ -226704,7 +226704,7 @@ Show done tasks,Visa klara uppgifter,1.0
 Show dot files,Visa punktfiler,1.0
 Show dots instead of lines,Visa punkter istället för linjer,1.0
 Show drawable size,Visa ritytans storlek,1.0
-Show drop shadow,Visa släppskugga,1.0
+Show drop shadow,Visa slagskugga,1.0
 Show during operation,Visas under drift,1.0
 Show each conversation hash table,Visa varje konversations hashtabell,1.0
 Show each photo for,Visa varje bild i,1.0
@@ -229481,7 +229481,7 @@ Single Key Press,Tryck på en enda knapp,1.0
 Single LNB,Enkel LNB,1.0
 Single Labels,Enkla etiketter,1.0
 Single Left,Enkel vänster,1.0
-Single Left Guillemet,Enkel vänster guillemet,1.0
+Single Left Guillemet,Enkelt vänstervinklat citattecken,1.0
 Single Lines,Enkla linjer,1.0
 Single Lines (Scalable),Enkla linjer (skalbara),1.0
 Single Logos,Enstaka logotyper,1.0
@@ -229505,7 +229505,7 @@ Single Random Note,Enstaka slumpmässig not,1.0
 Single Random Value,Enstaka slumpmässigt värde,1.0
 Single Reversed,Enkel omvänd,1.0
 Single Right,Enkel höger,1.0
-Single Right Guillemet,Enkel höger Guillemet,1.0
+Single Right Guillemet,Enkelt högervinklat citattecken,1.0
 Single Screen,En skärm,1.0
 Single Screen Layout,Layout för En skärm,1.0
 Single Shot,Enkelbildstagning,0.667
@@ -244879,7 +244879,7 @@ Text Attributes...,Textattribut...,1.0
 Text Attributes:,Textattribut:,1.0
 Text Auto Complete :kbd:`Tab`,Automatisk komplettering av text :kbd:`Tab`,1.0
 Text Background,Textbakgrund,1.0
-Text Background Drop Shadow,Texbakgrundsskugga,1.0
+Text Background Drop Shadow,Textbakgrundens slagskugga,1.0
 Text Be_low Icons,Text _under ikoner,1.0
 Text Begin,Text Börja,1.0
 Text Boundaries,Textbegränsningar,1.0
@@ -246007,7 +246007,7 @@ The Downward Bend,Den nedåtvända böjningen,0.5
 The Dragon,Draken,1.0
 The Drawbridge,Vindbryggan,1.0
 The Drivers/Expressions for this data-block,Drivkrafterna/uttrycken för detta datablock,1.0
-The Drop Shadow Filter,Filtret för släppskugga,1.0
+The Drop Shadow Filter,Filtret för slagskugga,1.0
 The Drupal files path.,Sökvägen för Drupal-filer.,1.0
 The Dummy PythonQt Job,Exempel PythonQt jobb,1.0
 The E.T. Cluster,ET-hopen,1.0
@@ -280963,9 +280963,9 @@ _Drawing objects,Ritobje_kt,1.0
 _Drawing objects:,Ritobje_kt,1.0
 _Drawing scale:,Teckningsskala:,1.0
 _Driver settings:,Drivrutinsinställningar:,1.0
-_Drop Shadow and Bevel...,Skug_gkastning och fasning…,1.0
-_Drop Shadow...,_Skuggkastning…,1.0
-_Drop shadow,S_kuggkastning,1.0
+_Drop Shadow and Bevel...,_Slagskugga och fasning…,1.0
+_Drop Shadow...,_Slagskugga…,1.0
+_Drop shadow,_Slagskugga,1.0
 _Drop targets:,_Släpp mål:,1.0
 _Dual,_Dubbel,1.0
 _Due By:,_Ska genomföras den:,1.0
