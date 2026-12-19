@@ -1,6 +1,6 @@
 # Ordlistor från språkgranskningar
 
-Denna utgåva innehåller **110 358 uppslag i 196 projektordlistor** (se `stats.json` för aktuell verifierad fördelning).
+Denna utgåva innehåller **110 390 uppslag i 198 projektordlistor** (se `stats.json` för aktuell verifierad fördelning).
 
 ## Granskningar den 17 december
 
@@ -21,6 +21,10 @@ Underlaget omfattar individuella beslut i FreeCADs 36 filer, bekräftade rättel
 `publication_status` skiljer lokala rättelser, inskickade förslag, publiceringskvitton, granskade filleveranser och ändringar i granskningscommits åt. En granskad filleverans bevisar inte att varje oförändrad post har ett separat registrerat radbeslut. Ingen av dessa beteckningar innebär formellt godkännande i Crowdin eller Weblate. FreeCADs ordlista är lokalt granskad; helfilsimporten nekas av Crowdin för filformatet glossary.
 
 Varje post innehåller projekt, komponent, ursprunglig kontext, källtext, svensk text, hänvisning och SHA-256 för granskningsunderlaget. En källa kan ha flera korrekta svenska översättningar. Välj utifrån projekt, betydelse och kontext; ersätt aldrig globalt enbart utifrån det engelska ordet. Metadata och kontrolltecken bevaras i exporterna.
+
+## Wireshark qt-50
+
+Ordlistan innehåller 30 kontextbundna termer från radgranskningen av Wiresharks `qt-50`-resurs. Granskningsraderna 801–1 050, API-återläsningarna och QA-underlagen finns i [yeager/translations](https://github.com/yeager/translations/tree/8efbe623d822740165fdc2b2baf6389a86fcea55/Transifex/2026-12-19/wireshark-qt50-delta). Termerna förklarar bl.a. Expert Information-nivån `Chat` som `Info`, `Display Filter Macros` som `Makron för visningsfilter` och `Macro Expression` som `Makrouttryck`. Transifex-översättarollen kan inte godkänna strängar; ordlistan visar manuell granskning och API-återläsning, inte plattformsgranskning.
 
 ## Urval och format
 

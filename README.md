@@ -13,7 +13,7 @@ Välj den gemensamma termbanken för bred täckning eller en
 I [Ordverk](https://github.com/yeager/ordverk) kan du importera CSV eller TBX.
 Välj ett format per ordlista för att undvika dubbletter.
 
-De **197 projektordlistorna** innehåller **110 360 uppslag**.
+De **198 projektordlistorna** innehåller **110 390 uppslag**.
 Den 17 december tillkom 3 013 ordpar i 25 samlingar. Efter omgranskning av
 Veyon och OctoPrint återstår totalt 4 352 ordpar i de 41 samlingarna från
 16–17 december. Samma par finns i [PO och TMX](https://github.com/yeager/swedish-tm/blob/main/GRANSKNING-20261217.md).
