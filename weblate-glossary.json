@@ -194806,18 +194806,6 @@
     "note": "Konfidensgrad: 100.0%, Domänvarianter: multimedia"
   },
   {
-    "source": "Annotation Frames",
-    "target": "Ramar för anteckningar",
-    "flag": "terminology",
-    "note": "Konfidensgrad: 100.0%, Domänvarianter: multimedia"
-  },
-  {
-    "source": "Annotation Frames:",
-    "target": "Ramar för anteckningar:",
-    "flag": "terminology",
-    "note": "Konfidensgrad: 100.0%"
-  },
-  {
     "source": "Annotation Item Properties",
     "target": "Elementegenskaper för anteckning",
     "flag": "terminology",

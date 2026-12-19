@@ -13,7 +13,7 @@ Välj den gemensamma termbanken för bred täckning eller en
 I [Ordverk](https://github.com/yeager/ordverk) kan du importera CSV eller TBX.
 Välj ett format per ordlista för att undvika dubbletter.
 
-De **196 projektordlistorna** innehåller **110 358 uppslag**.
+De **197 projektordlistorna** innehåller **110 360 uppslag**.
 Den 17 december tillkom 3 013 ordpar i 25 samlingar. Efter omgranskning av
 Veyon och OctoPrint återstår totalt 4 352 ordpar i de 41 samlingarna från
 16–17 december. Samma par finns i [PO och TMX](https://github.com/yeager/swedish-tm/blob/main/GRANSKNING-20261217.md).
@@ -28,8 +28,8 @@ Filerna installeras i `/usr/share/swedish-foss-terminology/`.
 
 ## Aktuell export och kontroll
 
-Den aktuella exporten innehåller 325 973 termpar. CSV- och JSON-filerna är den
-fullständiga källan; TBX-exporten innehåller 325 971 XML-kompatibla poster.
+Den aktuella exporten innehåller 325 971 termpar efter att två tvetydiga, kontextlösa “Annotation Frames”-träffar tagits bort. Scribus har i stället projektkontextuella termer i `reviewed/glossaries/scribus.csv`. CSV- och JSON-filerna är den
+fullständiga källan; TBX-exporten innehåller 325 969 XML-kompatibla poster.
 Två poster med XML-förbjudna kontrolltecken redovisas separat i
 `swedish-foss.excluded.json`, så att data aldrig tyst ändras för att passa ett
 format. Kontrollskript och CI jämför exporternas text, översättning och
@@ -37,7 +37,7 @@ konfidens innan ändringar publiceras. Senaste verifierade korrigeringar: [0 A.D
 
 ### Kärnfunktioner
 
-- **Omfattande täckning**: 325 973 extraherade termpar (engelska → svenska)
+- **Omfattande täckning**: 325 971 extraherade termpar (engelska → svenska)
 - **Kvalitetssäkrad**: 95.9% av termerna har stark konsensus (≥80% överensstämmelse)
 - **Domänspecifik**: 134 466 domänspecifika anpassningar för olika programvarukontexter
 - **Format**: CSV, TBX (TermBase eXchange), JSON och genererad Weblate CSV
@@ -45,7 +45,7 @@ konfidens innan ändringar publiceras. Senaste verifierade korrigeringar: [0 A.D
 
 ## Statistik
 
-- **Totalt antal termer:** 325 973
+- **Totalt antal termer:** 325 971
 - **Stark konsensus (≥80%):** 312 572 (95.9%)
 - **Svag konsensus (50-79%):** 12 629 (3.9%)
 - **Splittrad konsensus (<50%):** 772 (0.2%)
@@ -59,7 +59,7 @@ konfidens innan ändringar publiceras. Senaste verifierade korrigeringar: [0 A.D
 | Fil | Format | Användningsområde |
 |-----|--------|------------------|
 | `termbank-flat.csv` | CSV | Allmän import, analys, databehandling |
-| `swedish-foss.tbx` | TBX 2008 (MARTIF) | CAT-verktyg och Weblate; 325 971 XML-kompatibla poster |
+| `swedish-foss.tbx` | TBX 2008 (MARTIF) | CAT-verktyg och Weblate; 325 969 XML-kompatibla poster |
 | `weblate-glossary.json` | Egen JSON-struktur | Maskinläsbar export med anteckningar; konvertera till CSV för Weblate |
 | `swedish-foss.excluded.json` | JSON | Två poster med kontrolltecken som XML 1.0 inte kan representera |
 
