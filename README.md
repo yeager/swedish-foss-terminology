@@ -286,3 +286,5 @@ before `och`, Swedish quotation marks, `…` for ellipses, a space before `%`,
 digit grouping and an en dash for numeric ranges. Text before `|` in a Crowdin
 source string is metadata and must not appear in the visible translation.
 Meaning, register and context-sensitive terminology need manual review.
+
+Granskningen 2026-12-19 rättade nätverkstermen `Toggle crosshairs` från `Byt hårkors` till `Visa/dölj hårkorset` efter kontroll av Wiresharks I/O-grafåtgärd. CSV-, JSON- och TBX-exporterna uppdaterades; se [granskningsloggen](reviews/global-corrections-20261219.json).

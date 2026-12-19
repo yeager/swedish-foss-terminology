@@ -1,0 +1,13 @@
+{
+  "date": "2026-12-19",
+  "corrections": [
+    {
+      "source": "Toggle crosshairs",
+      "old": "Byt hårkors",
+      "new": "Visa/dölj hårkorset",
+      "reason": "The source describes toggling the visibility/state of a crosshair. “Byt hårkors” means replacing one crosshair with another. The corrected action label accurately conveys showing or hiding the crosshair.",
+      "domain": "network",
+      "evidence": "Wireshark qt-50 IOGraphDialog; API string context and implemented action verified during row-by-row review."
+    }
+  ]
+}

@@ -1508560,7 +1508560,7 @@
   },
   {
     "source": "Toggle crosshairs",
-    "target": "Byt hårkors",
+    "target": "Visa/dölj hårkorset",
     "flag": "terminology",
     "note": "Konfidensgrad: 100.0%, Domänvarianter: network"
   },
