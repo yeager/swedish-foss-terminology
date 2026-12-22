@@ -6,6 +6,10 @@
 [![Terms](https://img.shields.io/badge/Terms-326K-blue.svg)](#statistik)
 [![Projects](https://img.shields.io/badge/Projects-3299-green.svg)](#projektomfattning)
 
+## [Utgåva 1.1.5](https://github.com/yeager/swedish-foss-terminology/releases/tag/v1.1.5) · 22 december 2026
+
+Lade till 0 A.D.-termen `Biomes` → `Biom` i den kontextbundna ordlistan. NE belägger `biom` som biotisk region och pluralformen `biom`, vilket skiljer sig från termbankens generella `Biomes` → `Biotoper`. Se [granskade termer](reviewed/glossaries/0ad-tillagg-20261222.csv).
+
 ## [Utgåva 1.1.4](https://github.com/yeager/swedish-foss-terminology/releases/tag/v1.1.4) · 17 december 2026
 
 Välj den gemensamma termbanken för bred täckning eller en
@@ -13,7 +17,7 @@ Välj den gemensamma termbanken för bred täckning eller en
 I [Ordverk](https://github.com/yeager/ordverk) kan du importera CSV eller TBX.
 Välj ett format per ordlista för att undvika dubbletter.
 
-De **198 projektordlistorna** innehåller **110 390 uppslag**.
+De **199 projektordlistorna** innehåller **110 390 uppslag**.
 Den 17 december tillkom 3 013 ordpar i 25 samlingar. Efter omgranskning av
 Veyon och OctoPrint återstår totalt 4 352 ordpar i de 41 samlingarna från
 16–17 december. Samma par finns i [PO och TMX](https://github.com/yeager/swedish-tm/blob/main/GRANSKNING-20261217.md).
