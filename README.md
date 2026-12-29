@@ -6,6 +6,10 @@
 [![Terms](https://img.shields.io/badge/Terms-326K-blue.svg)](#statistik)
 [![Projects](https://img.shields.io/badge/Projects-3299-green.svg)](#projektomfattning)
 
+## [Release 1.1.6](https://github.com/yeager/swedish-foss-terminology/releases/tag/v1.1.6) · December 29, 2026
+
+Add reviewed 0 A.D. terminology for ramming ships and battering rams. Correct PALISADE WALLS to PALISSADMURAR.
+
 ## [Utgåva 1.1.5](https://github.com/yeager/swedish-foss-terminology/releases/tag/v1.1.5) · 22 december 2026
 
 Lade till 0 A.D.-termen `Biomes` → `Biom` i den kontextbundna ordlistan. NE belägger `biom` som biotisk region och pluralformen `biom`, vilket skiljer sig från termbankens generella `Biomes` → `Biotoper`. Se [granskade termer](reviewed/glossaries/0ad-tillagg-20261222.csv).
