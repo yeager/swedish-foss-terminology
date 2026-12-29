@@ -6,6 +6,10 @@
 [![Terms](https://img.shields.io/badge/Terms-326K-blue.svg)](#statistik)
 [![Projects](https://img.shields.io/badge/Projects-3299-green.svg)](#projektomfattning)
 
+## [Release 1.1.7](https://github.com/yeager/swedish-foss-terminology/releases/tag/v1.1.7) · December 29, 2026
+
+Refresh the review statistics to match the published project glossaries.
+
 ## [Release 1.1.6](https://github.com/yeager/swedish-foss-terminology/releases/tag/v1.1.6) · December 29, 2026
 
 Add reviewed 0 A.D. terminology for ramming ships and battering rams. Correct PALISADE WALLS to PALISSADMURAR.
