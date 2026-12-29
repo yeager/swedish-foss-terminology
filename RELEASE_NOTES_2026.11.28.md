@@ -1,6 +1,3 @@
-# Rättade landsnamnet Dominica
+# Correct the country name Dominica
 
-- Korrigerade den felaktiga termkopplingen `Dominica` → `Dominikanska republiken` till `Dominica`.
-- Höjde konfidensen efter kontroll mot Utrikes namnbok, 12:e upplagan; Dominica (DM) och Dominikanska republiken (DO) är skilda länder.
-- Uppdaterade CSV-, JSON- och TBX-exporterna och lade till korrigeringshistorik med källor.
-- Exportvalideringen passerar: 325 968 CSV/JSON-termer, 325 966 TBX-termer och två XML-undantag.
+Corrected `Dominica` → `Dominikanska republiken` to `Dominica` after checking Utrikes namnbok, 12th edition. Dominica (DM) and the Dominican Republic (DO) are distinct countries. Updated CSV, JSON and TBX and recorded the correction. Validation covered 325,968 CSV/JSON terms, 325,966 TBX terms and two XML exclusions.

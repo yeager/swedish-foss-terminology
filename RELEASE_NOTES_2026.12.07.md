@@ -1,6 +1,3 @@
-# Rättade kalkylatortermer och synkroniserade exporter
+# Correct calculator terms and synchronize exports
 
-- Korrigerade sex felaktiga beräkningstermer i den kanoniska termbanken: aritmetiskt, cirkulärt och logiskt skift, minnesaddition, minneshämtning samt cirkulärt skift med överföringsbit.
-- Synkroniserade 31 tidigare avvikande svenska mål mellan CSV, JSON och TBX enligt den kanoniska CSV-termen. Det omfattar bland annat snap-paket, språkvariant, decimaltecken och växling av gränssnittslägen.
-- Valideringen passerar: 325 968 CSV/JSON-termer, 325 966 matchande TBX-termer och två redovisade XML-undantag.
-- Rättade den felaktiga termen `Deepin Desktop Environment` → `Deepin-skrivbordsmiljö`; den tidigare översättningen `Deepin Operativsystem` angav fel produktkategori.
+Corrected six calculation terms for arithmetic, circular and logical shifts, memory addition, memory recall and rotate through carry. Synchronized 31 Swedish targets across CSV, JSON and TBX. Corrected `Deepin Desktop Environment` to `Deepin-skrivbordsmiljö`. Validation covered 325,968 CSV/JSON terms, 325,966 TBX terms and two XML exclusions.

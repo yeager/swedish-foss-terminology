@@ -1,8 +1,3 @@
-# Stoppar engelska plugin-former i svenska termer
+# Reject English plugin forms in Swedish terms
 
-- Lade till validering som avvisar `plugin`, `plugins`, `plug-in`, `plug-ins` och synliga sammansättningar i svenska måltermer.
-- Bevarar identifierare, kod, CLI-flaggor och platshållare där dessa strängar är tekniska värden.
-- Rättade 289 kanoniska mål och synkroniserade JSON- och TBX-exporterna från den senaste `main`-termbanken.
-- Behåller den befintliga ordningen i JSON-exporten vid synkronisering.
-- Valideringen omfattar 325 968 CSV/JSON-termer och 325 966 matchande TBX-termer; två XML-undantag redovisas.
-- Alla 28 tester passerar.
+Added validation for `plugin`, `plugins`, `plug-in`, `plug-ins` and visible compounds. Preserve identifiers, code, CLI flags and placeholders when they are technical values. Corrected 289 canonical targets and synchronized JSON and TBX while retaining JSON order. Validation covered 325,968 CSV/JSON terms, 325,966 TBX terms and two XML exclusions. All 28 tests passed.
