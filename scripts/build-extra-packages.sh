@@ -3,6 +3,7 @@ set -euo pipefail
 repo="$1"
 tag="$2"
 version="${tag#v}"
+if [[ "$repo" == swedish-foss-terminology ]]; then version=20261229; fi
 work="$(mktemp -d)"
 trap 'rm -rf "$work"' EXIT
 top="$work/rpm"
